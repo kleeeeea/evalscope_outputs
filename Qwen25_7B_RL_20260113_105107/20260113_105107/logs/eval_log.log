@@ -1,0 +1,1858 @@
+2026-01-13 10:51:07 - evalscope - INFO: Running with native backend
+2026-01-13 10:51:07 - evalscope - INFO: Dump task config to outputs/Qwen25_7B_RL_20260113_105107/20260113_105107/configs/task_config_b21f8a.yaml
+2026-01-13 10:51:07 - evalscope - INFO: {
+    "model": "Qwen25-7B-RL",
+    "model_id": "Qwen25-7B-RL",
+    "model_args": {},
+    "model_task": "text_generation",
+    "chat_template": null,
+    "datasets": [
+        "mmlu_pro",
+        "math_500",
+        "ifeval",
+        "ceval",
+        "humaneval",
+        "aime24",
+        "aime25"
+    ],
+    "dataset_args": {
+        "mmlu_pro": {
+            "name": "mmlu_pro",
+            "dataset_id": "TIGER-Lab/MMLU-Pro",
+            "output_types": [
+                "generation"
+            ],
+            "subset_list": [
+                "computer science",
+                "math",
+                "chemistry",
+                "engineering",
+                "law",
+                "biology",
+                "health",
+                "physics",
+                "business",
+                "philosophy",
+                "economics",
+                "other",
+                "psychology",
+                "history"
+            ],
+            "default_subset": "default",
+            "few_shot_num": 5,
+            "few_shot_random": false,
+            "train_split": "validation",
+            "eval_split": "test",
+            "prompt_template": "Answer the following multiple choice question. The last line of your response should be of the following format: 'ANSWER: [LETTER]' (without quotes) where [LETTER] is one of {letters}. Think step by step before answering.\n\nQuestion:\n{question}\nOptions:\n{choices}\n",
+            "few_shot_prompt_template": "The following are multiple choice questions (with answers) about {subject}. Think step by step and then finish your answer with 'ANSWER: [LETTER]' (without quotes) where [LETTER] is the correct letter choice.\n\n{examples}\nAnswer the following multiple choice question. The last line of your response should be of the following format: 'ANSWER: [LETTER]' (without quotes) where [LETTER] is one of {letters}. Think step by step before answering.\n\nQuestion:\n{question}\nOptions:\n{choices}\n",
+            "system_prompt": null,
+            "query_template": null,
+            "pretty_name": "MMLU-Pro",
+            "description": "MMLU-Pro is a benchmark for evaluating language models on multiple-choice questions across various subjects. It includes questions from different domains, where the model must select the correct answer from given options.",
+            "tags": [
+                "MCQ",
+                "Knowledge"
+            ],
+            "filters": null,
+            "metric_list": [
+                "acc"
+            ],
+            "aggregation": "mean",
+            "shuffle": false,
+            "shuffle_choices": false,
+            "force_redownload": false,
+            "review_timeout": null,
+            "extra_params": {},
+            "sandbox_config": {}
+        },
+        "math_500": {
+            "name": "math_500",
+            "dataset_id": "AI-ModelScope/MATH-500",
+            "output_types": [
+                "generation"
+            ],
+            "subset_list": [
+                "Level 1",
+                "Level 2",
+                "Level 3",
+                "Level 4",
+                "Level 5"
+            ],
+            "default_subset": "default",
+            "few_shot_num": 0,
+            "few_shot_random": false,
+            "train_split": null,
+            "eval_split": "test",
+            "prompt_template": "{question}\nPlease reason step by step, and put your final answer within \\boxed{{}}.",
+            "few_shot_prompt_template": null,
+            "system_prompt": null,
+            "query_template": null,
+            "pretty_name": "MATH-500",
+            "description": "MATH-500 is a benchmark for evaluating mathematical reasoning capabilities of AI models. It consists of 500 diverse math problems across five levels of difficulty, designed to test a model's ability to solve complex mathematical problems by generating step-by-step solutions and providing the correct final answer.",
+            "tags": [
+                "Math",
+                "Reasoning"
+            ],
+            "filters": null,
+            "metric_list": [
+                {
+                    "acc": {
+                        "numeric": true
+                    }
+                }
+            ],
+            "aggregation": "mean",
+            "shuffle": false,
+            "shuffle_choices": false,
+            "force_redownload": false,
+            "review_timeout": null,
+            "extra_params": {},
+            "sandbox_config": {}
+        },
+        "ifeval": {
+            "name": "ifeval",
+            "dataset_id": "opencompass/ifeval",
+            "output_types": [
+                "generation"
+            ],
+            "subset_list": [
+                "default"
+            ],
+            "default_subset": "default",
+            "few_shot_num": 0,
+            "few_shot_random": false,
+            "train_split": null,
+            "eval_split": "train",
+            "prompt_template": "",
+            "few_shot_prompt_template": null,
+            "system_prompt": null,
+            "query_template": null,
+            "pretty_name": "IFEval",
+            "description": "IFEval is a benchmark for evaluating instruction-following language models, focusing on their ability to understand and respond to various prompts. It includes a diverse set of tasks and metrics to assess model performance comprehensively.",
+            "tags": [
+                "InstructionFollowing"
+            ],
+            "filters": null,
+            "metric_list": [
+                "prompt_level_strict",
+                "inst_level_strict",
+                "prompt_level_loose",
+                "inst_level_loose"
+            ],
+            "aggregation": "mean",
+            "shuffle": false,
+            "shuffle_choices": false,
+            "force_redownload": false,
+            "review_timeout": null,
+            "extra_params": {},
+            "sandbox_config": {}
+        },
+        "ceval": {
+            "name": "ceval",
+            "dataset_id": "evalscope/ceval",
+            "output_types": [
+                "generation"
+            ],
+            "subset_list": [
+                "computer_network",
+                "operating_system",
+                "computer_architecture",
+                "college_programming",
+                "college_physics",
+                "college_chemistry",
+                "advanced_mathematics",
+                "probability_and_statistics",
+                "discrete_mathematics",
+                "electrical_engineer",
+                "metrology_engineer",
+                "high_school_mathematics",
+                "high_school_physics",
+                "high_school_chemistry",
+                "high_school_biology",
+                "middle_school_mathematics",
+                "middle_school_biology",
+                "middle_school_physics",
+                "middle_school_chemistry",
+                "veterinary_medicine",
+                "college_economics",
+                "business_administration",
+                "marxism",
+                "mao_zedong_thought",
+                "education_science",
+                "teacher_qualification",
+                "high_school_politics",
+                "high_school_geography",
+                "middle_school_politics",
+                "middle_school_geography",
+                "modern_chinese_history",
+                "ideological_and_moral_cultivation",
+                "logic",
+                "law",
+                "chinese_language_and_literature",
+                "art_studies",
+                "professional_tour_guide",
+                "legal_professional",
+                "high_school_chinese",
+                "high_school_history",
+                "middle_school_history",
+                "civil_servant",
+                "sports_science",
+                "plant_protection",
+                "basic_medicine",
+                "clinical_medicine",
+                "urban_and_rural_planner",
+                "accountant",
+                "fire_engineer",
+                "environmental_impact_assessment_engineer",
+                "tax_accountant",
+                "physician"
+            ],
+            "default_subset": "default",
+            "few_shot_num": 5,
+            "few_shot_random": false,
+            "train_split": "dev",
+            "eval_split": "val",
+            "prompt_template": "以下是中国关于{subject}的单项选择题，请选出其中的正确答案。你的回答的最后一行应该是这样的格式：\"答案：[LETTER]\"（不带引号），其中 [LETTER] 是 A、B、C、D 中的一个。\n\n问题：{question}\n选项：\n{choices}\n",
+            "few_shot_prompt_template": "以下是一些示例问题：\n\n{fewshot}\n\n",
+            "system_prompt": null,
+            "query_template": null,
+            "pretty_name": "C-Eval",
+            "description": "C-Eval is a benchmark designed to evaluate the performance of AI models on Chinese exams across various subjects, including STEM, social sciences, and humanities. It consists of multiple-choice questions that test knowledge and reasoning abilities in these areas.",
+            "tags": [
+                "Knowledge",
+                "MCQ",
+                "Chinese"
+            ],
+            "filters": null,
+            "metric_list": [
+                "acc"
+            ],
+            "aggregation": "mean",
+            "shuffle": false,
+            "shuffle_choices": false,
+            "force_redownload": false,
+            "review_timeout": null,
+            "extra_params": {},
+            "sandbox_config": {}
+        },
+        "humaneval": {
+            "name": "humaneval",
+            "dataset_id": "opencompass/humaneval",
+            "output_types": [
+                "generation"
+            ],
+            "subset_list": [
+                "openai_humaneval"
+            ],
+            "default_subset": "default",
+            "few_shot_num": 0,
+            "few_shot_random": false,
+            "train_split": null,
+            "eval_split": "test",
+            "prompt_template": "Read the following function signature and docstring, and fully implement the function described. Your response should only contain the code for this function.\n{question}",
+            "few_shot_prompt_template": null,
+            "system_prompt": null,
+            "query_template": null,
+            "pretty_name": "HumanEval",
+            "description": "HumanEval is a benchmark for evaluating the ability of code generation models to write Python functions based on given specifications. It consists of programming tasks with a defined input-output behavior. **By default the code is executed in local environment. We recommend using sandbox execution to safely run and evaluate the generated code, please refer to the [documentation](https://evalscope.readthedocs.io/en/latest/user_guides/sandbox.html) for more details.**",
+            "tags": [
+                "Coding"
+            ],
+            "filters": null,
+            "metric_list": [
+                "acc"
+            ],
+            "aggregation": "mean_and_pass_at_k",
+            "shuffle": false,
+            "shuffle_choices": false,
+            "force_redownload": false,
+            "review_timeout": 4,
+            "extra_params": {},
+            "sandbox_config": {
+                "image": "python:3.11-slim",
+                "tools_config": {
+                    "shell_executor": {},
+                    "python_executor": {}
+                }
+            }
+        },
+        "aime24": {
+            "name": "aime24",
+            "dataset_id": "HuggingFaceH4/aime_2024",
+            "output_types": [
+                "generation"
+            ],
+            "subset_list": [
+                "default"
+            ],
+            "default_subset": "default",
+            "few_shot_num": 0,
+            "few_shot_random": false,
+            "train_split": null,
+            "eval_split": "train",
+            "prompt_template": "{question}\nPlease reason step by step, and put your final answer within \\boxed{{}}.",
+            "few_shot_prompt_template": null,
+            "system_prompt": null,
+            "query_template": null,
+            "pretty_name": "AIME-2024",
+            "description": "The AIME 2024 benchmark is based on problems from the American Invitational Mathematics Examination, a prestigious high school mathematics competition. This benchmark tests a model's ability to solve challenging mathematics problems by generating step-by-step solutions and providing the correct final answer.",
+            "tags": [
+                "Math",
+                "Reasoning"
+            ],
+            "filters": null,
+            "metric_list": [
+                {
+                    "acc": {
+                        "numeric": true
+                    }
+                }
+            ],
+            "aggregation": "mean",
+            "shuffle": false,
+            "shuffle_choices": false,
+            "force_redownload": false,
+            "review_timeout": null,
+            "extra_params": {},
+            "sandbox_config": {}
+        },
+        "aime25": {
+            "name": "aime25",
+            "dataset_id": "opencompass/AIME2025",
+            "output_types": [
+                "generation"
+            ],
+            "subset_list": [
+                "AIME2025-I",
+                "AIME2025-II"
+            ],
+            "default_subset": "default",
+            "few_shot_num": 0,
+            "few_shot_random": false,
+            "train_split": null,
+            "eval_split": "test",
+            "prompt_template": "\nSolve the following math problem step by step. Put your answer inside \\boxed{{}}.\n\n{question}\n\nRemember to put your answer inside \\boxed{{}}.",
+            "few_shot_prompt_template": null,
+            "system_prompt": null,
+            "query_template": null,
+            "pretty_name": "AIME-2025",
+            "description": "The AIME 2025 benchmark is based on problems from the American Invitational Mathematics Examination, a prestigious high school mathematics competition. This benchmark tests a model's ability to solve challenging mathematics problems by generating step-by-step solutions and providing the correct final answer.",
+            "tags": [
+                "Math",
+                "Reasoning"
+            ],
+            "filters": null,
+            "metric_list": [
+                {
+                    "acc": {
+                        "numeric": true
+                    }
+                }
+            ],
+            "aggregation": "mean",
+            "shuffle": false,
+            "shuffle_choices": false,
+            "force_redownload": false,
+            "review_timeout": null,
+            "extra_params": {},
+            "sandbox_config": {}
+        }
+    },
+    "dataset_dir": "./data",
+    "dataset_hub": "modelscope",
+    "repeats": 1,
+    "generation_config": {
+        "timeout": 600000,
+        "batch_size": 10,
+        "stream": false,
+        "max_tokens": 16384,
+        "top_p": 0.8,
+        "temperature": 0.7,
+        "top_k": 20,
+        "n": 1
+    },
+    "eval_type": "openai_api",
+    "eval_backend": "Native",
+    "eval_config": null,
+    "limit": null,
+    "eval_batch_size": 10,
+    "use_cache": null,
+    "rerun_review": false,
+    "work_dir": "outputs/Qwen25_7B_RL_20260113_105107/20260113_105107",
+    "no_timestamp": false,
+    "ignore_errors": false,
+    "debug": false,
+    "seed": 42,
+    "api_url": "https://cgq8q5g9hbapcpegmqo85cah5chqehqo.openapi-sj.sii.edu.cn/v1/chat/completions",
+    "timeout": 600000,
+    "stream": null,
+    "judge_strategy": "auto",
+    "judge_worker_num": 1,
+    "judge_model_args": {},
+    "analysis_report": false,
+    "use_sandbox": false,
+    "sandbox_type": "docker",
+    "sandbox_manager_config": {},
+    "evalscope_version": "0.0.0_dev"
+}
+2026-01-13 10:51:07 - evalscope - INFO: Start loading benchmark dataset: mmlu_pro
+2026-01-13 10:51:08 - evalscope - INFO: Start evaluating 14 subsets of the mmlu_pro: ['computer science', 'math', 'chemistry', 'engineering', 'law', 'biology', 'health', 'physics', 'business', 'philosophy', 'economics', 'other', 'psychology', 'history']
+2026-01-13 10:51:08 - evalscope - INFO: Evaluating subset: computer science
+2026-01-13 10:51:08 - evalscope - INFO: Getting predictions for subset: computer science
+2026-01-13 10:51:08 - evalscope - INFO: Processing 410 samples, if data is large, it may take a while.
+2026-01-13 10:51:08 - evalscope - INFO: Loading model for prediction...
+2026-01-13 10:51:08 - evalscope - INFO: Creating model Qwen25-7B-RL with eval_type=openai_api base_url=https://cgq8q5g9hbapcpegmqo85cah5chqehqo.openapi-sj.sii.edu.cn/v1/chat/completions, config={'timeout': 600000, 'retries': 5, 'retry_interval': 10, 'batch_size': 10, 'stream': False, 'max_tokens': 16384, 'top_p': 0.8, 'temperature': 0.7, 'top_k': 20, 'n': 1}, model_args={}
+2026-01-13 10:51:09 - evalscope - INFO: Model loaded successfully.
+2026-01-13 10:52:08 - evalscope - INFO: Predicting[mmlu_pro@computer science]:   18%| 75/410 [Elapsed: 01:00 < Remaining: 05:11,  1.08it/s]
+2026-01-13 10:53:09 - evalscope - INFO: Predicting[mmlu_pro@computer science]:   41%| 167/410 [Elapsed: 02:00 < Remaining: 02:05,  1.93it/s]
+2026-01-13 10:54:09 - evalscope - INFO: Predicting[mmlu_pro@computer science]:   62%| 254/410 [Elapsed: 03:00 < Remaining: 01:35,  1.63it/s]
+2026-01-13 10:55:09 - evalscope - INFO: Predicting[mmlu_pro@computer science]:   77%| 314/410 [Elapsed: 04:00 < Remaining: 01:20,  1.19it/s]
+2026-01-13 10:56:10 - evalscope - INFO: Predicting[mmlu_pro@computer science]:   96%| 394/410 [Elapsed: 05:01 < Remaining: 00:11,  1.42it/s]
+2026-01-13 10:56:32 - evalscope - INFO: Predicting[mmlu_pro@computer science]:  100%| 410/410 [Elapsed: 05:23 < Remaining: 00:00,  1.19s/it]
+2026-01-13 10:56:32 - evalscope - INFO: Finished getting predictions for subset: computer science.
+2026-01-13 10:56:32 - evalscope - INFO: Getting reviews for subset: computer science
+2026-01-13 10:56:32 - evalscope - INFO: Reviewing 410 samples, if data is large, it may take a while.
+2026-01-13 10:56:32 - evalscope - INFO: Reviewing[mmlu_pro@computer science]:  100%| 410/410 [Elapsed: 00:00 < Remaining: 00:00, 2168.16it/s]
+2026-01-13 10:56:32 - evalscope - INFO: Finished reviewing subset: computer science. Total reviewed: 410
+2026-01-13 10:56:32 - evalscope - INFO: Aggregating scores for subset: computer science
+2026-01-13 10:56:32 - evalscope - INFO: Evaluating [mmlu_pro]   7%| 1/14 [Elapsed: 05:24 < Remaining: 1:10:13, 324.12s/subset]
+2026-01-13 10:56:32 - evalscope - INFO: Evaluating subset: math
+2026-01-13 10:56:32 - evalscope - INFO: Getting predictions for subset: math
+2026-01-13 10:56:32 - evalscope - INFO: Processing 1351 samples, if data is large, it may take a while.
+2026-01-13 10:57:33 - evalscope - INFO: Predicting[mmlu_pro@math]:    6%| 75/1351 [Elapsed: 01:00 < Remaining: 23:57,  1.13s/it]
+2026-01-13 10:58:33 - evalscope - INFO: Predicting[mmlu_pro@math]:   11%| 151/1351 [Elapsed: 02:00 < Remaining: 18:33,  1.08it/s]
+2026-01-13 10:59:33 - evalscope - INFO: Predicting[mmlu_pro@math]:   16%| 217/1351 [Elapsed: 03:00 < Remaining: 13:06,  1.44it/s]
+2026-01-13 11:00:34 - evalscope - INFO: Predicting[mmlu_pro@math]:   21%| 287/1351 [Elapsed: 04:01 < Remaining: 23:19,  1.31s/it]
+2026-01-13 11:01:34 - evalscope - INFO: Predicting[mmlu_pro@math]:   26%| 354/1351 [Elapsed: 05:01 < Remaining: 19:05,  1.15s/it]
+2026-01-13 11:02:34 - evalscope - INFO: Predicting[mmlu_pro@math]:   30%| 401/1351 [Elapsed: 06:01 < Remaining: 15:59,  1.01s/it]
+2026-01-13 11:03:34 - evalscope - INFO: Predicting[mmlu_pro@math]:   36%| 487/1351 [Elapsed: 07:01 < Remaining: 09:19,  1.54it/s]
+2026-01-13 11:04:35 - evalscope - INFO: Predicting[mmlu_pro@math]:   40%| 540/1351 [Elapsed: 08:02 < Remaining: 10:25,  1.30it/s]
+2026-01-13 11:05:35 - evalscope - INFO: Predicting[mmlu_pro@math]:   45%| 608/1351 [Elapsed: 09:02 < Remaining: 11:26,  1.08it/s]
+2026-01-13 11:06:35 - evalscope - INFO: Predicting[mmlu_pro@math]:   50%| 681/1351 [Elapsed: 10:02 < Remaining: 07:53,  1.42it/s]
+2026-01-13 11:07:35 - evalscope - INFO: Predicting[mmlu_pro@math]:   55%| 739/1351 [Elapsed: 11:02 < Remaining: 13:12,  1.29s/it]
+2026-01-13 11:08:36 - evalscope - INFO: Predicting[mmlu_pro@math]:   61%| 821/1351 [Elapsed: 12:03 < Remaining: 09:34,  1.08s/it]
+2026-01-13 11:09:36 - evalscope - INFO: Predicting[mmlu_pro@math]:   66%| 889/1351 [Elapsed: 13:03 < Remaining: 05:25,  1.42it/s]
+2026-01-13 11:10:36 - evalscope - INFO: Predicting[mmlu_pro@math]:   70%| 944/1351 [Elapsed: 14:03 < Remaining: 10:29,  1.55s/it]
+2026-01-13 11:11:36 - evalscope - INFO: Predicting[mmlu_pro@math]:   76%| 1022/1351 [Elapsed: 15:03 < Remaining: 04:15,  1.29it/s]
+2026-01-13 11:12:36 - evalscope - INFO: Predicting[mmlu_pro@math]:   79%| 1073/1351 [Elapsed: 16:03 < Remaining: 07:29,  1.62s/it]
+2026-01-13 11:13:37 - evalscope - INFO: Predicting[mmlu_pro@math]:   85%| 1151/1351 [Elapsed: 17:04 < Remaining: 02:27,  1.35it/s]
+2026-01-13 11:14:37 - evalscope - INFO: Predicting[mmlu_pro@math]:   91%| 1225/1351 [Elapsed: 18:04 < Remaining: 01:36,  1.31it/s]
+2026-01-13 11:15:37 - evalscope - INFO: Predicting[mmlu_pro@math]:   93%| 1256/1351 [Elapsed: 19:04 < Remaining: 02:20,  1.47s/it]
+2026-01-13 11:16:37 - evalscope - INFO: Predicting[mmlu_pro@math]:   98%| 1320/1351 [Elapsed: 20:04 < Remaining: 00:19,  1.61it/s]
+2026-01-13 11:17:09 - evalscope - INFO: Predicting[mmlu_pro@math]:  100%| 1351/1351 [Elapsed: 20:36 < Remaining: 00:00,  1.30it/s]
+2026-01-13 11:17:09 - evalscope - INFO: Finished getting predictions for subset: math.
+2026-01-13 11:17:09 - evalscope - INFO: Getting reviews for subset: math
+2026-01-13 11:17:09 - evalscope - INFO: Reviewing 1351 samples, if data is large, it may take a while.
+2026-01-13 11:17:10 - evalscope - INFO: Reviewing[mmlu_pro@math]:  100%| 1351/1351 [Elapsed: 00:00 < Remaining: 00:00, 2294.63it/s]
+2026-01-13 11:17:10 - evalscope - INFO: Finished reviewing subset: math. Total reviewed: 1351
+2026-01-13 11:17:10 - evalscope - INFO: Aggregating scores for subset: math
+2026-01-13 11:17:10 - evalscope - INFO: Evaluating [mmlu_pro]  14%| 2/14 [Elapsed: 26:01 < Remaining: 2:52:14, 861.21s/subset]
+2026-01-13 11:17:10 - evalscope - INFO: Evaluating subset: chemistry
+2026-01-13 11:17:10 - evalscope - INFO: Getting predictions for subset: chemistry
+2026-01-13 11:17:10 - evalscope - INFO: Processing 1132 samples, if data is large, it may take a while.
+2026-01-13 11:18:10 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:    5%| 53/1132 [Elapsed: 01:00 < Remaining: 27:08,  1.51s/it]
+2026-01-13 11:19:10 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:    8%| 93/1132 [Elapsed: 02:00 < Remaining: 26:58,  1.56s/it]
+2026-01-13 11:20:10 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   13%| 145/1132 [Elapsed: 03:00 < Remaining: 18:56,  1.15s/it]
+2026-01-13 11:21:10 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   17%| 197/1132 [Elapsed: 04:00 < Remaining: 11:15,  1.38it/s]
+2026-01-13 11:22:11 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   23%| 258/1132 [Elapsed: 05:00 < Remaining: 17:21,  1.19s/it]
+2026-01-13 11:23:11 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   27%| 309/1132 [Elapsed: 06:01 < Remaining: 13:23,  1.02it/s]
+2026-01-13 11:24:11 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   32%| 365/1132 [Elapsed: 07:01 < Remaining: 17:34,  1.37s/it]
+2026-01-13 11:25:11 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   36%| 404/1132 [Elapsed: 08:01 < Remaining: 13:44,  1.13s/it]
+2026-01-13 11:26:11 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   41%| 460/1132 [Elapsed: 09:01 < Remaining: 09:32,  1.17it/s]
+2026-01-13 11:27:11 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   45%| 513/1132 [Elapsed: 10:01 < Remaining: 09:55,  1.04it/s]
+2026-01-13 11:28:12 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   50%| 568/1132 [Elapsed: 11:01 < Remaining: 11:20,  1.21s/it]
+2026-01-13 11:29:12 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   55%| 623/1132 [Elapsed: 12:01 < Remaining: 06:11,  1.37it/s]
+2026-01-13 11:30:12 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   60%| 683/1132 [Elapsed: 13:02 < Remaining: 05:47,  1.29it/s]
+2026-01-13 11:31:12 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   65%| 737/1132 [Elapsed: 14:02 < Remaining: 07:58,  1.21s/it]
+2026-01-13 11:32:12 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   70%| 793/1132 [Elapsed: 15:02 < Remaining: 07:06,  1.26s/it]
+2026-01-13 11:33:12 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   75%| 847/1132 [Elapsed: 16:02 < Remaining: 04:23,  1.08it/s]
+2026-01-13 11:34:12 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   80%| 908/1132 [Elapsed: 17:02 < Remaining: 03:19,  1.13it/s]
+2026-01-13 11:35:12 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   84%| 949/1132 [Elapsed: 18:02 < Remaining: 03:25,  1.12s/it]
+2026-01-13 11:36:12 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   89%| 1008/1132 [Elapsed: 19:02 < Remaining: 01:43,  1.20it/s]
+2026-01-13 11:37:13 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:   95%| 1077/1132 [Elapsed: 20:03 < Remaining: 00:39,  1.39it/s]
+2026-01-13 11:38:13 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:  100%| 1131/1132 [Elapsed: 21:03 < Remaining: 00:00,  1.15it/s]
+2026-01-13 11:38:16 - evalscope - INFO: Predicting[mmlu_pro@chemistry]:  100%| 1132/1132 [Elapsed: 21:06 < Remaining: 00:00,  1.15it/s]
+2026-01-13 11:38:16 - evalscope - INFO: Finished getting predictions for subset: chemistry.
+2026-01-13 11:38:16 - evalscope - INFO: Getting reviews for subset: chemistry
+2026-01-13 11:38:16 - evalscope - INFO: Reviewing 1132 samples, if data is large, it may take a while.
+2026-01-13 11:38:16 - evalscope - INFO: Reviewing[mmlu_pro@chemistry]:  100%| 1132/1132 [Elapsed: 00:00 < Remaining: 00:00, 2349.93it/s]
+2026-01-13 11:38:16 - evalscope - INFO: Finished reviewing subset: chemistry. Total reviewed: 1132
+2026-01-13 11:38:16 - evalscope - INFO: Aggregating scores for subset: chemistry
+2026-01-13 11:38:16 - evalscope - INFO: Evaluating [mmlu_pro]  21%| 3/14 [Elapsed: 47:07 < Remaining: 3:11:49, 1046.35s/subset]
+2026-01-13 11:38:16 - evalscope - INFO: Evaluating subset: engineering
+2026-01-13 11:38:16 - evalscope - INFO: Getting predictions for subset: engineering
+2026-01-13 11:38:16 - evalscope - INFO: Processing 969 samples, if data is large, it may take a while.
+2026-01-13 11:39:17 - evalscope - INFO: Predicting[mmlu_pro@engineering]:    6%| 55/969 [Elapsed: 01:00 < Remaining: 14:42,  1.04it/s]
+2026-01-13 11:40:17 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   11%| 108/969 [Elapsed: 02:00 < Remaining: 19:05,  1.33s/it]
+2026-01-13 11:41:17 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   16%| 153/969 [Elapsed: 03:00 < Remaining: 20:47,  1.53s/it]
+2026-01-13 11:42:17 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   21%| 201/969 [Elapsed: 04:00 < Remaining: 14:02,  1.10s/it]
+2026-01-13 11:43:17 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   26%| 255/969 [Elapsed: 05:00 < Remaining: 18:52,  1.59s/it]
+2026-01-13 11:44:17 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   33%| 316/969 [Elapsed: 06:00 < Remaining: 12:28,  1.15s/it]
+2026-01-13 11:45:18 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   37%| 359/969 [Elapsed: 07:01 < Remaining: 10:22,  1.02s/it]
+2026-01-13 11:46:18 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   42%| 408/969 [Elapsed: 08:01 < Remaining: 16:20,  1.75s/it]
+2026-01-13 11:47:18 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   48%| 465/969 [Elapsed: 09:01 < Remaining: 10:06,  1.20s/it]
+2026-01-13 11:48:18 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   53%| 510/969 [Elapsed: 10:01 < Remaining: 12:56,  1.69s/it]
+2026-01-13 11:49:19 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   58%| 563/969 [Elapsed: 11:02 < Remaining: 06:25,  1.05it/s]
+2026-01-13 11:50:19 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   64%| 620/969 [Elapsed: 12:02 < Remaining: 05:23,  1.08it/s]
+2026-01-13 11:51:19 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   69%| 671/969 [Elapsed: 13:02 < Remaining: 07:25,  1.50s/it]
+2026-01-13 11:52:19 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   75%| 727/969 [Elapsed: 14:02 < Remaining: 03:14,  1.25it/s]
+2026-01-13 11:53:19 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   80%| 778/969 [Elapsed: 15:02 < Remaining: 04:29,  1.41s/it]
+2026-01-13 11:54:20 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   86%| 838/969 [Elapsed: 16:03 < Remaining: 02:12,  1.02s/it]
+2026-01-13 11:55:20 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   91%| 879/969 [Elapsed: 17:03 < Remaining: 01:44,  1.16s/it]
+2026-01-13 11:56:20 - evalscope - INFO: Predicting[mmlu_pro@engineering]:   96%| 935/969 [Elapsed: 18:03 < Remaining: 00:35,  1.05s/it]
+2026-01-13 11:57:06 - evalscope - INFO: Predicting[mmlu_pro@engineering]:  100%| 969/969 [Elapsed: 18:49 < Remaining: 00:00,  1.41s/it]
+2026-01-13 11:57:06 - evalscope - INFO: Finished getting predictions for subset: engineering.
+2026-01-13 11:57:06 - evalscope - INFO: Getting reviews for subset: engineering
+2026-01-13 11:57:06 - evalscope - INFO: Reviewing 969 samples, if data is large, it may take a while.
+2026-01-13 11:57:06 - evalscope - INFO: Reviewing[mmlu_pro@engineering]:  100%| 969/969 [Elapsed: 00:00 < Remaining: 00:00, 2338.42it/s]
+2026-01-13 11:57:06 - evalscope - INFO: Finished reviewing subset: engineering. Total reviewed: 969
+2026-01-13 11:57:06 - evalscope - INFO: Aggregating scores for subset: engineering
+2026-01-13 11:57:06 - evalscope - INFO: Evaluating [mmlu_pro]  29%| 4/14 [Elapsed: 1:05:57 < Remaining: 2:59:52, 1079.26s/subset]
+2026-01-13 11:57:06 - evalscope - INFO: Evaluating subset: law
+2026-01-13 11:57:06 - evalscope - INFO: Getting predictions for subset: law
+2026-01-13 11:57:06 - evalscope - INFO: Processing 1101 samples, if data is large, it may take a while.
+2026-01-13 11:58:06 - evalscope - INFO: Predicting[mmlu_pro@law]:    8%| 87/1101 [Elapsed: 01:00 < Remaining: 11:40,  1.45it/s]
+2026-01-13 11:59:07 - evalscope - INFO: Predicting[mmlu_pro@law]:   16%| 177/1101 [Elapsed: 02:00 < Remaining: 10:12,  1.51it/s]
+2026-01-13 12:00:07 - evalscope - INFO: Predicting[mmlu_pro@law]:   25%| 270/1101 [Elapsed: 03:00 < Remaining: 08:11,  1.69it/s]
+2026-01-13 12:01:07 - evalscope - INFO: Predicting[mmlu_pro@law]:   33%| 361/1101 [Elapsed: 04:00 < Remaining: 07:52,  1.57it/s]
+2026-01-13 12:02:08 - evalscope - INFO: Predicting[mmlu_pro@law]:   41%| 449/1101 [Elapsed: 05:01 < Remaining: 06:43,  1.62it/s]
+2026-01-13 12:03:09 - evalscope - INFO: Predicting[mmlu_pro@law]:   50%| 549/1101 [Elapsed: 06:02 < Remaining: 05:20,  1.72it/s]
+2026-01-13 12:04:10 - evalscope - INFO: Predicting[mmlu_pro@law]:   58%| 643/1101 [Elapsed: 07:03 < Remaining: 05:19,  1.43it/s]
+2026-01-13 12:05:11 - evalscope - INFO: Predicting[mmlu_pro@law]:   65%| 712/1101 [Elapsed: 08:04 < Remaining: 04:33,  1.42it/s]
+2026-01-13 12:06:11 - evalscope - INFO: Predicting[mmlu_pro@law]:   74%| 810/1101 [Elapsed: 09:05 < Remaining: 04:00,  1.21it/s]
+2026-01-13 12:07:12 - evalscope - INFO: Predicting[mmlu_pro@law]:   82%| 903/1101 [Elapsed: 10:05 < Remaining: 01:56,  1.70it/s]
+2026-01-13 12:08:13 - evalscope - INFO: Predicting[mmlu_pro@law]:   90%| 990/1101 [Elapsed: 11:06 < Remaining: 01:26,  1.28it/s]
+2026-01-13 12:09:13 - evalscope - INFO: Predicting[mmlu_pro@law]:   98%| 1082/1101 [Elapsed: 12:07 < Remaining: 00:11,  1.71it/s]
+2026-01-13 12:09:27 - evalscope - INFO: Predicting[mmlu_pro@law]:  100%| 1101/1101 [Elapsed: 12:20 < Remaining: 00:00,  1.36it/s]
+2026-01-13 12:09:27 - evalscope - INFO: Finished getting predictions for subset: law.
+2026-01-13 12:09:27 - evalscope - INFO: Getting reviews for subset: law
+2026-01-13 12:09:27 - evalscope - INFO: Reviewing 1101 samples, if data is large, it may take a while.
+2026-01-13 12:09:27 - evalscope - INFO: Reviewing[mmlu_pro@law]:  100%| 1101/1101 [Elapsed: 00:00 < Remaining: 00:00, 2325.62it/s]
+2026-01-13 12:09:27 - evalscope - INFO: Finished reviewing subset: law. Total reviewed: 1101
+2026-01-13 12:09:27 - evalscope - INFO: Aggregating scores for subset: law
+2026-01-13 12:09:27 - evalscope - INFO: Evaluating [mmlu_pro]  36%| 5/14 [Elapsed: 1:18:18 < Remaining: 2:23:36, 957.36s/subset]
+2026-01-13 12:09:27 - evalscope - INFO: Evaluating subset: biology
+2026-01-13 12:09:27 - evalscope - INFO: Getting predictions for subset: biology
+2026-01-13 12:09:27 - evalscope - INFO: Processing 717 samples, if data is large, it may take a while.
+2026-01-13 12:10:27 - evalscope - INFO: Predicting[mmlu_pro@biology]:   12%| 89/717 [Elapsed: 01:00 < Remaining: 08:17,  1.26it/s]
+2026-01-13 12:11:28 - evalscope - INFO: Predicting[mmlu_pro@biology]:   28%| 199/717 [Elapsed: 02:00 < Remaining: 04:25,  1.95it/s]
+2026-01-13 12:12:28 - evalscope - INFO: Predicting[mmlu_pro@biology]:   42%| 304/717 [Elapsed: 03:00 < Remaining: 04:44,  1.45it/s]
+2026-01-13 12:13:28 - evalscope - INFO: Predicting[mmlu_pro@biology]:   58%| 417/717 [Elapsed: 04:00 < Remaining: 02:20,  2.13it/s]
+2026-01-13 12:14:28 - evalscope - INFO: Predicting[mmlu_pro@biology]:   73%| 523/717 [Elapsed: 05:00 < Remaining: 01:30,  2.15it/s]
+2026-01-13 12:15:28 - evalscope - INFO: Predicting[mmlu_pro@biology]:   83%| 596/717 [Elapsed: 06:00 < Remaining: 01:00,  2.01it/s]
+2026-01-13 12:16:28 - evalscope - INFO: Predicting[mmlu_pro@biology]:   99%| 707/717 [Elapsed: 07:01 < Remaining: 00:05,  1.69it/s]
+2026-01-13 12:16:42 - evalscope - INFO: Predicting[mmlu_pro@biology]:  100%| 717/717 [Elapsed: 07:14 < Remaining: 00:00,  1.70it/s]
+2026-01-13 12:16:42 - evalscope - INFO: Finished getting predictions for subset: biology.
+2026-01-13 12:16:42 - evalscope - INFO: Getting reviews for subset: biology
+2026-01-13 12:16:42 - evalscope - INFO: Reviewing 717 samples, if data is large, it may take a while.
+2026-01-13 12:16:42 - evalscope - INFO: Reviewing[mmlu_pro@biology]:  100%| 717/717 [Elapsed: 00:00 < Remaining: 00:00, 2396.14it/s]
+2026-01-13 12:16:42 - evalscope - INFO: Finished reviewing subset: biology. Total reviewed: 717
+2026-01-13 12:16:42 - evalscope - INFO: Aggregating scores for subset: biology
+2026-01-13 12:16:42 - evalscope - INFO: Evaluating [mmlu_pro]  43%| 6/14 [Elapsed: 1:25:34 < Remaining: 1:43:58, 779.81s/subset]
+2026-01-13 12:16:42 - evalscope - INFO: Evaluating subset: health
+2026-01-13 12:16:42 - evalscope - INFO: Getting predictions for subset: health
+2026-01-13 12:16:42 - evalscope - INFO: Processing 818 samples, if data is large, it may take a while.
+2026-01-13 12:17:43 - evalscope - INFO: Predicting[mmlu_pro@health]:   13%| 103/818 [Elapsed: 01:00 < Remaining: 06:44,  1.77it/s]
+2026-01-13 12:18:43 - evalscope - INFO: Predicting[mmlu_pro@health]:   27%| 223/818 [Elapsed: 02:00 < Remaining: 05:11,  1.91it/s]
+2026-01-13 12:19:43 - evalscope - INFO: Predicting[mmlu_pro@health]:   40%| 324/818 [Elapsed: 03:00 < Remaining: 05:02,  1.63it/s]
+2026-01-13 12:20:44 - evalscope - INFO: Predicting[mmlu_pro@health]:   53%| 436/818 [Elapsed: 04:00 < Remaining: 03:59,  1.60it/s]
+2026-01-13 12:21:44 - evalscope - INFO: Predicting[mmlu_pro@health]:   66%| 540/818 [Elapsed: 05:01 < Remaining: 03:22,  1.37it/s]
+2026-01-13 12:22:44 - evalscope - INFO: Predicting[mmlu_pro@health]:   78%| 639/818 [Elapsed: 06:01 < Remaining: 01:19,  2.25it/s]
+2026-01-13 12:23:44 - evalscope - INFO: Predicting[mmlu_pro@health]:   91%| 744/818 [Elapsed: 07:01 < Remaining: 00:36,  2.00it/s]
+2026-01-13 12:24:20 - evalscope - INFO: Predicting[mmlu_pro@health]:  100%| 818/818 [Elapsed: 07:37 < Remaining: 00:00,  2.33it/s]
+2026-01-13 12:24:20 - evalscope - INFO: Finished getting predictions for subset: health.
+2026-01-13 12:24:20 - evalscope - INFO: Getting reviews for subset: health
+2026-01-13 12:24:20 - evalscope - INFO: Reviewing 818 samples, if data is large, it may take a while.
+2026-01-13 12:24:21 - evalscope - INFO: Reviewing[mmlu_pro@health]:  100%| 818/818 [Elapsed: 00:00 < Remaining: 00:00, 2437.96it/s]
+2026-01-13 12:24:21 - evalscope - INFO: Finished reviewing subset: health. Total reviewed: 818
+2026-01-13 12:24:21 - evalscope - INFO: Aggregating scores for subset: health
+2026-01-13 12:24:21 - evalscope - INFO: Evaluating [mmlu_pro]  50%| 7/14 [Elapsed: 1:33:12 < Remaining: 1:18:43, 674.71s/subset]
+2026-01-13 12:24:21 - evalscope - INFO: Evaluating subset: physics
+2026-01-13 12:24:21 - evalscope - INFO: Getting predictions for subset: physics
+2026-01-13 12:24:21 - evalscope - INFO: Processing 1299 samples, if data is large, it may take a while.
+2026-01-13 12:25:21 - evalscope - INFO: Predicting[mmlu_pro@physics]:    4%| 55/1299 [Elapsed: 01:00 < Remaining: 16:07,  1.29it/s]
+2026-01-13 12:26:21 - evalscope - INFO: Predicting[mmlu_pro@physics]:   10%| 125/1299 [Elapsed: 02:00 < Remaining: 21:22,  1.09s/it]
+2026-01-13 12:27:22 - evalscope - INFO: Predicting[mmlu_pro@physics]:   15%| 197/1299 [Elapsed: 03:00 < Remaining: 19:44,  1.08s/it]
+2026-01-13 12:28:22 - evalscope - INFO: Predicting[mmlu_pro@physics]:   20%| 263/1299 [Elapsed: 04:01 < Remaining: 13:50,  1.25it/s]
+2026-01-13 12:29:23 - evalscope - INFO: Predicting[mmlu_pro@physics]:   25%| 329/1299 [Elapsed: 05:02 < Remaining: 18:31,  1.15s/it]
+2026-01-13 12:30:23 - evalscope - INFO: Predicting[mmlu_pro@physics]:   31%| 401/1299 [Elapsed: 06:02 < Remaining: 15:22,  1.03s/it]
+2026-01-13 12:31:23 - evalscope - INFO: Predicting[mmlu_pro@physics]:   35%| 458/1299 [Elapsed: 07:02 < Remaining: 10:17,  1.36it/s]
+2026-01-13 12:32:24 - evalscope - INFO: Predicting[mmlu_pro@physics]:   41%| 528/1299 [Elapsed: 08:02 < Remaining: 10:51,  1.18it/s]
+2026-01-13 12:33:24 - evalscope - INFO: Predicting[mmlu_pro@physics]:   44%| 574/1299 [Elapsed: 09:03 < Remaining: 13:46,  1.14s/it]
+2026-01-13 12:34:24 - evalscope - INFO: Predicting[mmlu_pro@physics]:   49%| 635/1299 [Elapsed: 10:03 < Remaining: 10:27,  1.06it/s]
+2026-01-13 12:35:24 - evalscope - INFO: Predicting[mmlu_pro@physics]:   52%| 678/1299 [Elapsed: 11:03 < Remaining: 07:03,  1.47it/s]
+2026-01-13 12:36:24 - evalscope - INFO: Predicting[mmlu_pro@physics]:   56%| 727/1299 [Elapsed: 12:03 < Remaining: 17:59,  1.89s/it]
+2026-01-13 12:37:24 - evalscope - INFO: Predicting[mmlu_pro@physics]:   60%| 785/1299 [Elapsed: 13:03 < Remaining: 03:55,  2.19it/s]
+2026-01-13 12:38:25 - evalscope - INFO: Predicting[mmlu_pro@physics]:   65%| 838/1299 [Elapsed: 14:03 < Remaining: 10:14,  1.33s/it]
+2026-01-13 12:39:25 - evalscope - INFO: Predicting[mmlu_pro@physics]:   70%| 907/1299 [Elapsed: 15:03 < Remaining: 06:20,  1.03it/s]
+2026-01-13 12:40:25 - evalscope - INFO: Predicting[mmlu_pro@physics]:   75%| 972/1299 [Elapsed: 16:04 < Remaining: 04:11,  1.30it/s]
+2026-01-13 12:41:25 - evalscope - INFO: Predicting[mmlu_pro@physics]:   80%| 1042/1299 [Elapsed: 17:04 < Remaining: 03:39,  1.17it/s]
+2026-01-13 12:42:25 - evalscope - INFO: Predicting[mmlu_pro@physics]:   85%| 1108/1299 [Elapsed: 18:04 < Remaining: 02:12,  1.44it/s]
+2026-01-13 12:43:25 - evalscope - INFO: Predicting[mmlu_pro@physics]:   91%| 1184/1299 [Elapsed: 19:04 < Remaining: 01:15,  1.53it/s]
+2026-01-13 12:44:25 - evalscope - INFO: Predicting[mmlu_pro@physics]:   96%| 1249/1299 [Elapsed: 20:04 < Remaining: 00:48,  1.03it/s]
+2026-01-13 12:45:26 - evalscope - INFO: Predicting[mmlu_pro@physics]:  100%| 1293/1299 [Elapsed: 21:04 < Remaining: 00:04,  1.24it/s]
+2026-01-13 12:45:44 - evalscope - INFO: Predicting[mmlu_pro@physics]:  100%| 1299/1299 [Elapsed: 21:23 < Remaining: 00:00,  2.66s/it]
+2026-01-13 12:45:44 - evalscope - INFO: Finished getting predictions for subset: physics.
+2026-01-13 12:45:44 - evalscope - INFO: Getting reviews for subset: physics
+2026-01-13 12:45:44 - evalscope - INFO: Reviewing 1299 samples, if data is large, it may take a while.
+2026-01-13 12:45:45 - evalscope - INFO: Reviewing[mmlu_pro@physics]:  100%| 1299/1299 [Elapsed: 00:00 < Remaining: 00:00, 2308.23it/s]
+2026-01-13 12:45:45 - evalscope - INFO: Finished reviewing subset: physics. Total reviewed: 1299
+2026-01-13 12:45:45 - evalscope - INFO: Aggregating scores for subset: physics
+2026-01-13 12:45:45 - evalscope - INFO: Evaluating [mmlu_pro]  57%| 8/14 [Elapsed: 1:54:36 < Remaining: 1:26:52, 868.70s/subset]
+2026-01-13 12:45:45 - evalscope - INFO: Evaluating subset: business
+2026-01-13 12:45:45 - evalscope - INFO: Getting predictions for subset: business
+2026-01-13 12:45:45 - evalscope - INFO: Processing 789 samples, if data is large, it may take a while.
+2026-01-13 12:46:45 - evalscope - INFO: Predicting[mmlu_pro@business]:   11%| 83/789 [Elapsed: 01:00 < Remaining: 07:56,  1.48it/s]
+2026-01-13 12:47:45 - evalscope - INFO: Predicting[mmlu_pro@business]:   21%| 167/789 [Elapsed: 02:00 < Remaining: 07:56,  1.30it/s]
+2026-01-13 12:48:45 - evalscope - INFO: Predicting[mmlu_pro@business]:   32%| 253/789 [Elapsed: 03:00 < Remaining: 06:28,  1.38it/s]
+2026-01-13 12:49:46 - evalscope - INFO: Predicting[mmlu_pro@business]:   40%| 312/789 [Elapsed: 04:00 < Remaining: 10:45,  1.35s/it]
+2026-01-13 12:50:46 - evalscope - INFO: Predicting[mmlu_pro@business]:   48%| 375/789 [Elapsed: 05:01 < Remaining: 05:42,  1.21it/s]
+2026-01-13 12:51:46 - evalscope - INFO: Predicting[mmlu_pro@business]:   58%| 456/789 [Elapsed: 06:01 < Remaining: 02:46,  2.00it/s]
+2026-01-13 12:52:46 - evalscope - INFO: Predicting[mmlu_pro@business]:   69%| 545/789 [Elapsed: 07:01 < Remaining: 02:02,  2.00it/s]
+2026-01-13 12:53:46 - evalscope - INFO: Predicting[mmlu_pro@business]:   80%| 631/789 [Elapsed: 08:01 < Remaining: 01:28,  1.78it/s]
+2026-01-13 12:54:46 - evalscope - INFO: Predicting[mmlu_pro@business]:   88%| 695/789 [Elapsed: 09:01 < Remaining: 00:51,  1.84it/s]
+2026-01-13 12:55:46 - evalscope - INFO: Predicting[mmlu_pro@business]:   98%| 771/789 [Elapsed: 10:01 < Remaining: 00:16,  1.08it/s]
+2026-01-13 12:56:09 - evalscope - INFO: Predicting[mmlu_pro@business]:  100%| 789/789 [Elapsed: 10:24 < Remaining: 00:00,  2.14s/it]
+2026-01-13 12:56:09 - evalscope - INFO: Finished getting predictions for subset: business.
+2026-01-13 12:56:09 - evalscope - INFO: Getting reviews for subset: business
+2026-01-13 12:56:09 - evalscope - INFO: Reviewing 789 samples, if data is large, it may take a while.
+2026-01-13 12:56:10 - evalscope - INFO: Reviewing[mmlu_pro@business]:  100%| 789/789 [Elapsed: 00:00 < Remaining: 00:00, 2545.14it/s]
+2026-01-13 12:56:10 - evalscope - INFO: Finished reviewing subset: business. Total reviewed: 789
+2026-01-13 12:56:10 - evalscope - INFO: Aggregating scores for subset: business
+2026-01-13 12:56:10 - evalscope - INFO: Evaluating [mmlu_pro]  64%| 9/14 [Elapsed: 2:05:01 < Remaining: 1:06:02, 792.46s/subset]
+2026-01-13 12:56:10 - evalscope - INFO: Evaluating subset: philosophy
+2026-01-13 12:56:10 - evalscope - INFO: Getting predictions for subset: philosophy
+2026-01-13 12:56:10 - evalscope - INFO: Processing 499 samples, if data is large, it may take a while.
+2026-01-13 12:57:10 - evalscope - INFO: Predicting[mmlu_pro@philosophy]:   20%| 100/499 [Elapsed: 01:00 < Remaining: 02:53,  2.29it/s]
+2026-01-13 12:58:10 - evalscope - INFO: Predicting[mmlu_pro@philosophy]:   42%| 208/499 [Elapsed: 02:00 < Remaining: 03:30,  1.38it/s]
+2026-01-13 12:59:10 - evalscope - INFO: Predicting[mmlu_pro@philosophy]:   67%| 334/499 [Elapsed: 03:00 < Remaining: 01:15,  2.18it/s]
+2026-01-13 13:00:10 - evalscope - INFO: Predicting[mmlu_pro@philosophy]:   89%| 444/499 [Elapsed: 04:00 < Remaining: 00:35,  1.55it/s]
+2026-01-13 13:00:36 - evalscope - INFO: Predicting[mmlu_pro@philosophy]:  100%| 499/499 [Elapsed: 04:25 < Remaining: 00:00,  2.53it/s]
+2026-01-13 13:00:36 - evalscope - INFO: Finished getting predictions for subset: philosophy.
+2026-01-13 13:00:36 - evalscope - INFO: Getting reviews for subset: philosophy
+2026-01-13 13:00:36 - evalscope - INFO: Reviewing 499 samples, if data is large, it may take a while.
+2026-01-13 13:00:36 - evalscope - INFO: Reviewing[mmlu_pro@philosophy]:  100%| 499/499 [Elapsed: 00:00 < Remaining: 00:00, 2446.68it/s]
+2026-01-13 13:00:36 - evalscope - INFO: Finished reviewing subset: philosophy. Total reviewed: 499
+2026-01-13 13:00:36 - evalscope - INFO: Aggregating scores for subset: philosophy
+2026-01-13 13:00:36 - evalscope - INFO: Evaluating [mmlu_pro]  71%| 10/14 [Elapsed: 2:09:27 < Remaining: 41:59, 629.98s/subset]
+2026-01-13 13:00:36 - evalscope - INFO: Evaluating subset: economics
+2026-01-13 13:00:36 - evalscope - INFO: Getting predictions for subset: economics
+2026-01-13 13:00:36 - evalscope - INFO: Processing 844 samples, if data is large, it may take a while.
+2026-01-13 13:01:36 - evalscope - INFO: Predicting[mmlu_pro@economics]:   15%| 125/844 [Elapsed: 01:00 < Remaining: 06:12,  1.93it/s]
+2026-01-13 13:02:36 - evalscope - INFO: Predicting[mmlu_pro@economics]:   29%| 245/844 [Elapsed: 02:00 < Remaining: 04:13,  2.36it/s]
+2026-01-13 13:03:37 - evalscope - INFO: Predicting[mmlu_pro@economics]:   44%| 369/844 [Elapsed: 03:01 < Remaining: 05:06,  1.55it/s]
+2026-01-13 13:04:38 - evalscope - INFO: Predicting[mmlu_pro@economics]:   57%| 480/844 [Elapsed: 04:02 < Remaining: 02:19,  2.61it/s]
+2026-01-13 13:05:38 - evalscope - INFO: Predicting[mmlu_pro@economics]:   67%| 565/844 [Elapsed: 05:02 < Remaining: 02:06,  2.21it/s]
+2026-01-13 13:06:39 - evalscope - INFO: Predicting[mmlu_pro@economics]:   81%| 681/844 [Elapsed: 06:03 < Remaining: 01:42,  1.59it/s]
+2026-01-13 13:07:39 - evalscope - INFO: Predicting[mmlu_pro@economics]:   95%| 804/844 [Elapsed: 07:03 < Remaining: 00:18,  2.13it/s]
+2026-01-13 13:08:00 - evalscope - INFO: Predicting[mmlu_pro@economics]:  100%| 844/844 [Elapsed: 07:23 < Remaining: 00:00,  1.86it/s]
+2026-01-13 13:08:00 - evalscope - INFO: Finished getting predictions for subset: economics.
+2026-01-13 13:08:00 - evalscope - INFO: Getting reviews for subset: economics
+2026-01-13 13:08:00 - evalscope - INFO: Reviewing 844 samples, if data is large, it may take a while.
+2026-01-13 13:08:00 - evalscope - INFO: Reviewing[mmlu_pro@economics]:  100%| 844/844 [Elapsed: 00:00 < Remaining: 00:00, 2365.03it/s]
+2026-01-13 13:08:00 - evalscope - INFO: Finished reviewing subset: economics. Total reviewed: 844
+2026-01-13 13:08:00 - evalscope - INFO: Aggregating scores for subset: economics
+2026-01-13 13:08:00 - evalscope - INFO: Evaluating [mmlu_pro]  79%| 11/14 [Elapsed: 2:16:51 < Remaining: 28:39, 573.15s/subset]
+2026-01-13 13:08:00 - evalscope - INFO: Evaluating subset: other
+2026-01-13 13:08:00 - evalscope - INFO: Getting predictions for subset: other
+2026-01-13 13:08:00 - evalscope - INFO: Processing 924 samples, if data is large, it may take a while.
+2026-01-13 13:09:01 - evalscope - INFO: Predicting[mmlu_pro@other]:   15%| 143/924 [Elapsed: 01:00 < Remaining: 06:16,  2.08it/s]
+2026-01-13 13:10:01 - evalscope - INFO: Predicting[mmlu_pro@other]:   32%| 295/924 [Elapsed: 02:00 < Remaining: 04:59,  2.10it/s]
+2026-01-13 13:11:01 - evalscope - INFO: Predicting[mmlu_pro@other]:   47%| 430/924 [Elapsed: 03:01 < Remaining: 03:30,  2.35it/s]
+2026-01-13 13:12:02 - evalscope - INFO: Predicting[mmlu_pro@other]:   61%| 561/924 [Elapsed: 04:01 < Remaining: 02:42,  2.23it/s]
+2026-01-13 13:13:02 - evalscope - INFO: Predicting[mmlu_pro@other]:   75%| 691/924 [Elapsed: 05:01 < Remaining: 01:24,  2.76it/s]
+2026-01-13 13:14:03 - evalscope - INFO: Predicting[mmlu_pro@other]:   90%| 833/924 [Elapsed: 06:02 < Remaining: 00:40,  2.25it/s]
+2026-01-13 13:15:03 - evalscope - INFO: Predicting[mmlu_pro@other]:   99%| 919/924 [Elapsed: 07:03 < Remaining: 00:04,  1.18it/s]
+2026-01-13 13:15:06 - evalscope - INFO: Predicting[mmlu_pro@other]:  100%| 924/924 [Elapsed: 07:06 < Remaining: 00:00,  1.13it/s]
+2026-01-13 13:15:06 - evalscope - INFO: Finished getting predictions for subset: other.
+2026-01-13 13:15:06 - evalscope - INFO: Getting reviews for subset: other
+2026-01-13 13:15:06 - evalscope - INFO: Reviewing 924 samples, if data is large, it may take a while.
+2026-01-13 13:15:06 - evalscope - INFO: Reviewing[mmlu_pro@other]:  100%| 924/924 [Elapsed: 00:00 < Remaining: 00:00, 2733.05it/s]
+2026-01-13 13:15:06 - evalscope - INFO: Finished reviewing subset: other. Total reviewed: 924
+2026-01-13 13:15:06 - evalscope - INFO: Aggregating scores for subset: other
+2026-01-13 13:15:06 - evalscope - INFO: Evaluating [mmlu_pro]  86%| 12/14 [Elapsed: 2:23:58 < Remaining: 17:37, 528.52s/subset]
+2026-01-13 13:15:06 - evalscope - INFO: Evaluating subset: psychology
+2026-01-13 13:15:06 - evalscope - INFO: Getting predictions for subset: psychology
+2026-01-13 13:15:06 - evalscope - INFO: Processing 798 samples, if data is large, it may take a while.
+2026-01-13 13:16:07 - evalscope - INFO: Predicting[mmlu_pro@psychology]:   17%| 134/798 [Elapsed: 01:00 < Remaining: 05:43,  1.93it/s]
+2026-01-13 13:17:07 - evalscope - INFO: Predicting[mmlu_pro@psychology]:   35%| 276/798 [Elapsed: 02:00 < Remaining: 02:36,  3.34it/s]
+2026-01-13 13:18:07 - evalscope - INFO: Predicting[mmlu_pro@psychology]:   53%| 423/798 [Elapsed: 03:00 < Remaining: 02:01,  3.08it/s]
+2026-01-13 13:19:07 - evalscope - INFO: Predicting[mmlu_pro@psychology]:   70%| 556/798 [Elapsed: 04:00 < Remaining: 02:22,  1.69it/s]
+2026-01-13 13:20:08 - evalscope - INFO: Predicting[mmlu_pro@psychology]:   86%| 689/798 [Elapsed: 05:01 < Remaining: 00:42,  2.59it/s]
+2026-01-13 13:20:52 - evalscope - INFO: Predicting[mmlu_pro@psychology]:  100%| 798/798 [Elapsed: 05:44 < Remaining: 00:00,  1.99it/s]
+2026-01-13 13:20:52 - evalscope - INFO: Finished getting predictions for subset: psychology.
+2026-01-13 13:20:52 - evalscope - INFO: Getting reviews for subset: psychology
+2026-01-13 13:20:52 - evalscope - INFO: Reviewing 798 samples, if data is large, it may take a while.
+2026-01-13 13:20:52 - evalscope - INFO: Reviewing[mmlu_pro@psychology]:  100%| 798/798 [Elapsed: 00:00 < Remaining: 00:00, 2518.32it/s]
+2026-01-13 13:20:52 - evalscope - INFO: Finished reviewing subset: psychology. Total reviewed: 798
+2026-01-13 13:20:52 - evalscope - INFO: Aggregating scores for subset: psychology
+2026-01-13 13:20:52 - evalscope - INFO: Evaluating [mmlu_pro]  93%| 13/14 [Elapsed: 2:29:43 < Remaining: 07:53, 473.04s/subset]
+2026-01-13 13:20:52 - evalscope - INFO: Evaluating subset: history
+2026-01-13 13:20:52 - evalscope - INFO: Getting predictions for subset: history
+2026-01-13 13:20:52 - evalscope - INFO: Processing 381 samples, if data is large, it may take a while.
+2026-01-13 13:21:53 - evalscope - INFO: Predicting[mmlu_pro@history]:   29%| 111/381 [Elapsed: 01:00 < Remaining: 02:13,  2.02it/s]
+2026-01-13 13:22:53 - evalscope - INFO: Predicting[mmlu_pro@history]:   59%| 223/381 [Elapsed: 02:01 < Remaining: 01:21,  1.95it/s]
+2026-01-13 13:23:53 - evalscope - INFO: Predicting[mmlu_pro@history]:   88%| 336/381 [Elapsed: 03:01 < Remaining: 00:22,  1.96it/s]
+2026-01-13 13:24:20 - evalscope - INFO: Predicting[mmlu_pro@history]:  100%| 381/381 [Elapsed: 03:27 < Remaining: 00:00,  1.24it/s]
+2026-01-13 13:24:20 - evalscope - INFO: Finished getting predictions for subset: history.
+2026-01-13 13:24:20 - evalscope - INFO: Getting reviews for subset: history
+2026-01-13 13:24:20 - evalscope - INFO: Reviewing 381 samples, if data is large, it may take a while.
+2026-01-13 13:24:20 - evalscope - INFO: Reviewing[mmlu_pro@history]:  100%| 381/381 [Elapsed: 00:00 < Remaining: 00:00, 1817.28it/s]
+2026-01-13 13:24:20 - evalscope - INFO: Finished reviewing subset: history. Total reviewed: 381
+2026-01-13 13:24:20 - evalscope - INFO: Aggregating scores for subset: history
+2026-01-13 13:24:20 - evalscope - INFO: Evaluating [mmlu_pro] 100%| 14/14 [Elapsed: 2:33:11 < Remaining: 00:00, 393.05s/subset]
+2026-01-13 13:24:20 - evalscope - INFO: Generating report...
+2026-01-13 13:24:20 - evalscope - INFO: 
+mmlu_pro report table:
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Model        | Dataset   | Metric   | Subset           |   Num |   Score | Cat.0   |
++==============+===========+==========+==================+=======+=========+=========+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | computer science |   410 |  0.6    | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | math             |  1351 |  0.7061 | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | chemistry        |  1132 |  0.5504 | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | engineering      |   969 |  0.3973 | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | law              |  1101 |  0.327  | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | biology          |   717 |  0.7127 | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | health           |   818 |  0.5721 | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | physics          |  1299 |  0.5866 | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | business         |   789 |  0.6527 | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | philosophy       |   499 |  0.4709 | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | economics        |   844 |  0.6836 | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | other            |   924 |  0.5227 | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | psychology       |   798 |  0.6454 | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | history          |   381 |  0.4751 | default |
++--------------+-----------+----------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc | OVERALL          | 12032 |  0.5664 | -       |
++--------------+-----------+----------+------------------+-------+---------+---------+ 
+
+2026-01-13 13:24:20 - evalscope - INFO: Skipping report analysis (`analysis_report=False`).
+2026-01-13 13:24:20 - evalscope - INFO: Dump report to: outputs/Qwen25_7B_RL_20260113_105107/20260113_105107/reports/Qwen25-7B-RL/mmlu_pro.json 
+
+2026-01-13 13:24:20 - evalscope - INFO: Benchmark mmlu_pro evaluation finished.
+2026-01-13 13:24:20 - evalscope - INFO: Start loading benchmark dataset: math_500
+2026-01-13 13:24:20 - evalscope - INFO: Start evaluating 5 subsets of the math_500: ['Level 1', 'Level 2', 'Level 3', 'Level 4', 'Level 5']
+2026-01-13 13:24:20 - evalscope - INFO: Evaluating subset: Level 1
+2026-01-13 13:24:20 - evalscope - INFO: Getting predictions for subset: Level 1
+2026-01-13 13:24:20 - evalscope - INFO: Processing 43 samples, if data is large, it may take a while.
+2026-01-13 13:25:20 - evalscope - INFO: Predicting[math_500@Level 1]:  100%| 43/43 [Elapsed: 01:00 < Remaining: 00:00,  1.47s/it]
+2026-01-13 13:25:20 - evalscope - INFO: Finished getting predictions for subset: Level 1.
+2026-01-13 13:25:20 - evalscope - INFO: Getting reviews for subset: Level 1
+2026-01-13 13:25:20 - evalscope - INFO: Reviewing 43 samples, if data is large, it may take a while.
+2026-01-13 13:25:21 - evalscope - INFO: Reviewing[math_500@Level 1]:  100%| 43/43 [Elapsed: 00:00 < Remaining: 00:00, 56.34it/s]
+2026-01-13 13:25:21 - evalscope - INFO: Finished reviewing subset: Level 1. Total reviewed: 43
+2026-01-13 13:25:21 - evalscope - INFO: Aggregating scores for subset: Level 1
+2026-01-13 13:25:21 - evalscope - INFO: Evaluating [math_500]  20%| 1/5 [Elapsed: 01:00 < Remaining: 04:03, 60.81s/subset]
+2026-01-13 13:25:21 - evalscope - INFO: Evaluating subset: Level 2
+2026-01-13 13:25:21 - evalscope - INFO: Getting predictions for subset: Level 2
+2026-01-13 13:25:21 - evalscope - INFO: Processing 90 samples, if data is large, it may take a while.
+2026-01-13 13:26:21 - evalscope - INFO: Predicting[math_500@Level 2]:   71%| 64/90 [Elapsed: 01:00 < Remaining: 00:19,  1.31it/s]
+2026-01-13 13:26:51 - evalscope - INFO: Predicting[math_500@Level 2]:  100%| 90/90 [Elapsed: 01:30 < Remaining: 00:00,  1.09it/s]
+2026-01-13 13:26:51 - evalscope - INFO: Finished getting predictions for subset: Level 2.
+2026-01-13 13:26:51 - evalscope - INFO: Getting reviews for subset: Level 2
+2026-01-13 13:26:51 - evalscope - INFO: Reviewing 90 samples, if data is large, it may take a while.
+2026-01-13 13:26:52 - evalscope - INFO: Reviewing[math_500@Level 2]:  100%| 90/90 [Elapsed: 00:00 < Remaining: 00:00, 219.96it/s]
+2026-01-13 13:26:52 - evalscope - INFO: Finished reviewing subset: Level 2. Total reviewed: 90
+2026-01-13 13:26:52 - evalscope - INFO: Aggregating scores for subset: Level 2
+2026-01-13 13:26:52 - evalscope - INFO: Evaluating [math_500]  40%| 2/5 [Elapsed: 02:31 < Remaining: 03:55, 78.39s/subset]
+2026-01-13 13:26:52 - evalscope - INFO: Evaluating subset: Level 3
+2026-01-13 13:26:52 - evalscope - INFO: Getting predictions for subset: Level 3
+2026-01-13 13:26:52 - evalscope - INFO: Processing 105 samples, if data is large, it may take a while.
+2026-01-13 13:27:52 - evalscope - INFO: Predicting[math_500@Level 3]:   55%| 58/105 [Elapsed: 01:00 < Remaining: 00:43,  1.09it/s]
+2026-01-13 13:28:51 - evalscope - INFO: Predicting[math_500@Level 3]:  100%| 105/105 [Elapsed: 01:58 < Remaining: 00:00,  1.60s/it]
+2026-01-13 13:28:51 - evalscope - INFO: Finished getting predictions for subset: Level 3.
+2026-01-13 13:28:51 - evalscope - INFO: Getting reviews for subset: Level 3
+2026-01-13 13:28:51 - evalscope - INFO: Reviewing 105 samples, if data is large, it may take a while.
+2026-01-13 13:28:51 - evalscope - INFO: Reviewing[math_500@Level 3]:  100%| 105/105 [Elapsed: 00:00 < Remaining: 00:00, 361.25it/s]
+2026-01-13 13:28:51 - evalscope - INFO: Finished reviewing subset: Level 3. Total reviewed: 105
+2026-01-13 13:28:51 - evalscope - INFO: Aggregating scores for subset: Level 3
+2026-01-13 13:28:51 - evalscope - INFO: Evaluating [math_500]  60%| 3/5 [Elapsed: 04:30 < Remaining: 03:14, 97.07s/subset]
+2026-01-13 13:28:51 - evalscope - INFO: Evaluating subset: Level 4
+2026-01-13 13:28:51 - evalscope - INFO: Getting predictions for subset: Level 4
+2026-01-13 13:28:51 - evalscope - INFO: Processing 128 samples, if data is large, it may take a while.
+2026-01-13 13:29:51 - evalscope - INFO: Predicting[math_500@Level 4]:   33%| 42/128 [Elapsed: 01:00 < Remaining: 02:10,  1.52s/it]
+2026-01-13 13:30:51 - evalscope - INFO: Predicting[math_500@Level 4]:   68%| 87/128 [Elapsed: 02:00 < Remaining: 00:51,  1.26s/it]
+2026-01-13 13:31:50 - evalscope - INFO: Predicting[math_500@Level 4]:  100%| 128/128 [Elapsed: 02:58 < Remaining: 00:00,  3.36s/it]
+2026-01-13 13:31:50 - evalscope - INFO: Finished getting predictions for subset: Level 4.
+2026-01-13 13:31:50 - evalscope - INFO: Getting reviews for subset: Level 4
+2026-01-13 13:31:50 - evalscope - INFO: Reviewing 128 samples, if data is large, it may take a while.
+2026-01-13 13:31:50 - evalscope - INFO: Reviewing[math_500@Level 4]:  100%| 128/128 [Elapsed: 00:00 < Remaining: 00:00, 338.30it/s]
+2026-01-13 13:31:50 - evalscope - INFO: Finished reviewing subset: Level 4. Total reviewed: 128
+2026-01-13 13:31:50 - evalscope - INFO: Aggregating scores for subset: Level 4
+2026-01-13 13:31:50 - evalscope - INFO: Evaluating [math_500]  80%| 4/5 [Elapsed: 07:29 < Remaining: 02:09, 129.45s/subset]
+2026-01-13 13:31:50 - evalscope - INFO: Evaluating subset: Level 5
+2026-01-13 13:31:50 - evalscope - INFO: Getting predictions for subset: Level 5
+2026-01-13 13:31:50 - evalscope - INFO: Processing 134 samples, if data is large, it may take a while.
+2026-01-13 13:32:50 - evalscope - INFO: Predicting[math_500@Level 5]:   24%| 32/134 [Elapsed: 01:00 < Remaining: 01:58,  1.16s/it]
+2026-01-13 13:33:50 - evalscope - INFO: Predicting[math_500@Level 5]:   54%| 73/134 [Elapsed: 02:00 < Remaining: 01:32,  1.52s/it]
+2026-01-13 13:34:50 - evalscope - INFO: Predicting[math_500@Level 5]:   75%| 101/134 [Elapsed: 03:00 < Remaining: 02:09,  3.94s/it]
+2026-01-13 13:35:40 - evalscope - INFO: Predicting[math_500@Level 5]:  100%| 134/134 [Elapsed: 03:49 < Remaining: 00:00,  1.74s/it]
+2026-01-13 13:35:40 - evalscope - INFO: Finished getting predictions for subset: Level 5.
+2026-01-13 13:35:40 - evalscope - INFO: Getting reviews for subset: Level 5
+2026-01-13 13:35:40 - evalscope - INFO: Reviewing 134 samples, if data is large, it may take a while.
+2026-01-13 13:35:41 - evalscope - INFO: Reviewing[math_500@Level 5]:  100%| 134/134 [Elapsed: 00:00 < Remaining: 00:00, 146.08it/s]
+2026-01-13 13:35:41 - evalscope - INFO: Finished reviewing subset: Level 5. Total reviewed: 134
+2026-01-13 13:35:41 - evalscope - INFO: Aggregating scores for subset: Level 5
+2026-01-13 13:35:41 - evalscope - INFO: Evaluating [math_500] 100%| 5/5 [Elapsed: 11:20 < Remaining: 00:00, 166.03s/subset]
+2026-01-13 13:35:41 - evalscope - INFO: Generating report...
+2026-01-13 13:35:41 - evalscope - INFO: 
+math_500 report table:
++--------------+-----------+----------+----------+-------+---------+---------+
+| Model        | Dataset   | Metric   | Subset   |   Num |   Score | Cat.0   |
++==============+===========+==========+==========+=======+=========+=========+
+| Qwen25-7B-RL | math_500  | mean_acc | Level 1  |    43 |  1      | default |
++--------------+-----------+----------+----------+-------+---------+---------+
+| Qwen25-7B-RL | math_500  | mean_acc | Level 2  |    90 |  0.8889 | default |
++--------------+-----------+----------+----------+-------+---------+---------+
+| Qwen25-7B-RL | math_500  | mean_acc | Level 3  |   105 |  0.8667 | default |
++--------------+-----------+----------+----------+-------+---------+---------+
+| Qwen25-7B-RL | math_500  | mean_acc | Level 4  |   128 |  0.8047 | default |
++--------------+-----------+----------+----------+-------+---------+---------+
+| Qwen25-7B-RL | math_500  | mean_acc | Level 5  |   134 |  0.4851 | default |
++--------------+-----------+----------+----------+-------+---------+---------+
+| Qwen25-7B-RL | math_500  | mean_acc | OVERALL  |   500 |  0.764  | -       |
++--------------+-----------+----------+----------+-------+---------+---------+ 
+
+2026-01-13 13:35:41 - evalscope - INFO: Skipping report analysis (`analysis_report=False`).
+2026-01-13 13:35:41 - evalscope - INFO: Dump report to: outputs/Qwen25_7B_RL_20260113_105107/20260113_105107/reports/Qwen25-7B-RL/math_500.json 
+
+2026-01-13 13:35:41 - evalscope - INFO: Benchmark math_500 evaluation finished.
+2026-01-13 13:35:41 - evalscope - INFO: Start loading benchmark dataset: ifeval
+2026-01-13 13:35:41 - evalscope - INFO: Start evaluating 1 subsets of the ifeval: ['default']
+2026-01-13 13:35:41 - evalscope - INFO: Evaluating subset: default
+2026-01-13 13:35:41 - evalscope - INFO: Getting predictions for subset: default
+2026-01-13 13:35:41 - evalscope - INFO: Processing 541 samples, if data is large, it may take a while.
+2026-01-13 13:36:42 - evalscope - INFO: Predicting[ifeval@default]:   18%| 100/541 [Elapsed: 01:00 < Remaining: 03:37,  2.03it/s]
+2026-01-13 13:37:42 - evalscope - INFO: Predicting[ifeval@default]:   39%| 209/541 [Elapsed: 02:00 < Remaining: 02:15,  2.46it/s]
+2026-01-13 13:38:43 - evalscope - INFO: Predicting[ifeval@default]:   63%| 340/541 [Elapsed: 03:01 < Remaining: 01:35,  2.11it/s]
+2026-01-13 13:39:43 - evalscope - INFO: Predicting[ifeval@default]:   79%| 430/541 [Elapsed: 04:01 < Remaining: 01:07,  1.65it/s]
+2026-01-13 13:40:43 - evalscope - INFO: Predicting[ifeval@default]:   96%| 522/541 [Elapsed: 05:02 < Remaining: 00:13,  1.38it/s]
+2026-01-13 13:41:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 539/541 [Elapsed: 06:02 < Remaining: 00:01,  1.22it/s]
+2026-01-13 13:42:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 539/541 [Elapsed: 07:02 < Remaining: 00:01,  1.22it/s]
+2026-01-13 13:43:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 08:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:44:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 09:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:45:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 10:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:46:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 11:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:47:11 - evalscope - WARNING: Attempt 1 / 5 failed: stream timeout. Retrying...
+2026-01-13 13:47:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 12:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:48:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 13:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:49:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 14:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:50:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 15:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:51:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 16:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:52:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 17:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:53:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 18:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:54:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 19:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:55:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 20:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:56:23 - evalscope - WARNING: Attempt 2 / 5 failed: stream timeout. Retrying...
+2026-01-13 13:56:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 21:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:57:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 22:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:58:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 23:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 13:59:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 24:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:00:43 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 25:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:01:44 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 26:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:02:44 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 27:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:03:44 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 28:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:04:44 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 29:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:05:34 - evalscope - WARNING: Attempt 3 / 5 failed: stream timeout. Retrying...
+2026-01-13 14:05:44 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 30:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:06:44 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 31:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:07:44 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 32:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:08:44 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 33:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:09:44 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 34:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:10:44 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 35:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:11:44 - evalscope - INFO: Predicting[ifeval@default]:  100%| 540/541 [Elapsed: 36:02 < Remaining: 00:19, 19.18s/it]
+2026-01-13 14:11:47 - evalscope - INFO: Predicting[ifeval@default]:  100%| 541/541 [Elapsed: 36:05 < Remaining: 00:00, 295.02s/it]
+2026-01-13 14:11:47 - evalscope - INFO: Finished getting predictions for subset: default.
+2026-01-13 14:11:47 - evalscope - INFO: Getting reviews for subset: default
+2026-01-13 14:11:47 - evalscope - INFO: Reviewing 541 samples, if data is large, it may take a while.
+2026-01-13 14:11:50 - evalscope - INFO: Reviewing[ifeval@default]:  100%| 541/541 [Elapsed: 00:02 < Remaining: 00:00, 15.82it/s]
+2026-01-13 14:11:50 - evalscope - INFO: Finished reviewing subset: default. Total reviewed: 541
+2026-01-13 14:11:50 - evalscope - INFO: Aggregating scores for subset: default
+2026-01-13 14:11:50 - evalscope - INFO: Evaluating [ifeval] 100%| 1/1 [Elapsed: 36:08 < Remaining: 00:00, 2168.46s/subset]
+2026-01-13 14:11:50 - evalscope - INFO: Generating report...
+2026-01-13 14:11:50 - evalscope - INFO: 
+ifeval report table:
++--------------+-----------+--------------------------+----------+-------+---------+---------+
+| Model        | Dataset   | Metric                   | Subset   |   Num |   Score | Cat.0   |
++==============+===========+==========================+==========+=======+=========+=========+
+| Qwen25-7B-RL | ifeval    | mean_prompt_level_strict | default  |   541 |  0.7283 | default |
++--------------+-----------+--------------------------+----------+-------+---------+---------+
+| Qwen25-7B-RL | ifeval    | mean_inst_level_strict   | default  |   541 |  0.8152 | default |
++--------------+-----------+--------------------------+----------+-------+---------+---------+
+| Qwen25-7B-RL | ifeval    | mean_prompt_level_loose  | default  |   541 |  0.7486 | default |
++--------------+-----------+--------------------------+----------+-------+---------+---------+
+| Qwen25-7B-RL | ifeval    | mean_inst_level_loose    | default  |   541 |  0.8299 | default |
++--------------+-----------+--------------------------+----------+-------+---------+---------+ 
+
+2026-01-13 14:11:50 - evalscope - INFO: Skipping report analysis (`analysis_report=False`).
+2026-01-13 14:11:50 - evalscope - INFO: Dump report to: outputs/Qwen25_7B_RL_20260113_105107/20260113_105107/reports/Qwen25-7B-RL/ifeval.json 
+
+2026-01-13 14:11:50 - evalscope - INFO: Benchmark ifeval evaluation finished.
+2026-01-13 14:11:50 - evalscope - INFO: Start loading benchmark dataset: ceval
+2026-01-13 14:11:50 - evalscope - INFO: Start evaluating 52 subsets of the ceval: ['computer_network', 'operating_system', 'computer_architecture', 'college_programming', 'college_physics', 'college_chemistry', 'advanced_mathematics', 'probability_and_statistics', 'discrete_mathematics', 'electrical_engineer', 'metrology_engineer', 'high_school_mathematics', 'high_school_physics', 'high_school_chemistry', 'high_school_biology', 'middle_school_mathematics', 'middle_school_biology', 'middle_school_physics', 'middle_school_chemistry', 'veterinary_medicine', 'college_economics', 'business_administration', 'marxism', 'mao_zedong_thought', 'education_science', 'teacher_qualification', 'high_school_politics', 'high_school_geography', 'middle_school_politics', 'middle_school_geography', 'modern_chinese_history', 'ideological_and_moral_cultivation', 'logic', 'law', 'chinese_language_and_literature', 'art_studies', 'professional_tour_guide', 'legal_professional', 'high_school_chinese', 'high_school_history', 'middle_school_history', 'civil_servant', 'sports_science', 'plant_protection', 'basic_medicine', 'clinical_medicine', 'urban_and_rural_planner', 'accountant', 'fire_engineer', 'environmental_impact_assessment_engineer', 'tax_accountant', 'physician']
+2026-01-13 14:11:50 - evalscope - INFO: Evaluating subset: computer_network
+2026-01-13 14:11:50 - evalscope - INFO: Getting predictions for subset: computer_network
+2026-01-13 14:11:50 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:11:55 - evalscope - INFO: Predicting[ceval@computer_network]:  100%| 19/19 [Elapsed: 00:05 < Remaining: 00:00,  4.17it/s]
+2026-01-13 14:11:55 - evalscope - INFO: Finished getting predictions for subset: computer_network.
+2026-01-13 14:11:55 - evalscope - INFO: Getting reviews for subset: computer_network
+2026-01-13 14:11:55 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:11:55 - evalscope - WARNING: No valid answer found in prediction: 解析：1. 电路交换的确会在发送与接收方之间预留一条专用的物理链路，直到通话结束才会释放，因此选项A正确。
+2. 数据报交换方式中，每个数据包独立寻址并传输，在传输过程中可能会因为不同的路径导致分组乱序，选项B正确。
+3. 数据报交换确实可能因为不同的路径选择导致分组乱序，选项C重复了B的内容，但表述上没有错误。
+4. 报文交换方式中，由于需要将整个报文存储在中间节点的缓存中，确实需要较大的缓存空间，选项D正确。
+
+综上所述，所有选项的描述都是正确的，题目要求选择错误的叙述，但实际上没有错误项。
+
+答案：[D]
+2026-01-13 14:11:56 - evalscope - INFO: Reviewing[ceval@computer_network]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2285.46it/s]
+2026-01-13 14:11:56 - evalscope - INFO: Finished reviewing subset: computer_network. Total reviewed: 19
+2026-01-13 14:11:56 - evalscope - INFO: Aggregating scores for subset: computer_network
+2026-01-13 14:11:56 - evalscope - INFO: Evaluating subset: operating_system
+2026-01-13 14:11:56 - evalscope - INFO: Getting predictions for subset: operating_system
+2026-01-13 14:11:56 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:12:00 - evalscope - INFO: Predicting[ceval@operating_system]:  100%| 19/19 [Elapsed: 00:04 < Remaining: 00:00,  4.34it/s]
+2026-01-13 14:12:00 - evalscope - INFO: Finished getting predictions for subset: operating_system.
+2026-01-13 14:12:00 - evalscope - INFO: Getting reviews for subset: operating_system
+2026-01-13 14:12:00 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:12:00 - evalscope - WARNING: No valid answer found in prediction: 问题：在Unix的两个文件系统之间建立文件或目录的链接命令是____。
+选项：
+A. ln
+B. ln –s
+C. ls –n
+D. ls –i
+解析：1. 在Unix系统中，`ln` 命令用于创建链接文件，`ln -s` 创建的是符号链接，但这两个命令都只能在同一文件系统中使用。而跨文件系统链接需要使用特殊的方法，通常是通过挂载点来实现，而不是直接使用 `ln` 或 `ln -s` 命令。
+2. 实际上，Unix系统本身并不直接支持跨文件系统的硬链接或符号链接。要实现跨文件系统链接，通常需要通过复制文件或使用其他方法间接实现。
+
+答案：无直接选项，但在给定选项中，最接近的答案是 A. ln，尽管它不适用于跨文件系统链接。
+2026-01-13 14:12:00 - evalscope - INFO: Reviewing[ceval@operating_system]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2659.05it/s]
+2026-01-13 14:12:00 - evalscope - INFO: Finished reviewing subset: operating_system. Total reviewed: 19
+2026-01-13 14:12:00 - evalscope - INFO: Aggregating scores for subset: operating_system
+2026-01-13 14:12:00 - evalscope - INFO: Evaluating subset: computer_architecture
+2026-01-13 14:12:00 - evalscope - INFO: Getting predictions for subset: computer_architecture
+2026-01-13 14:12:00 - evalscope - INFO: Processing 21 samples, if data is large, it may take a while.
+2026-01-13 14:12:04 - evalscope - INFO: Predicting[ceval@computer_architecture]:  100%| 21/21 [Elapsed: 00:04 < Remaining: 00:00,  4.64it/s]
+2026-01-13 14:12:04 - evalscope - INFO: Finished getting predictions for subset: computer_architecture.
+2026-01-13 14:12:04 - evalscope - INFO: Getting reviews for subset: computer_architecture
+2026-01-13 14:12:04 - evalscope - INFO: Reviewing 21 samples, if data is large, it may take a while.
+2026-01-13 14:12:04 - evalscope - INFO: Reviewing[ceval@computer_architecture]:  100%| 21/21 [Elapsed: 00:00 < Remaining: 00:00, 2996.03it/s]
+2026-01-13 14:12:04 - evalscope - INFO: Finished reviewing subset: computer_architecture. Total reviewed: 21
+2026-01-13 14:12:04 - evalscope - INFO: Aggregating scores for subset: computer_architecture
+2026-01-13 14:12:04 - evalscope - INFO: Evaluating subset: college_programming
+2026-01-13 14:12:04 - evalscope - INFO: Getting predictions for subset: college_programming
+2026-01-13 14:12:04 - evalscope - INFO: Processing 37 samples, if data is large, it may take a while.
+2026-01-13 14:12:13 - evalscope - INFO: Predicting[ceval@college_programming]:  100%| 37/37 [Elapsed: 00:08 < Remaining: 00:00,  3.65it/s]
+2026-01-13 14:12:13 - evalscope - INFO: Finished getting predictions for subset: college_programming.
+2026-01-13 14:12:13 - evalscope - INFO: Getting reviews for subset: college_programming
+2026-01-13 14:12:13 - evalscope - INFO: Reviewing 37 samples, if data is large, it may take a while.
+2026-01-13 14:12:13 - evalscope - INFO: Reviewing[ceval@college_programming]:  100%| 37/37 [Elapsed: 00:00 < Remaining: 00:00, 2704.02it/s]
+2026-01-13 14:12:13 - evalscope - INFO: Finished reviewing subset: college_programming. Total reviewed: 37
+2026-01-13 14:12:13 - evalscope - INFO: Aggregating scores for subset: college_programming
+2026-01-13 14:12:13 - evalscope - INFO: Evaluating subset: college_physics
+2026-01-13 14:12:13 - evalscope - INFO: Getting predictions for subset: college_physics
+2026-01-13 14:12:13 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:12:22 - evalscope - INFO: Predicting[ceval@college_physics]:  100%| 19/19 [Elapsed: 00:09 < Remaining: 00:00,  2.66it/s]
+2026-01-13 14:12:22 - evalscope - INFO: Finished getting predictions for subset: college_physics.
+2026-01-13 14:12:22 - evalscope - INFO: Getting reviews for subset: college_physics
+2026-01-13 14:12:22 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:12:22 - evalscope - INFO: Reviewing[ceval@college_physics]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2768.90it/s]
+2026-01-13 14:12:22 - evalscope - INFO: Finished reviewing subset: college_physics. Total reviewed: 19
+2026-01-13 14:12:22 - evalscope - INFO: Aggregating scores for subset: college_physics
+2026-01-13 14:12:22 - evalscope - INFO: Evaluating [ceval]  10%| 5/52 [Elapsed: 00:32 < Remaining: 05:46,  7.37s/subset]
+2026-01-13 14:12:22 - evalscope - INFO: Evaluating subset: college_chemistry
+2026-01-13 14:12:22 - evalscope - INFO: Getting predictions for subset: college_chemistry
+2026-01-13 14:12:22 - evalscope - INFO: Processing 24 samples, if data is large, it may take a while.
+2026-01-13 14:12:36 - evalscope - INFO: Predicting[ceval@college_chemistry]:  100%| 24/24 [Elapsed: 00:13 < Remaining: 00:00,  1.63it/s]
+2026-01-13 14:12:36 - evalscope - INFO: Finished getting predictions for subset: college_chemistry.
+2026-01-13 14:12:36 - evalscope - INFO: Getting reviews for subset: college_chemistry
+2026-01-13 14:12:36 - evalscope - INFO: Reviewing 24 samples, if data is large, it may take a while.
+2026-01-13 14:12:36 - evalscope - INFO: Reviewing[ceval@college_chemistry]:  100%| 24/24 [Elapsed: 00:00 < Remaining: 00:00, 2873.88it/s]
+2026-01-13 14:12:36 - evalscope - INFO: Finished reviewing subset: college_chemistry. Total reviewed: 24
+2026-01-13 14:12:36 - evalscope - INFO: Aggregating scores for subset: college_chemistry
+2026-01-13 14:12:36 - evalscope - INFO: Evaluating subset: advanced_mathematics
+2026-01-13 14:12:36 - evalscope - INFO: Getting predictions for subset: advanced_mathematics
+2026-01-13 14:12:36 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:13:06 - evalscope - INFO: Predicting[ceval@advanced_mathematics]:  100%| 19/19 [Elapsed: 00:30 < Remaining: 00:00,  1.09it/s]
+2026-01-13 14:13:06 - evalscope - INFO: Finished getting predictions for subset: advanced_mathematics.
+2026-01-13 14:13:06 - evalscope - INFO: Getting reviews for subset: advanced_mathematics
+2026-01-13 14:13:06 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:13:07 - evalscope - INFO: Reviewing[ceval@advanced_mathematics]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 1966.39it/s]
+2026-01-13 14:13:07 - evalscope - INFO: Finished reviewing subset: advanced_mathematics. Total reviewed: 19
+2026-01-13 14:13:07 - evalscope - INFO: Aggregating scores for subset: advanced_mathematics
+2026-01-13 14:13:07 - evalscope - INFO: Evaluating [ceval]  13%| 7/52 [Elapsed: 01:16 < Remaining: 12:18, 16.42s/subset]
+2026-01-13 14:13:07 - evalscope - INFO: Evaluating subset: probability_and_statistics
+2026-01-13 14:13:07 - evalscope - INFO: Getting predictions for subset: probability_and_statistics
+2026-01-13 14:13:07 - evalscope - INFO: Processing 18 samples, if data is large, it may take a while.
+2026-01-13 14:13:28 - evalscope - INFO: Predicting[ceval@probability_and_statistics]:  100%| 18/18 [Elapsed: 00:21 < Remaining: 00:00,  1.11s/it]
+2026-01-13 14:13:28 - evalscope - INFO: Finished getting predictions for subset: probability_and_statistics.
+2026-01-13 14:13:28 - evalscope - INFO: Getting reviews for subset: probability_and_statistics
+2026-01-13 14:13:28 - evalscope - INFO: Reviewing 18 samples, if data is large, it may take a while.
+2026-01-13 14:13:28 - evalscope - INFO: Reviewing[ceval@probability_and_statistics]:  100%| 18/18 [Elapsed: 00:00 < Remaining: 00:00, 1934.74it/s]
+2026-01-13 14:13:28 - evalscope - INFO: Finished reviewing subset: probability_and_statistics. Total reviewed: 18
+2026-01-13 14:13:28 - evalscope - INFO: Aggregating scores for subset: probability_and_statistics
+2026-01-13 14:13:28 - evalscope - INFO: Evaluating subset: discrete_mathematics
+2026-01-13 14:13:28 - evalscope - INFO: Getting predictions for subset: discrete_mathematics
+2026-01-13 14:13:28 - evalscope - INFO: Processing 16 samples, if data is large, it may take a while.
+2026-01-13 14:13:34 - evalscope - INFO: Predicting[ceval@discrete_mathematics]:  100%| 16/16 [Elapsed: 00:06 < Remaining: 00:00,  2.48it/s]
+2026-01-13 14:13:34 - evalscope - INFO: Finished getting predictions for subset: discrete_mathematics.
+2026-01-13 14:13:34 - evalscope - INFO: Getting reviews for subset: discrete_mathematics
+2026-01-13 14:13:34 - evalscope - INFO: Reviewing 16 samples, if data is large, it may take a while.
+2026-01-13 14:13:34 - evalscope - INFO: Reviewing[ceval@discrete_mathematics]:  100%| 16/16 [Elapsed: 00:00 < Remaining: 00:00, 1933.03it/s]
+2026-01-13 14:13:34 - evalscope - INFO: Finished reviewing subset: discrete_mathematics. Total reviewed: 16
+2026-01-13 14:13:34 - evalscope - INFO: Aggregating scores for subset: discrete_mathematics
+2026-01-13 14:13:34 - evalscope - INFO: Evaluating subset: electrical_engineer
+2026-01-13 14:13:34 - evalscope - INFO: Getting predictions for subset: electrical_engineer
+2026-01-13 14:13:34 - evalscope - INFO: Processing 37 samples, if data is large, it may take a while.
+2026-01-13 14:13:43 - evalscope - INFO: Predicting[ceval@electrical_engineer]:  100%| 37/37 [Elapsed: 00:08 < Remaining: 00:00,  6.35it/s]
+2026-01-13 14:13:43 - evalscope - INFO: Finished getting predictions for subset: electrical_engineer.
+2026-01-13 14:13:43 - evalscope - INFO: Getting reviews for subset: electrical_engineer
+2026-01-13 14:13:43 - evalscope - INFO: Reviewing 37 samples, if data is large, it may take a while.
+2026-01-13 14:13:43 - evalscope - INFO: Reviewing[ceval@electrical_engineer]:  100%| 37/37 [Elapsed: 00:00 < Remaining: 00:00, 2571.53it/s]
+2026-01-13 14:13:43 - evalscope - INFO: Finished reviewing subset: electrical_engineer. Total reviewed: 37
+2026-01-13 14:13:43 - evalscope - INFO: Aggregating scores for subset: electrical_engineer
+2026-01-13 14:13:43 - evalscope - INFO: Evaluating [ceval]  19%| 10/52 [Elapsed: 01:52 < Remaining: 08:44, 12.49s/subset]
+2026-01-13 14:13:43 - evalscope - INFO: Evaluating subset: metrology_engineer
+2026-01-13 14:13:43 - evalscope - INFO: Getting predictions for subset: metrology_engineer
+2026-01-13 14:13:43 - evalscope - INFO: Processing 24 samples, if data is large, it may take a while.
+2026-01-13 14:13:49 - evalscope - INFO: Predicting[ceval@metrology_engineer]:  100%| 24/24 [Elapsed: 00:06 < Remaining: 00:00,  4.13it/s]
+2026-01-13 14:13:49 - evalscope - INFO: Finished getting predictions for subset: metrology_engineer.
+2026-01-13 14:13:49 - evalscope - INFO: Getting reviews for subset: metrology_engineer
+2026-01-13 14:13:49 - evalscope - INFO: Reviewing 24 samples, if data is large, it may take a while.
+2026-01-13 14:13:49 - evalscope - INFO: Reviewing[ceval@metrology_engineer]:  100%| 24/24 [Elapsed: 00:00 < Remaining: 00:00, 3135.64it/s]
+2026-01-13 14:13:49 - evalscope - INFO: Finished reviewing subset: metrology_engineer. Total reviewed: 24
+2026-01-13 14:13:49 - evalscope - INFO: Aggregating scores for subset: metrology_engineer
+2026-01-13 14:13:49 - evalscope - INFO: Evaluating subset: high_school_mathematics
+2026-01-13 14:13:49 - evalscope - INFO: Getting predictions for subset: high_school_mathematics
+2026-01-13 14:13:49 - evalscope - INFO: Processing 18 samples, if data is large, it may take a while.
+2026-01-13 14:14:02 - evalscope - INFO: Predicting[ceval@high_school_mathematics]:  100%| 18/18 [Elapsed: 00:13 < Remaining: 00:00,  1.53it/s]
+2026-01-13 14:14:02 - evalscope - INFO: Finished getting predictions for subset: high_school_mathematics.
+2026-01-13 14:14:02 - evalscope - INFO: Getting reviews for subset: high_school_mathematics
+2026-01-13 14:14:02 - evalscope - INFO: Reviewing 18 samples, if data is large, it may take a while.
+2026-01-13 14:14:02 - evalscope - INFO: Reviewing[ceval@high_school_mathematics]:  100%| 18/18 [Elapsed: 00:00 < Remaining: 00:00, 2662.11it/s]
+2026-01-13 14:14:02 - evalscope - INFO: Finished reviewing subset: high_school_mathematics. Total reviewed: 18
+2026-01-13 14:14:02 - evalscope - INFO: Aggregating scores for subset: high_school_mathematics
+2026-01-13 14:14:02 - evalscope - INFO: Evaluating subset: high_school_physics
+2026-01-13 14:14:02 - evalscope - INFO: Getting predictions for subset: high_school_physics
+2026-01-13 14:14:02 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:14:10 - evalscope - INFO: Predicting[ceval@high_school_physics]:  100%| 19/19 [Elapsed: 00:07 < Remaining: 00:00,  2.50it/s]
+2026-01-13 14:14:10 - evalscope - INFO: Finished getting predictions for subset: high_school_physics.
+2026-01-13 14:14:10 - evalscope - INFO: Getting reviews for subset: high_school_physics
+2026-01-13 14:14:10 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:14:10 - evalscope - INFO: Reviewing[ceval@high_school_physics]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2105.24it/s]
+2026-01-13 14:14:10 - evalscope - INFO: Finished reviewing subset: high_school_physics. Total reviewed: 19
+2026-01-13 14:14:10 - evalscope - INFO: Aggregating scores for subset: high_school_physics
+2026-01-13 14:14:10 - evalscope - INFO: Evaluating subset: high_school_chemistry
+2026-01-13 14:14:10 - evalscope - INFO: Getting predictions for subset: high_school_chemistry
+2026-01-13 14:14:10 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:14:18 - evalscope - INFO: Predicting[ceval@high_school_chemistry]:  100%| 19/19 [Elapsed: 00:08 < Remaining: 00:00,  2.83it/s]
+2026-01-13 14:14:18 - evalscope - INFO: Finished getting predictions for subset: high_school_chemistry.
+2026-01-13 14:14:18 - evalscope - INFO: Getting reviews for subset: high_school_chemistry
+2026-01-13 14:14:18 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:14:18 - evalscope - INFO: Reviewing[ceval@high_school_chemistry]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2877.48it/s]
+2026-01-13 14:14:18 - evalscope - INFO: Finished reviewing subset: high_school_chemistry. Total reviewed: 19
+2026-01-13 14:14:18 - evalscope - INFO: Aggregating scores for subset: high_school_chemistry
+2026-01-13 14:14:18 - evalscope - INFO: Evaluating [ceval]  27%| 14/52 [Elapsed: 02:27 < Remaining: 06:04,  9.58s/subset]
+2026-01-13 14:14:18 - evalscope - INFO: Evaluating subset: high_school_biology
+2026-01-13 14:14:18 - evalscope - INFO: Getting predictions for subset: high_school_biology
+2026-01-13 14:14:18 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:14:27 - evalscope - INFO: Predicting[ceval@high_school_biology]:  100%| 19/19 [Elapsed: 00:09 < Remaining: 00:00,  3.47it/s]
+2026-01-13 14:14:27 - evalscope - INFO: Finished getting predictions for subset: high_school_biology.
+2026-01-13 14:14:27 - evalscope - INFO: Getting reviews for subset: high_school_biology
+2026-01-13 14:14:27 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:14:27 - evalscope - INFO: Reviewing[ceval@high_school_biology]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2307.30it/s]
+2026-01-13 14:14:27 - evalscope - INFO: Finished reviewing subset: high_school_biology. Total reviewed: 19
+2026-01-13 14:14:27 - evalscope - INFO: Aggregating scores for subset: high_school_biology
+2026-01-13 14:14:27 - evalscope - INFO: Evaluating subset: middle_school_mathematics
+2026-01-13 14:14:27 - evalscope - INFO: Getting predictions for subset: middle_school_mathematics
+2026-01-13 14:14:27 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:15:01 - evalscope - INFO: Predicting[ceval@middle_school_mathematics]:  100%| 19/19 [Elapsed: 00:33 < Remaining: 00:00,  3.33s/it]
+2026-01-13 14:15:01 - evalscope - INFO: Finished getting predictions for subset: middle_school_mathematics.
+2026-01-13 14:15:01 - evalscope - INFO: Getting reviews for subset: middle_school_mathematics
+2026-01-13 14:15:01 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:15:01 - evalscope - INFO: Reviewing[ceval@middle_school_mathematics]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2805.26it/s]
+2026-01-13 14:15:01 - evalscope - INFO: Finished reviewing subset: middle_school_mathematics. Total reviewed: 19
+2026-01-13 14:15:01 - evalscope - INFO: Aggregating scores for subset: middle_school_mathematics
+2026-01-13 14:15:01 - evalscope - INFO: Evaluating [ceval]  31%| 16/52 [Elapsed: 03:10 < Remaining: 10:00, 16.68s/subset]
+2026-01-13 14:15:01 - evalscope - INFO: Evaluating subset: middle_school_biology
+2026-01-13 14:15:01 - evalscope - INFO: Getting predictions for subset: middle_school_biology
+2026-01-13 14:15:01 - evalscope - INFO: Processing 21 samples, if data is large, it may take a while.
+2026-01-13 14:15:05 - evalscope - INFO: Predicting[ceval@middle_school_biology]:  100%| 21/21 [Elapsed: 00:03 < Remaining: 00:00,  5.34it/s]
+2026-01-13 14:15:05 - evalscope - INFO: Finished getting predictions for subset: middle_school_biology.
+2026-01-13 14:15:05 - evalscope - INFO: Getting reviews for subset: middle_school_biology
+2026-01-13 14:15:05 - evalscope - INFO: Reviewing 21 samples, if data is large, it may take a while.
+2026-01-13 14:15:05 - evalscope - INFO: Reviewing[ceval@middle_school_biology]:  100%| 21/21 [Elapsed: 00:00 < Remaining: 00:00, 2993.39it/s]
+2026-01-13 14:15:05 - evalscope - INFO: Finished reviewing subset: middle_school_biology. Total reviewed: 21
+2026-01-13 14:15:05 - evalscope - INFO: Aggregating scores for subset: middle_school_biology
+2026-01-13 14:15:05 - evalscope - INFO: Evaluating subset: middle_school_physics
+2026-01-13 14:15:05 - evalscope - INFO: Getting predictions for subset: middle_school_physics
+2026-01-13 14:15:05 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:15:10 - evalscope - INFO: Predicting[ceval@middle_school_physics]:  100%| 19/19 [Elapsed: 00:04 < Remaining: 00:00,  3.94it/s]
+2026-01-13 14:15:10 - evalscope - INFO: Finished getting predictions for subset: middle_school_physics.
+2026-01-13 14:15:10 - evalscope - INFO: Getting reviews for subset: middle_school_physics
+2026-01-13 14:15:10 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:15:10 - evalscope - INFO: Reviewing[ceval@middle_school_physics]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 3026.42it/s]
+2026-01-13 14:15:10 - evalscope - INFO: Finished reviewing subset: middle_school_physics. Total reviewed: 19
+2026-01-13 14:15:10 - evalscope - INFO: Aggregating scores for subset: middle_school_physics
+2026-01-13 14:15:10 - evalscope - INFO: Evaluating subset: middle_school_chemistry
+2026-01-13 14:15:10 - evalscope - INFO: Getting predictions for subset: middle_school_chemistry
+2026-01-13 14:15:10 - evalscope - INFO: Processing 20 samples, if data is large, it may take a while.
+2026-01-13 14:15:21 - evalscope - INFO: Predicting[ceval@middle_school_chemistry]:  100%| 20/20 [Elapsed: 00:11 < Remaining: 00:00,  1.32it/s]
+2026-01-13 14:15:21 - evalscope - INFO: Finished getting predictions for subset: middle_school_chemistry.
+2026-01-13 14:15:21 - evalscope - INFO: Getting reviews for subset: middle_school_chemistry
+2026-01-13 14:15:21 - evalscope - INFO: Reviewing 20 samples, if data is large, it may take a while.
+2026-01-13 14:15:21 - evalscope - INFO: Reviewing[ceval@middle_school_chemistry]:  100%| 20/20 [Elapsed: 00:00 < Remaining: 00:00, 2592.20it/s]
+2026-01-13 14:15:22 - evalscope - INFO: Finished reviewing subset: middle_school_chemistry. Total reviewed: 20
+2026-01-13 14:15:22 - evalscope - INFO: Aggregating scores for subset: middle_school_chemistry
+2026-01-13 14:15:22 - evalscope - INFO: Evaluating subset: veterinary_medicine
+2026-01-13 14:15:22 - evalscope - INFO: Getting predictions for subset: veterinary_medicine
+2026-01-13 14:15:22 - evalscope - INFO: Processing 23 samples, if data is large, it may take a while.
+2026-01-13 14:15:26 - evalscope - INFO: Predicting[ceval@veterinary_medicine]:  100%| 23/23 [Elapsed: 00:04 < Remaining: 00:00,  4.69it/s]
+2026-01-13 14:15:26 - evalscope - INFO: Finished getting predictions for subset: veterinary_medicine.
+2026-01-13 14:15:26 - evalscope - INFO: Getting reviews for subset: veterinary_medicine
+2026-01-13 14:15:26 - evalscope - INFO: Reviewing 23 samples, if data is large, it may take a while.
+2026-01-13 14:15:26 - evalscope - INFO: Reviewing[ceval@veterinary_medicine]:  100%| 23/23 [Elapsed: 00:00 < Remaining: 00:00, 2277.20it/s]
+2026-01-13 14:15:26 - evalscope - INFO: Finished reviewing subset: veterinary_medicine. Total reviewed: 23
+2026-01-13 14:15:26 - evalscope - INFO: Aggregating scores for subset: veterinary_medicine
+2026-01-13 14:15:26 - evalscope - INFO: Evaluating subset: college_economics
+2026-01-13 14:15:26 - evalscope - INFO: Getting predictions for subset: college_economics
+2026-01-13 14:15:26 - evalscope - INFO: Processing 55 samples, if data is large, it may take a while.
+2026-01-13 14:16:26 - evalscope - INFO: Predicting[ceval@college_economics]:   98%| 54/55 [Elapsed: 01:00 < Remaining: 00:00,  4.22it/s]
+2026-01-13 14:17:26 - evalscope - INFO: Predicting[ceval@college_economics]:   98%| 54/55 [Elapsed: 02:00 < Remaining: 00:00,  4.22it/s]
+2026-01-13 14:18:26 - evalscope - INFO: Predicting[ceval@college_economics]:   98%| 54/55 [Elapsed: 03:00 < Remaining: 00:00,  4.22it/s]
+2026-01-13 14:18:48 - evalscope - INFO: Predicting[ceval@college_economics]:  100%| 55/55 [Elapsed: 03:21 < Remaining: 00:00, 10.86s/it]
+2026-01-13 14:18:48 - evalscope - INFO: Finished getting predictions for subset: college_economics.
+2026-01-13 14:18:48 - evalscope - INFO: Getting reviews for subset: college_economics
+2026-01-13 14:18:48 - evalscope - INFO: Reviewing 55 samples, if data is large, it may take a while.
+2026-01-13 14:18:48 - evalscope - INFO: Reviewing[ceval@college_economics]:  100%| 55/55 [Elapsed: 00:00 < Remaining: 00:00, 2553.71it/s]
+2026-01-13 14:18:48 - evalscope - INFO: Finished reviewing subset: college_economics. Total reviewed: 55
+2026-01-13 14:18:48 - evalscope - INFO: Aggregating scores for subset: college_economics
+2026-01-13 14:18:48 - evalscope - INFO: Evaluating [ceval]  40%| 21/52 [Elapsed: 06:57 < Remaining: 34:34, 66.92s/subset]
+2026-01-13 14:18:48 - evalscope - INFO: Evaluating subset: business_administration
+2026-01-13 14:18:48 - evalscope - INFO: Getting predictions for subset: business_administration
+2026-01-13 14:18:48 - evalscope - INFO: Processing 33 samples, if data is large, it may take a while.
+2026-01-13 14:18:58 - evalscope - INFO: Predicting[ceval@business_administration]:  100%| 33/33 [Elapsed: 00:09 < Remaining: 00:00,  3.72it/s]
+2026-01-13 14:18:58 - evalscope - INFO: Finished getting predictions for subset: business_administration.
+2026-01-13 14:18:58 - evalscope - INFO: Getting reviews for subset: business_administration
+2026-01-13 14:18:58 - evalscope - INFO: Reviewing 33 samples, if data is large, it may take a while.
+2026-01-13 14:18:58 - evalscope - INFO: Reviewing[ceval@business_administration]:  100%| 33/33 [Elapsed: 00:00 < Remaining: 00:00, 2359.56it/s]
+2026-01-13 14:18:58 - evalscope - INFO: Finished reviewing subset: business_administration. Total reviewed: 33
+2026-01-13 14:18:58 - evalscope - INFO: Aggregating scores for subset: business_administration
+2026-01-13 14:18:58 - evalscope - INFO: Evaluating subset: marxism
+2026-01-13 14:18:58 - evalscope - INFO: Getting predictions for subset: marxism
+2026-01-13 14:18:58 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:19:00 - evalscope - INFO: Predicting[ceval@marxism]:  100%| 19/19 [Elapsed: 00:01 < Remaining: 00:00,  1.00s/it]
+2026-01-13 14:19:00 - evalscope - INFO: Finished getting predictions for subset: marxism.
+2026-01-13 14:19:00 - evalscope - INFO: Getting reviews for subset: marxism
+2026-01-13 14:19:00 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:19:00 - evalscope - INFO: Reviewing[ceval@marxism]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2227.52it/s]
+2026-01-13 14:19:00 - evalscope - INFO: Finished reviewing subset: marxism. Total reviewed: 19
+2026-01-13 14:19:00 - evalscope - INFO: Aggregating scores for subset: marxism
+2026-01-13 14:19:00 - evalscope - INFO: Evaluating subset: mao_zedong_thought
+2026-01-13 14:19:00 - evalscope - INFO: Getting predictions for subset: mao_zedong_thought
+2026-01-13 14:19:00 - evalscope - INFO: Processing 24 samples, if data is large, it may take a while.
+2026-01-13 14:19:02 - evalscope - INFO: Predicting[ceval@mao_zedong_thought]:  100%| 24/24 [Elapsed: 00:02 < Remaining: 00:00, 12.69it/s]
+2026-01-13 14:19:02 - evalscope - INFO: Finished getting predictions for subset: mao_zedong_thought.
+2026-01-13 14:19:02 - evalscope - INFO: Getting reviews for subset: mao_zedong_thought
+2026-01-13 14:19:02 - evalscope - INFO: Reviewing 24 samples, if data is large, it may take a while.
+2026-01-13 14:19:02 - evalscope - INFO: Reviewing[ceval@mao_zedong_thought]:  100%| 24/24 [Elapsed: 00:00 < Remaining: 00:00, 3154.80it/s]
+2026-01-13 14:19:02 - evalscope - INFO: Finished reviewing subset: mao_zedong_thought. Total reviewed: 24
+2026-01-13 14:19:02 - evalscope - INFO: Aggregating scores for subset: mao_zedong_thought
+2026-01-13 14:19:02 - evalscope - INFO: Evaluating subset: education_science
+2026-01-13 14:19:02 - evalscope - INFO: Getting predictions for subset: education_science
+2026-01-13 14:19:02 - evalscope - INFO: Processing 29 samples, if data is large, it may take a while.
+2026-01-13 14:19:07 - evalscope - INFO: Predicting[ceval@education_science]:  100%| 29/29 [Elapsed: 00:04 < Remaining: 00:00,  6.49it/s]
+2026-01-13 14:19:07 - evalscope - INFO: Finished getting predictions for subset: education_science.
+2026-01-13 14:19:07 - evalscope - INFO: Getting reviews for subset: education_science
+2026-01-13 14:19:07 - evalscope - INFO: Reviewing 29 samples, if data is large, it may take a while.
+2026-01-13 14:19:07 - evalscope - INFO: Reviewing[ceval@education_science]:  100%| 29/29 [Elapsed: 00:00 < Remaining: 00:00, 3143.02it/s]
+2026-01-13 14:19:07 - evalscope - INFO: Finished reviewing subset: education_science. Total reviewed: 29
+2026-01-13 14:19:07 - evalscope - INFO: Aggregating scores for subset: education_science
+2026-01-13 14:19:07 - evalscope - INFO: Evaluating subset: teacher_qualification
+2026-01-13 14:19:07 - evalscope - INFO: Getting predictions for subset: teacher_qualification
+2026-01-13 14:19:07 - evalscope - INFO: Processing 44 samples, if data is large, it may take a while.
+2026-01-13 14:19:18 - evalscope - INFO: Predicting[ceval@teacher_qualification]:  100%| 44/44 [Elapsed: 00:11 < Remaining: 00:00,  4.24it/s]
+2026-01-13 14:19:18 - evalscope - INFO: Finished getting predictions for subset: teacher_qualification.
+2026-01-13 14:19:18 - evalscope - INFO: Getting reviews for subset: teacher_qualification
+2026-01-13 14:19:18 - evalscope - INFO: Reviewing 44 samples, if data is large, it may take a while.
+2026-01-13 14:19:18 - evalscope - INFO: Reviewing[ceval@teacher_qualification]:  100%| 44/44 [Elapsed: 00:00 < Remaining: 00:00, 2836.56it/s]
+2026-01-13 14:19:18 - evalscope - INFO: Finished reviewing subset: teacher_qualification. Total reviewed: 44
+2026-01-13 14:19:18 - evalscope - INFO: Aggregating scores for subset: teacher_qualification
+2026-01-13 14:19:18 - evalscope - INFO: Evaluating subset: high_school_politics
+2026-01-13 14:19:18 - evalscope - INFO: Getting predictions for subset: high_school_politics
+2026-01-13 14:19:18 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:19:22 - evalscope - INFO: Predicting[ceval@high_school_politics]:  100%| 19/19 [Elapsed: 00:04 < Remaining: 00:00,  3.78it/s]
+2026-01-13 14:19:22 - evalscope - INFO: Finished getting predictions for subset: high_school_politics.
+2026-01-13 14:19:22 - evalscope - INFO: Getting reviews for subset: high_school_politics
+2026-01-13 14:19:22 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:19:22 - evalscope - INFO: Reviewing[ceval@high_school_politics]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2891.99it/s]
+2026-01-13 14:19:22 - evalscope - INFO: Finished reviewing subset: high_school_politics. Total reviewed: 19
+2026-01-13 14:19:22 - evalscope - INFO: Aggregating scores for subset: high_school_politics
+2026-01-13 14:19:22 - evalscope - INFO: Evaluating [ceval]  52%| 27/52 [Elapsed: 07:32 < Remaining: 05:28, 13.15s/subset]
+2026-01-13 14:19:22 - evalscope - INFO: Evaluating subset: high_school_geography
+2026-01-13 14:19:22 - evalscope - INFO: Getting predictions for subset: high_school_geography
+2026-01-13 14:19:22 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:19:26 - evalscope - INFO: Predicting[ceval@high_school_geography]:  100%| 19/19 [Elapsed: 00:03 < Remaining: 00:00,  5.27it/s]
+2026-01-13 14:19:26 - evalscope - INFO: Finished getting predictions for subset: high_school_geography.
+2026-01-13 14:19:26 - evalscope - INFO: Getting reviews for subset: high_school_geography
+2026-01-13 14:19:26 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:19:26 - evalscope - INFO: Reviewing[ceval@high_school_geography]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2084.04it/s]
+2026-01-13 14:19:26 - evalscope - INFO: Finished reviewing subset: high_school_geography. Total reviewed: 19
+2026-01-13 14:19:26 - evalscope - INFO: Aggregating scores for subset: high_school_geography
+2026-01-13 14:19:26 - evalscope - INFO: Evaluating subset: middle_school_politics
+2026-01-13 14:19:26 - evalscope - INFO: Getting predictions for subset: middle_school_politics
+2026-01-13 14:19:26 - evalscope - INFO: Processing 21 samples, if data is large, it may take a while.
+2026-01-13 14:19:31 - evalscope - INFO: Predicting[ceval@middle_school_politics]:  100%| 21/21 [Elapsed: 00:04 < Remaining: 00:00,  5.48it/s]
+2026-01-13 14:19:31 - evalscope - INFO: Finished getting predictions for subset: middle_school_politics.
+2026-01-13 14:19:31 - evalscope - INFO: Getting reviews for subset: middle_school_politics
+2026-01-13 14:19:31 - evalscope - INFO: Reviewing 21 samples, if data is large, it may take a while.
+2026-01-13 14:19:31 - evalscope - INFO: Reviewing[ceval@middle_school_politics]:  100%| 21/21 [Elapsed: 00:00 < Remaining: 00:00, 3023.08it/s]
+2026-01-13 14:19:31 - evalscope - INFO: Finished reviewing subset: middle_school_politics. Total reviewed: 21
+2026-01-13 14:19:31 - evalscope - INFO: Aggregating scores for subset: middle_school_politics
+2026-01-13 14:19:31 - evalscope - INFO: Evaluating subset: middle_school_geography
+2026-01-13 14:19:31 - evalscope - INFO: Getting predictions for subset: middle_school_geography
+2026-01-13 14:19:31 - evalscope - INFO: Processing 12 samples, if data is large, it may take a while.
+2026-01-13 14:19:34 - evalscope - INFO: Predicting[ceval@middle_school_geography]:  100%| 12/12 [Elapsed: 00:03 < Remaining: 00:00,  3.27it/s]
+2026-01-13 14:19:34 - evalscope - INFO: Finished getting predictions for subset: middle_school_geography.
+2026-01-13 14:19:34 - evalscope - INFO: Getting reviews for subset: middle_school_geography
+2026-01-13 14:19:34 - evalscope - INFO: Reviewing 12 samples, if data is large, it may take a while.
+2026-01-13 14:19:34 - evalscope - INFO: Reviewing[ceval@middle_school_geography]:  100%| 12/12 [Elapsed: 00:00 < Remaining: 00:00, 1635.47it/s]
+2026-01-13 14:19:34 - evalscope - INFO: Finished reviewing subset: middle_school_geography. Total reviewed: 12
+2026-01-13 14:19:34 - evalscope - INFO: Aggregating scores for subset: middle_school_geography
+2026-01-13 14:19:34 - evalscope - INFO: Evaluating subset: modern_chinese_history
+2026-01-13 14:19:34 - evalscope - INFO: Getting predictions for subset: modern_chinese_history
+2026-01-13 14:19:34 - evalscope - INFO: Processing 23 samples, if data is large, it may take a while.
+2026-01-13 14:19:36 - evalscope - INFO: Predicting[ceval@modern_chinese_history]:  100%| 23/23 [Elapsed: 00:02 < Remaining: 00:00, 11.52it/s]
+2026-01-13 14:19:36 - evalscope - INFO: Finished getting predictions for subset: modern_chinese_history.
+2026-01-13 14:19:36 - evalscope - INFO: Getting reviews for subset: modern_chinese_history
+2026-01-13 14:19:36 - evalscope - INFO: Reviewing 23 samples, if data is large, it may take a while.
+2026-01-13 14:19:36 - evalscope - INFO: Reviewing[ceval@modern_chinese_history]:  100%| 23/23 [Elapsed: 00:00 < Remaining: 00:00, 1249.47it/s]
+2026-01-13 14:19:36 - evalscope - INFO: Finished reviewing subset: modern_chinese_history. Total reviewed: 23
+2026-01-13 14:19:36 - evalscope - INFO: Aggregating scores for subset: modern_chinese_history
+2026-01-13 14:19:36 - evalscope - INFO: Evaluating subset: ideological_and_moral_cultivation
+2026-01-13 14:19:36 - evalscope - INFO: Getting predictions for subset: ideological_and_moral_cultivation
+2026-01-13 14:19:36 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:19:38 - evalscope - INFO: Predicting[ceval@ideological_and_moral_cultivation]:  100%| 19/19 [Elapsed: 00:01 < Remaining: 00:00,  1.00s/it]
+2026-01-13 14:19:38 - evalscope - INFO: Finished getting predictions for subset: ideological_and_moral_cultivation.
+2026-01-13 14:19:38 - evalscope - INFO: Getting reviews for subset: ideological_and_moral_cultivation
+2026-01-13 14:19:38 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:19:38 - evalscope - INFO: Reviewing[ceval@ideological_and_moral_cultivation]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 1542.89it/s]
+2026-01-13 14:19:38 - evalscope - INFO: Finished reviewing subset: ideological_and_moral_cultivation. Total reviewed: 19
+2026-01-13 14:19:38 - evalscope - INFO: Aggregating scores for subset: ideological_and_moral_cultivation
+2026-01-13 14:19:38 - evalscope - INFO: Evaluating subset: logic
+2026-01-13 14:19:38 - evalscope - INFO: Getting predictions for subset: logic
+2026-01-13 14:19:38 - evalscope - INFO: Processing 22 samples, if data is large, it may take a while.
+2026-01-13 14:19:48 - evalscope - INFO: Predicting[ceval@logic]:  100%| 22/22 [Elapsed: 00:10 < Remaining: 00:00,  3.06it/s]
+2026-01-13 14:19:48 - evalscope - INFO: Finished getting predictions for subset: logic.
+2026-01-13 14:19:48 - evalscope - INFO: Getting reviews for subset: logic
+2026-01-13 14:19:48 - evalscope - INFO: Reviewing 22 samples, if data is large, it may take a while.
+2026-01-13 14:19:48 - evalscope - INFO: Reviewing[ceval@logic]:  100%| 22/22 [Elapsed: 00:00 < Remaining: 00:00, 2140.30it/s]
+2026-01-13 14:19:48 - evalscope - INFO: Finished reviewing subset: logic. Total reviewed: 22
+2026-01-13 14:19:48 - evalscope - INFO: Aggregating scores for subset: logic
+2026-01-13 14:19:48 - evalscope - INFO: Evaluating subset: law
+2026-01-13 14:19:48 - evalscope - INFO: Getting predictions for subset: law
+2026-01-13 14:19:48 - evalscope - INFO: Processing 24 samples, if data is large, it may take a while.
+2026-01-13 14:19:56 - evalscope - INFO: Predicting[ceval@law]:  100%| 24/24 [Elapsed: 00:08 < Remaining: 00:00,  2.62it/s]
+2026-01-13 14:19:56 - evalscope - INFO: Finished getting predictions for subset: law.
+2026-01-13 14:19:56 - evalscope - INFO: Getting reviews for subset: law
+2026-01-13 14:19:56 - evalscope - INFO: Reviewing 24 samples, if data is large, it may take a while.
+2026-01-13 14:19:57 - evalscope - INFO: Reviewing[ceval@law]:  100%| 24/24 [Elapsed: 00:00 < Remaining: 00:00, 1077.20it/s]
+2026-01-13 14:19:57 - evalscope - INFO: Finished reviewing subset: law. Total reviewed: 24
+2026-01-13 14:19:57 - evalscope - INFO: Aggregating scores for subset: law
+2026-01-13 14:19:57 - evalscope - INFO: Evaluating [ceval]  65%| 34/52 [Elapsed: 08:06 < Remaining: 02:04,  6.89s/subset]
+2026-01-13 14:19:57 - evalscope - INFO: Evaluating subset: chinese_language_and_literature
+2026-01-13 14:19:57 - evalscope - INFO: Getting predictions for subset: chinese_language_and_literature
+2026-01-13 14:19:57 - evalscope - INFO: Processing 23 samples, if data is large, it may take a while.
+2026-01-13 14:20:01 - evalscope - INFO: Predicting[ceval@chinese_language_and_literature]:  100%| 23/23 [Elapsed: 00:04 < Remaining: 00:00,  4.80it/s]
+2026-01-13 14:20:01 - evalscope - INFO: Finished getting predictions for subset: chinese_language_and_literature.
+2026-01-13 14:20:01 - evalscope - INFO: Getting reviews for subset: chinese_language_and_literature
+2026-01-13 14:20:01 - evalscope - INFO: Reviewing 23 samples, if data is large, it may take a while.
+2026-01-13 14:20:01 - evalscope - INFO: Reviewing[ceval@chinese_language_and_literature]:  100%| 23/23 [Elapsed: 00:00 < Remaining: 00:00, 2530.93it/s]
+2026-01-13 14:20:01 - evalscope - INFO: Finished reviewing subset: chinese_language_and_literature. Total reviewed: 23
+2026-01-13 14:20:01 - evalscope - INFO: Aggregating scores for subset: chinese_language_and_literature
+2026-01-13 14:20:01 - evalscope - INFO: Evaluating subset: art_studies
+2026-01-13 14:20:01 - evalscope - INFO: Getting predictions for subset: art_studies
+2026-01-13 14:20:01 - evalscope - INFO: Processing 33 samples, if data is large, it may take a while.
+2026-01-13 14:20:05 - evalscope - INFO: Predicting[ceval@art_studies]:  100%| 33/33 [Elapsed: 00:03 < Remaining: 00:00,  8.54it/s]
+2026-01-13 14:20:05 - evalscope - INFO: Finished getting predictions for subset: art_studies.
+2026-01-13 14:20:05 - evalscope - INFO: Getting reviews for subset: art_studies
+2026-01-13 14:20:05 - evalscope - INFO: Reviewing 33 samples, if data is large, it may take a while.
+2026-01-13 14:20:05 - evalscope - INFO: Reviewing[ceval@art_studies]:  100%| 33/33 [Elapsed: 00:00 < Remaining: 00:00, 2487.68it/s]
+2026-01-13 14:20:05 - evalscope - INFO: Finished reviewing subset: art_studies. Total reviewed: 33
+2026-01-13 14:20:05 - evalscope - INFO: Aggregating scores for subset: art_studies
+2026-01-13 14:20:05 - evalscope - INFO: Evaluating subset: professional_tour_guide
+2026-01-13 14:20:05 - evalscope - INFO: Getting predictions for subset: professional_tour_guide
+2026-01-13 14:20:05 - evalscope - INFO: Processing 29 samples, if data is large, it may take a while.
+2026-01-13 14:20:08 - evalscope - INFO: Predicting[ceval@professional_tour_guide]:  100%| 29/29 [Elapsed: 00:03 < Remaining: 00:00,  7.59it/s]
+2026-01-13 14:20:08 - evalscope - INFO: Finished getting predictions for subset: professional_tour_guide.
+2026-01-13 14:20:08 - evalscope - INFO: Getting reviews for subset: professional_tour_guide
+2026-01-13 14:20:08 - evalscope - INFO: Reviewing 29 samples, if data is large, it may take a while.
+2026-01-13 14:20:08 - evalscope - INFO: Reviewing[ceval@professional_tour_guide]:  100%| 29/29 [Elapsed: 00:00 < Remaining: 00:00, 2519.94it/s]
+2026-01-13 14:20:08 - evalscope - INFO: Finished reviewing subset: professional_tour_guide. Total reviewed: 29
+2026-01-13 14:20:08 - evalscope - INFO: Aggregating scores for subset: professional_tour_guide
+2026-01-13 14:20:08 - evalscope - INFO: Evaluating subset: legal_professional
+2026-01-13 14:20:08 - evalscope - INFO: Getting predictions for subset: legal_professional
+2026-01-13 14:20:08 - evalscope - INFO: Processing 23 samples, if data is large, it may take a while.
+2026-01-13 14:20:17 - evalscope - INFO: Predicting[ceval@legal_professional]:  100%| 23/23 [Elapsed: 00:09 < Remaining: 00:00,  3.17it/s]
+2026-01-13 14:20:17 - evalscope - INFO: Finished getting predictions for subset: legal_professional.
+2026-01-13 14:20:17 - evalscope - INFO: Getting reviews for subset: legal_professional
+2026-01-13 14:20:17 - evalscope - INFO: Reviewing 23 samples, if data is large, it may take a while.
+2026-01-13 14:20:17 - evalscope - INFO: Reviewing[ceval@legal_professional]:  100%| 23/23 [Elapsed: 00:00 < Remaining: 00:00, 2127.91it/s]
+2026-01-13 14:20:17 - evalscope - INFO: Finished reviewing subset: legal_professional. Total reviewed: 23
+2026-01-13 14:20:17 - evalscope - INFO: Aggregating scores for subset: legal_professional
+2026-01-13 14:20:17 - evalscope - INFO: Evaluating subset: high_school_chinese
+2026-01-13 14:20:17 - evalscope - INFO: Getting predictions for subset: high_school_chinese
+2026-01-13 14:20:17 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:20:24 - evalscope - INFO: Predicting[ceval@high_school_chinese]:  100%| 19/19 [Elapsed: 00:06 < Remaining: 00:00,  2.93it/s]
+2026-01-13 14:20:24 - evalscope - INFO: Finished getting predictions for subset: high_school_chinese.
+2026-01-13 14:20:24 - evalscope - INFO: Getting reviews for subset: high_school_chinese
+2026-01-13 14:20:24 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:20:24 - evalscope - INFO: Reviewing[ceval@high_school_chinese]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2064.13it/s]
+2026-01-13 14:20:24 - evalscope - INFO: Finished reviewing subset: high_school_chinese. Total reviewed: 19
+2026-01-13 14:20:24 - evalscope - INFO: Aggregating scores for subset: high_school_chinese
+2026-01-13 14:20:24 - evalscope - INFO: Evaluating subset: high_school_history
+2026-01-13 14:20:24 - evalscope - INFO: Getting predictions for subset: high_school_history
+2026-01-13 14:20:24 - evalscope - INFO: Processing 20 samples, if data is large, it may take a while.
+2026-01-13 14:20:27 - evalscope - INFO: Predicting[ceval@high_school_history]:  100%| 20/20 [Elapsed: 00:02 < Remaining: 00:00,  9.18it/s]
+2026-01-13 14:20:27 - evalscope - INFO: Finished getting predictions for subset: high_school_history.
+2026-01-13 14:20:27 - evalscope - INFO: Getting reviews for subset: high_school_history
+2026-01-13 14:20:27 - evalscope - INFO: Reviewing 20 samples, if data is large, it may take a while.
+2026-01-13 14:20:27 - evalscope - WARNING: No valid answer found in prediction: 毛泽东的主要历史贡献包括带领中国人民实现民族独立、提出“百花齐放、百家争鸣”的方针、开启中美关系正常化历程以及重新确立解放思想、实事求是的思想路线。因此，正确的选项是包含了这些贡献的组合。
+
+答案：[C]
+2026-01-13 14:20:27 - evalscope - INFO: Reviewing[ceval@high_school_history]:  100%| 20/20 [Elapsed: 00:00 < Remaining: 00:00, 1965.60it/s]
+2026-01-13 14:20:27 - evalscope - INFO: Finished reviewing subset: high_school_history. Total reviewed: 20
+2026-01-13 14:20:27 - evalscope - INFO: Aggregating scores for subset: high_school_history
+2026-01-13 14:20:27 - evalscope - INFO: Evaluating [ceval]  77%| 40/52 [Elapsed: 08:36 < Remaining: 01:03,  5.31s/subset]
+2026-01-13 14:20:27 - evalscope - INFO: Evaluating subset: middle_school_history
+2026-01-13 14:20:27 - evalscope - INFO: Getting predictions for subset: middle_school_history
+2026-01-13 14:20:27 - evalscope - INFO: Processing 22 samples, if data is large, it may take a while.
+2026-01-13 14:20:31 - evalscope - INFO: Predicting[ceval@middle_school_history]:  100%| 22/22 [Elapsed: 00:04 < Remaining: 00:00,  5.87it/s]
+2026-01-13 14:20:31 - evalscope - INFO: Finished getting predictions for subset: middle_school_history.
+2026-01-13 14:20:31 - evalscope - INFO: Getting reviews for subset: middle_school_history
+2026-01-13 14:20:31 - evalscope - INFO: Reviewing 22 samples, if data is large, it may take a while.
+2026-01-13 14:20:31 - evalscope - INFO: Reviewing[ceval@middle_school_history]:  100%| 22/22 [Elapsed: 00:00 < Remaining: 00:00, 2236.31it/s]
+2026-01-13 14:20:31 - evalscope - INFO: Finished reviewing subset: middle_school_history. Total reviewed: 22
+2026-01-13 14:20:31 - evalscope - INFO: Aggregating scores for subset: middle_school_history
+2026-01-13 14:20:31 - evalscope - INFO: Evaluating subset: civil_servant
+2026-01-13 14:20:31 - evalscope - INFO: Getting predictions for subset: civil_servant
+2026-01-13 14:20:31 - evalscope - INFO: Processing 47 samples, if data is large, it may take a while.
+2026-01-13 14:20:51 - evalscope - INFO: Predicting[ceval@civil_servant]:  100%| 47/47 [Elapsed: 00:19 < Remaining: 00:00,  2.65it/s]
+2026-01-13 14:20:51 - evalscope - INFO: Finished getting predictions for subset: civil_servant.
+2026-01-13 14:20:51 - evalscope - INFO: Getting reviews for subset: civil_servant
+2026-01-13 14:20:51 - evalscope - INFO: Reviewing 47 samples, if data is large, it may take a while.
+2026-01-13 14:20:51 - evalscope - INFO: Reviewing[ceval@civil_servant]:  100%| 47/47 [Elapsed: 00:00 < Remaining: 00:00, 2273.68it/s]
+2026-01-13 14:20:51 - evalscope - INFO: Finished reviewing subset: civil_servant. Total reviewed: 47
+2026-01-13 14:20:51 - evalscope - INFO: Aggregating scores for subset: civil_servant
+2026-01-13 14:20:51 - evalscope - INFO: Evaluating subset: sports_science
+2026-01-13 14:20:51 - evalscope - INFO: Getting predictions for subset: sports_science
+2026-01-13 14:20:51 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:20:59 - evalscope - INFO: Predicting[ceval@sports_science]:  100%| 19/19 [Elapsed: 00:08 < Remaining: 00:00,  2.66it/s]
+2026-01-13 14:20:59 - evalscope - INFO: Finished getting predictions for subset: sports_science.
+2026-01-13 14:20:59 - evalscope - INFO: Getting reviews for subset: sports_science
+2026-01-13 14:20:59 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:20:59 - evalscope - INFO: Reviewing[ceval@sports_science]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2869.29it/s]
+2026-01-13 14:20:59 - evalscope - INFO: Finished reviewing subset: sports_science. Total reviewed: 19
+2026-01-13 14:20:59 - evalscope - INFO: Aggregating scores for subset: sports_science
+2026-01-13 14:20:59 - evalscope - INFO: Evaluating [ceval]  83%| 43/52 [Elapsed: 09:09 < Remaining: 01:22,  9.12s/subset]
+2026-01-13 14:20:59 - evalscope - INFO: Evaluating subset: plant_protection
+2026-01-13 14:20:59 - evalscope - INFO: Getting predictions for subset: plant_protection
+2026-01-13 14:20:59 - evalscope - INFO: Processing 22 samples, if data is large, it may take a while.
+2026-01-13 14:21:10 - evalscope - INFO: Predicting[ceval@plant_protection]:  100%| 22/22 [Elapsed: 00:10 < Remaining: 00:00,  2.08it/s]
+2026-01-13 14:21:10 - evalscope - INFO: Finished getting predictions for subset: plant_protection.
+2026-01-13 14:21:10 - evalscope - INFO: Getting reviews for subset: plant_protection
+2026-01-13 14:21:10 - evalscope - INFO: Reviewing 22 samples, if data is large, it may take a while.
+2026-01-13 14:21:10 - evalscope - INFO: Reviewing[ceval@plant_protection]:  100%| 22/22 [Elapsed: 00:00 < Remaining: 00:00, 2756.53it/s]
+2026-01-13 14:21:10 - evalscope - INFO: Finished reviewing subset: plant_protection. Total reviewed: 22
+2026-01-13 14:21:10 - evalscope - INFO: Aggregating scores for subset: plant_protection
+2026-01-13 14:21:10 - evalscope - INFO: Evaluating subset: basic_medicine
+2026-01-13 14:21:10 - evalscope - INFO: Getting predictions for subset: basic_medicine
+2026-01-13 14:21:10 - evalscope - INFO: Processing 19 samples, if data is large, it may take a while.
+2026-01-13 14:21:13 - evalscope - INFO: Predicting[ceval@basic_medicine]:  100%| 19/19 [Elapsed: 00:02 < Remaining: 00:00,  7.99it/s]
+2026-01-13 14:21:13 - evalscope - INFO: Finished getting predictions for subset: basic_medicine.
+2026-01-13 14:21:13 - evalscope - INFO: Getting reviews for subset: basic_medicine
+2026-01-13 14:21:13 - evalscope - INFO: Reviewing 19 samples, if data is large, it may take a while.
+2026-01-13 14:21:13 - evalscope - INFO: Reviewing[ceval@basic_medicine]:  100%| 19/19 [Elapsed: 00:00 < Remaining: 00:00, 2007.65it/s]
+2026-01-13 14:21:13 - evalscope - INFO: Finished reviewing subset: basic_medicine. Total reviewed: 19
+2026-01-13 14:21:13 - evalscope - INFO: Aggregating scores for subset: basic_medicine
+2026-01-13 14:21:13 - evalscope - INFO: Evaluating subset: clinical_medicine
+2026-01-13 14:21:13 - evalscope - INFO: Getting predictions for subset: clinical_medicine
+2026-01-13 14:21:13 - evalscope - INFO: Processing 22 samples, if data is large, it may take a while.
+2026-01-13 14:21:17 - evalscope - INFO: Predicting[ceval@clinical_medicine]:  100%| 22/22 [Elapsed: 00:04 < Remaining: 00:00,  6.44it/s]
+2026-01-13 14:21:17 - evalscope - INFO: Finished getting predictions for subset: clinical_medicine.
+2026-01-13 14:21:17 - evalscope - INFO: Getting reviews for subset: clinical_medicine
+2026-01-13 14:21:17 - evalscope - INFO: Reviewing 22 samples, if data is large, it may take a while.
+2026-01-13 14:21:17 - evalscope - INFO: Reviewing[ceval@clinical_medicine]:  100%| 22/22 [Elapsed: 00:00 < Remaining: 00:00, 2217.24it/s]
+2026-01-13 14:21:17 - evalscope - INFO: Finished reviewing subset: clinical_medicine. Total reviewed: 22
+2026-01-13 14:21:17 - evalscope - INFO: Aggregating scores for subset: clinical_medicine
+2026-01-13 14:21:17 - evalscope - INFO: Evaluating subset: urban_and_rural_planner
+2026-01-13 14:21:17 - evalscope - INFO: Getting predictions for subset: urban_and_rural_planner
+2026-01-13 14:21:17 - evalscope - INFO: Processing 46 samples, if data is large, it may take a while.
+2026-01-13 14:21:24 - evalscope - INFO: Predicting[ceval@urban_and_rural_planner]:  100%| 46/46 [Elapsed: 00:07 < Remaining: 00:00,  7.79it/s]
+2026-01-13 14:21:24 - evalscope - INFO: Finished getting predictions for subset: urban_and_rural_planner.
+2026-01-13 14:21:24 - evalscope - INFO: Getting reviews for subset: urban_and_rural_planner
+2026-01-13 14:21:24 - evalscope - INFO: Reviewing 46 samples, if data is large, it may take a while.
+2026-01-13 14:21:24 - evalscope - INFO: Reviewing[ceval@urban_and_rural_planner]:  100%| 46/46 [Elapsed: 00:00 < Remaining: 00:00, 2571.07it/s]
+2026-01-13 14:21:24 - evalscope - INFO: Finished reviewing subset: urban_and_rural_planner. Total reviewed: 46
+2026-01-13 14:21:24 - evalscope - INFO: Aggregating scores for subset: urban_and_rural_planner
+2026-01-13 14:21:24 - evalscope - INFO: Evaluating subset: accountant
+2026-01-13 14:21:24 - evalscope - INFO: Getting predictions for subset: accountant
+2026-01-13 14:21:24 - evalscope - INFO: Processing 49 samples, if data is large, it may take a while.
+2026-01-13 14:21:39 - evalscope - INFO: Predicting[ceval@accountant]:  100%| 49/49 [Elapsed: 00:15 < Remaining: 00:00,  2.97it/s]
+2026-01-13 14:21:39 - evalscope - INFO: Finished getting predictions for subset: accountant.
+2026-01-13 14:21:39 - evalscope - INFO: Getting reviews for subset: accountant
+2026-01-13 14:21:39 - evalscope - INFO: Reviewing 49 samples, if data is large, it may take a while.
+2026-01-13 14:21:39 - evalscope - WARNING: No valid answer found in prediction: 解析：1. 我国《反垄断法》对于市场支配地位的推定标准有明确规定。根据《反垄断法》第十八条和第十九条，经营者的市场份额及其增加的情况是界定市场支配地位的重要因素。
+2. A选项符合法律规定，即一个经营者在相关市场的市场份额达到1/2的，可以推定为具有市场支配地位。
+3. B选项也符合法律规定，即两个经营者在相关市场的市场份额合计达到2/3，其中一个经营者的市场份额不足1/10的，不应当推定该经营者具有市场支配地位。
+4. C选项同样符合法律规定，即三个经营者在相关市场的市场份额合计达到3/4，其中有两个经营者的市场份额合计不足1/5的，不应当推定这两个经营者具有市场支配地位。
+5. D选项符合法律规定，即被推定具有市场支配地位的经营者，有证据证明不具有市场支配地位的，不应认定其具有市场支配地位。
+
+综上所述，所有选项都符合我国《反垄断法》的规定，因此题目可能存在表述上的误导或选项设置上的错误。但在给出的选项中，没有一个选项是不符合法律规定的。
+
+答案：无
+2026-01-13 14:21:39 - evalscope - INFO: Reviewing[ceval@accountant]:  100%| 49/49 [Elapsed: 00:00 < Remaining: 00:00, 2681.75it/s]
+2026-01-13 14:21:39 - evalscope - INFO: Finished reviewing subset: accountant. Total reviewed: 49
+2026-01-13 14:21:40 - evalscope - INFO: Aggregating scores for subset: accountant
+2026-01-13 14:21:40 - evalscope - INFO: Evaluating [ceval]  92%| 48/52 [Elapsed: 09:49 < Remaining: 00:37,  9.33s/subset]
+2026-01-13 14:21:40 - evalscope - INFO: Evaluating subset: fire_engineer
+2026-01-13 14:21:40 - evalscope - INFO: Getting predictions for subset: fire_engineer
+2026-01-13 14:21:40 - evalscope - INFO: Processing 31 samples, if data is large, it may take a while.
+2026-01-13 14:21:46 - evalscope - INFO: Predicting[ceval@fire_engineer]:  100%| 31/31 [Elapsed: 00:05 < Remaining: 00:00,  4.68it/s]
+2026-01-13 14:21:46 - evalscope - INFO: Finished getting predictions for subset: fire_engineer.
+2026-01-13 14:21:46 - evalscope - INFO: Getting reviews for subset: fire_engineer
+2026-01-13 14:21:46 - evalscope - INFO: Reviewing 31 samples, if data is large, it may take a while.
+2026-01-13 14:21:46 - evalscope - INFO: Reviewing[ceval@fire_engineer]:  100%| 31/31 [Elapsed: 00:00 < Remaining: 00:00, 2454.62it/s]
+2026-01-13 14:21:46 - evalscope - INFO: Finished reviewing subset: fire_engineer. Total reviewed: 31
+2026-01-13 14:21:46 - evalscope - INFO: Aggregating scores for subset: fire_engineer
+2026-01-13 14:21:46 - evalscope - INFO: Evaluating subset: environmental_impact_assessment_engineer
+2026-01-13 14:21:46 - evalscope - INFO: Getting predictions for subset: environmental_impact_assessment_engineer
+2026-01-13 14:21:46 - evalscope - INFO: Processing 31 samples, if data is large, it may take a while.
+2026-01-13 14:21:51 - evalscope - INFO: Predicting[ceval@environmental_impact_assessment_engineer]:  100%| 31/31 [Elapsed: 00:05 < Remaining: 00:00,  5.61it/s]
+2026-01-13 14:21:51 - evalscope - INFO: Finished getting predictions for subset: environmental_impact_assessment_engineer.
+2026-01-13 14:21:51 - evalscope - INFO: Getting reviews for subset: environmental_impact_assessment_engineer
+2026-01-13 14:21:51 - evalscope - INFO: Reviewing 31 samples, if data is large, it may take a while.
+2026-01-13 14:21:51 - evalscope - INFO: Reviewing[ceval@environmental_impact_assessment_engineer]:  100%| 31/31 [Elapsed: 00:00 < Remaining: 00:00, 2331.13it/s]
+2026-01-13 14:21:51 - evalscope - INFO: Finished reviewing subset: environmental_impact_assessment_engineer. Total reviewed: 31
+2026-01-13 14:21:51 - evalscope - INFO: Aggregating scores for subset: environmental_impact_assessment_engineer
+2026-01-13 14:21:51 - evalscope - INFO: Evaluating subset: tax_accountant
+2026-01-13 14:21:51 - evalscope - INFO: Getting predictions for subset: tax_accountant
+2026-01-13 14:21:51 - evalscope - INFO: Processing 49 samples, if data is large, it may take a while.
+2026-01-13 14:22:07 - evalscope - INFO: Predicting[ceval@tax_accountant]:  100%| 49/49 [Elapsed: 00:15 < Remaining: 00:00,  2.31it/s]
+2026-01-13 14:22:07 - evalscope - INFO: Finished getting predictions for subset: tax_accountant.
+2026-01-13 14:22:07 - evalscope - INFO: Getting reviews for subset: tax_accountant
+2026-01-13 14:22:07 - evalscope - INFO: Reviewing 49 samples, if data is large, it may take a while.
+2026-01-13 14:22:07 - evalscope - INFO: Reviewing[ceval@tax_accountant]:  100%| 49/49 [Elapsed: 00:00 < Remaining: 00:00, 2320.85it/s]
+2026-01-13 14:22:07 - evalscope - INFO: Finished reviewing subset: tax_accountant. Total reviewed: 49
+2026-01-13 14:22:07 - evalscope - INFO: Aggregating scores for subset: tax_accountant
+2026-01-13 14:22:07 - evalscope - INFO: Evaluating subset: physician
+2026-01-13 14:22:07 - evalscope - INFO: Getting predictions for subset: physician
+2026-01-13 14:22:07 - evalscope - INFO: Processing 49 samples, if data is large, it may take a while.
+2026-01-13 14:22:13 - evalscope - INFO: Predicting[ceval@physician]:  100%| 49/49 [Elapsed: 00:06 < Remaining: 00:00,  8.67it/s]
+2026-01-13 14:22:13 - evalscope - INFO: Finished getting predictions for subset: physician.
+2026-01-13 14:22:13 - evalscope - INFO: Getting reviews for subset: physician
+2026-01-13 14:22:13 - evalscope - INFO: Reviewing 49 samples, if data is large, it may take a while.
+2026-01-13 14:22:13 - evalscope - INFO: Reviewing[ceval@physician]:  100%| 49/49 [Elapsed: 00:00 < Remaining: 00:00, 2373.44it/s]
+2026-01-13 14:22:13 - evalscope - INFO: Finished reviewing subset: physician. Total reviewed: 49
+2026-01-13 14:22:13 - evalscope - INFO: Aggregating scores for subset: physician
+2026-01-13 14:22:13 - evalscope - INFO: Evaluating [ceval] 100%| 52/52 [Elapsed: 10:23 < Remaining: 00:00,  8.99s/subset]
+2026-01-13 14:22:13 - evalscope - INFO: Generating report...
+2026-01-13 14:22:13 - evalscope - INFO: 
+ceval report table:
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Model        | Dataset   | Metric   | Subset                                   |   Num |   Score | Cat.0          |
++==============+===========+==========+==========================================+=======+=========+================+
+| Qwen25-7B-RL | ceval     | mean_acc | modern_chinese_history                   |    23 |  0.8261 | Humanities     |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | ideological_and_moral_cultivation        |    19 |  1      | Humanities     |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | logic                                    |    22 |  0.7273 | Humanities     |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | law                                      |    24 |  0.7083 | Humanities     |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | chinese_language_and_literature          |    23 |  0.6522 | Humanities     |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | art_studies                              |    33 |  0.7576 | Humanities     |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | professional_tour_guide                  |    29 |  0.931  | Humanities     |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | legal_professional                       |    23 |  0.7391 | Humanities     |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | high_school_chinese                      |    19 |  0.4737 | Humanities     |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | high_school_history                      |    20 |  0.85   | Humanities     |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | middle_school_history                    |    22 |  0.9091 | Humanities     |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | civil_servant                            |    47 |  0.7447 | Other          |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | sports_science                           |    19 |  0.8421 | Other          |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | plant_protection                         |    22 |  0.8182 | Other          |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | basic_medicine                           |    19 |  0.8947 | Other          |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | clinical_medicine                        |    22 |  0.8636 | Other          |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | urban_and_rural_planner                  |    46 |  0.7391 | Other          |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | accountant                               |    49 |  0.7755 | Other          |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | fire_engineer                            |    31 |  0.6452 | Other          |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | environmental_impact_assessment_engineer |    31 |  0.8065 | Other          |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | tax_accountant                           |    49 |  0.7347 | Other          |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | physician                                |    49 |  0.8163 | Other          |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | computer_network                         |    19 |  0.7368 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | operating_system                         |    19 |  0.7895 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | computer_architecture                    |    21 |  0.8571 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | college_programming                      |    37 |  0.8649 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | college_physics                          |    19 |  0.6316 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | college_chemistry                        |    24 |  0.5417 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | advanced_mathematics                     |    19 |  0.5263 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | probability_and_statistics               |    18 |  0.6667 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | discrete_mathematics                     |    16 |  0.3125 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | electrical_engineer                      |    37 |  0.6216 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | metrology_engineer                       |    24 |  0.7917 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | high_school_mathematics                  |    18 |  0.6111 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | high_school_physics                      |    19 |  0.7895 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | high_school_chemistry                    |    19 |  0.6842 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | high_school_biology                      |    19 |  0.8421 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | middle_school_mathematics                |    19 |  0.8947 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | middle_school_biology                    |    21 |  1      | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | middle_school_physics                    |    19 |  0.9474 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | middle_school_chemistry                  |    20 |  0.9    | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | veterinary_medicine                      |    23 |  0.7826 | STEM           |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | college_economics                        |    55 |  0.7455 | Social Science |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | business_administration                  |    33 |  0.7576 | Social Science |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | marxism                                  |    19 |  0.8947 | Social Science |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | mao_zedong_thought                       |    24 |  0.9167 | Social Science |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | education_science                        |    29 |  0.8966 | Social Science |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | teacher_qualification                    |    44 |  0.8636 | Social Science |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | high_school_politics                     |    19 |  0.9474 | Social Science |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | high_school_geography                    |    19 |  0.8421 | Social Science |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | middle_school_politics                   |    21 |  1      | Social Science |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | middle_school_geography                  |    12 |  0.8333 | Social Science |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc | OVERALL                                  |  1346 |  0.7823 | -              |
++--------------+-----------+----------+------------------------------------------+-------+---------+----------------+ 
+
+2026-01-13 14:22:13 - evalscope - INFO: Skipping report analysis (`analysis_report=False`).
+2026-01-13 14:22:13 - evalscope - INFO: Dump report to: outputs/Qwen25_7B_RL_20260113_105107/20260113_105107/reports/Qwen25-7B-RL/ceval.json 
+
+2026-01-13 14:22:13 - evalscope - INFO: Benchmark ceval evaluation finished.
+2026-01-13 14:22:13 - evalscope - INFO: Start loading benchmark dataset: humaneval
+2026-01-13 14:22:13 - evalscope - INFO: Start evaluating 1 subsets of the humaneval: ['openai_humaneval']
+2026-01-13 14:22:13 - evalscope - INFO: Evaluating subset: openai_humaneval
+2026-01-13 14:22:13 - evalscope - INFO: Getting predictions for subset: openai_humaneval
+2026-01-13 14:22:13 - evalscope - INFO: Processing 164 samples, if data is large, it may take a while.
+2026-01-13 14:23:14 - evalscope - INFO: Predicting[humaneval@openai_humaneval]:   82%| 134/164 [Elapsed: 01:00 < Remaining: 00:13,  2.18it/s]
+2026-01-13 14:23:28 - evalscope - INFO: Predicting[humaneval@openai_humaneval]:  100%| 164/164 [Elapsed: 01:14 < Remaining: 00:00,  2.10it/s]
+2026-01-13 14:23:28 - evalscope - INFO: Finished getting predictions for subset: openai_humaneval.
+2026-01-13 14:23:28 - evalscope - INFO: Getting reviews for subset: openai_humaneval
+2026-01-13 14:23:28 - evalscope - INFO: Reviewing 164 samples, if data is large, it may take a while.
+2026-01-13 14:23:37 - evalscope - INFO: Reviewing[humaneval@openai_humaneval]:  100%| 164/164 [Elapsed: 00:08 < Remaining: 00:00, 18.30it/s]
+2026-01-13 14:23:37 - evalscope - INFO: Finished reviewing subset: openai_humaneval. Total reviewed: 164
+2026-01-13 14:23:37 - evalscope - INFO: Aggregating scores for subset: openai_humaneval
+2026-01-13 14:23:37 - evalscope - INFO: Evaluating [humaneval] 100%| 1/1 [Elapsed: 01:23 < Remaining: 00:00, 83.22s/subset]
+2026-01-13 14:23:37 - evalscope - INFO: Generating report...
+2026-01-13 14:23:37 - evalscope - INFO: 
+humaneval report table:
++--------------+-----------+-----------------+------------------+-------+---------+---------+
+| Model        | Dataset   | Metric          | Subset           |   Num |   Score | Cat.0   |
++==============+===========+=================+==================+=======+=========+=========+
+| Qwen25-7B-RL | humaneval | mean_acc        | openai_humaneval |   164 |  0.8415 | default |
++--------------+-----------+-----------------+------------------+-------+---------+---------+
+| Qwen25-7B-RL | humaneval | mean_acc_pass@1 | openai_humaneval |   164 |  0.8415 | default |
++--------------+-----------+-----------------+------------------+-------+---------+---------+ 
+
+2026-01-13 14:23:37 - evalscope - INFO: Skipping report analysis (`analysis_report=False`).
+2026-01-13 14:23:37 - evalscope - INFO: Dump report to: outputs/Qwen25_7B_RL_20260113_105107/20260113_105107/reports/Qwen25-7B-RL/humaneval.json 
+
+2026-01-13 14:23:37 - evalscope - INFO: Benchmark humaneval evaluation finished.
+2026-01-13 14:23:37 - evalscope - INFO: Start loading benchmark dataset: aime24
+2026-01-13 14:23:37 - evalscope - INFO: Start evaluating 1 subsets of the aime24: ['default']
+2026-01-13 14:23:37 - evalscope - INFO: Evaluating subset: default
+2026-01-13 14:23:37 - evalscope - INFO: Getting predictions for subset: default
+2026-01-13 14:23:37 - evalscope - INFO: Processing 30 samples, if data is large, it may take a while.
+2026-01-13 14:24:37 - evalscope - INFO: Predicting[aime24@default]:   77%| 23/30 [Elapsed: 01:00 < Remaining: 00:12,  1.72s/it]
+2026-01-13 14:25:13 - evalscope - INFO: Predicting[aime24@default]:  100%| 30/30 [Elapsed: 01:36 < Remaining: 00:00,  5.29s/it]
+2026-01-13 14:25:13 - evalscope - INFO: Finished getting predictions for subset: default.
+2026-01-13 14:25:13 - evalscope - INFO: Getting reviews for subset: default
+2026-01-13 14:25:13 - evalscope - INFO: Reviewing 30 samples, if data is large, it may take a while.
+2026-01-13 14:25:13 - evalscope - INFO: Reviewing[aime24@default]:  100%| 30/30 [Elapsed: 00:00 < Remaining: 00:00, 1327.44it/s]
+2026-01-13 14:25:13 - evalscope - INFO: Finished reviewing subset: default. Total reviewed: 30
+2026-01-13 14:25:13 - evalscope - INFO: Aggregating scores for subset: default
+2026-01-13 14:25:13 - evalscope - INFO: Evaluating [aime24] 100%| 1/1 [Elapsed: 01:36 < Remaining: 00:00, 96.51s/subset]
+2026-01-13 14:25:13 - evalscope - INFO: Generating report...
+2026-01-13 14:25:13 - evalscope - INFO: 
+aime24 report table:
++--------------+-----------+----------+----------+-------+---------+---------+
+| Model        | Dataset   | Metric   | Subset   |   Num |   Score | Cat.0   |
++==============+===========+==========+==========+=======+=========+=========+
+| Qwen25-7B-RL | aime24    | mean_acc | default  |    30 |  0.1333 | default |
++--------------+-----------+----------+----------+-------+---------+---------+ 
+
+2026-01-13 14:25:13 - evalscope - INFO: Skipping report analysis (`analysis_report=False`).
+2026-01-13 14:25:13 - evalscope - INFO: Dump report to: outputs/Qwen25_7B_RL_20260113_105107/20260113_105107/reports/Qwen25-7B-RL/aime24.json 
+
+2026-01-13 14:25:13 - evalscope - INFO: Benchmark aime24 evaluation finished.
+2026-01-13 14:25:13 - evalscope - INFO: Start loading benchmark dataset: aime25
+2026-01-13 14:25:13 - evalscope - INFO: Start evaluating 2 subsets of the aime25: ['AIME2025-I', 'AIME2025-II']
+2026-01-13 14:25:13 - evalscope - INFO: Evaluating subset: AIME2025-I
+2026-01-13 14:25:13 - evalscope - INFO: Getting predictions for subset: AIME2025-I
+2026-01-13 14:25:13 - evalscope - INFO: Processing 15 samples, if data is large, it may take a while.
+2026-01-13 14:25:54 - evalscope - INFO: Predicting[aime25@AIME2025-I]:  100%| 15/15 [Elapsed: 00:40 < Remaining: 00:00,  3.10s/it]
+2026-01-13 14:25:54 - evalscope - INFO: Finished getting predictions for subset: AIME2025-I.
+2026-01-13 14:25:54 - evalscope - INFO: Getting reviews for subset: AIME2025-I
+2026-01-13 14:25:54 - evalscope - INFO: Reviewing 15 samples, if data is large, it may take a while.
+2026-01-13 14:25:54 - evalscope - INFO: Reviewing[aime25@AIME2025-I]:  100%| 15/15 [Elapsed: 00:00 < Remaining: 00:00, 527.85it/s]
+2026-01-13 14:25:54 - evalscope - INFO: Finished reviewing subset: AIME2025-I. Total reviewed: 15
+2026-01-13 14:25:54 - evalscope - INFO: Aggregating scores for subset: AIME2025-I
+2026-01-13 14:25:54 - evalscope - INFO: Evaluating [aime25]  50%| 1/2 [Elapsed: 00:40 < Remaining: 00:40, 40.35s/subset]
+2026-01-13 14:25:54 - evalscope - INFO: Evaluating subset: AIME2025-II
+2026-01-13 14:25:54 - evalscope - INFO: Getting predictions for subset: AIME2025-II
+2026-01-13 14:25:54 - evalscope - INFO: Processing 15 samples, if data is large, it may take a while.
+2026-01-13 14:26:30 - evalscope - INFO: Predicting[aime25@AIME2025-II]:  100%| 15/15 [Elapsed: 00:36 < Remaining: 00:00,  2.83s/it]
+2026-01-13 14:26:30 - evalscope - INFO: Finished getting predictions for subset: AIME2025-II.
+2026-01-13 14:26:30 - evalscope - INFO: Getting reviews for subset: AIME2025-II
+2026-01-13 14:26:30 - evalscope - INFO: Reviewing 15 samples, if data is large, it may take a while.
+2026-01-13 14:26:30 - evalscope - INFO: Reviewing[aime25@AIME2025-II]:  100%| 15/15 [Elapsed: 00:00 < Remaining: 00:00, 1912.94it/s]
+2026-01-13 14:26:30 - evalscope - INFO: Finished reviewing subset: AIME2025-II. Total reviewed: 15
+2026-01-13 14:26:30 - evalscope - INFO: Aggregating scores for subset: AIME2025-II
+2026-01-13 14:26:30 - evalscope - INFO: Evaluating [aime25] 100%| 2/2 [Elapsed: 01:17 < Remaining: 00:00, 38.18s/subset]
+2026-01-13 14:26:30 - evalscope - INFO: Generating report...
+2026-01-13 14:26:30 - evalscope - INFO: 
+aime25 report table:
++--------------+-----------+----------+-------------+-------+---------+---------+
+| Model        | Dataset   | Metric   | Subset      |   Num |   Score | Cat.0   |
++==============+===========+==========+=============+=======+=========+=========+
+| Qwen25-7B-RL | aime25    | mean_acc | AIME2025-I  |    15 |  0.1333 | default |
++--------------+-----------+----------+-------------+-------+---------+---------+
+| Qwen25-7B-RL | aime25    | mean_acc | AIME2025-II |    15 |  0.1333 | default |
++--------------+-----------+----------+-------------+-------+---------+---------+
+| Qwen25-7B-RL | aime25    | mean_acc | OVERALL     |    30 |  0.1333 | -       |
++--------------+-----------+----------+-------------+-------+---------+---------+ 
+
+2026-01-13 14:26:30 - evalscope - INFO: Skipping report analysis (`analysis_report=False`).
+2026-01-13 14:26:30 - evalscope - INFO: Dump report to: outputs/Qwen25_7B_RL_20260113_105107/20260113_105107/reports/Qwen25-7B-RL/aime25.json 
+
+2026-01-13 14:26:30 - evalscope - INFO: Benchmark aime25 evaluation finished.
+2026-01-13 14:26:30 - evalscope - INFO: Overall report table: 
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Model        | Dataset   | Metric                   | Subset                                   |   Num |   Score | Cat.0          |
++==============+===========+==========================+==========================================+=======+=========+================+
+| Qwen25-7B-RL | aime24    | mean_acc                 | default                                  |    30 |  0.1333 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | aime25    | mean_acc                 | AIME2025-I                               |    15 |  0.1333 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | aime25    | mean_acc                 | AIME2025-II                              |    15 |  0.1333 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | aime25    | mean_acc                 | OVERALL                                  |    30 |  0.1333 | -              |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | modern_chinese_history                   |    23 |  0.8261 | Humanities     |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | ideological_and_moral_cultivation        |    19 |  1      | Humanities     |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | logic                                    |    22 |  0.7273 | Humanities     |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | law                                      |    24 |  0.7083 | Humanities     |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | chinese_language_and_literature          |    23 |  0.6522 | Humanities     |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | art_studies                              |    33 |  0.7576 | Humanities     |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | professional_tour_guide                  |    29 |  0.931  | Humanities     |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | legal_professional                       |    23 |  0.7391 | Humanities     |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | high_school_chinese                      |    19 |  0.4737 | Humanities     |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | high_school_history                      |    20 |  0.85   | Humanities     |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | middle_school_history                    |    22 |  0.9091 | Humanities     |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | civil_servant                            |    47 |  0.7447 | Other          |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | sports_science                           |    19 |  0.8421 | Other          |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | plant_protection                         |    22 |  0.8182 | Other          |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | basic_medicine                           |    19 |  0.8947 | Other          |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | clinical_medicine                        |    22 |  0.8636 | Other          |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | urban_and_rural_planner                  |    46 |  0.7391 | Other          |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | accountant                               |    49 |  0.7755 | Other          |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | fire_engineer                            |    31 |  0.6452 | Other          |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | environmental_impact_assessment_engineer |    31 |  0.8065 | Other          |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | tax_accountant                           |    49 |  0.7347 | Other          |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | physician                                |    49 |  0.8163 | Other          |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | computer_network                         |    19 |  0.7368 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | operating_system                         |    19 |  0.7895 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | computer_architecture                    |    21 |  0.8571 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | college_programming                      |    37 |  0.8649 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | college_physics                          |    19 |  0.6316 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | college_chemistry                        |    24 |  0.5417 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | advanced_mathematics                     |    19 |  0.5263 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | probability_and_statistics               |    18 |  0.6667 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | discrete_mathematics                     |    16 |  0.3125 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | electrical_engineer                      |    37 |  0.6216 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | metrology_engineer                       |    24 |  0.7917 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | high_school_mathematics                  |    18 |  0.6111 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | high_school_physics                      |    19 |  0.7895 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | high_school_chemistry                    |    19 |  0.6842 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | high_school_biology                      |    19 |  0.8421 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | middle_school_mathematics                |    19 |  0.8947 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | middle_school_biology                    |    21 |  1      | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | middle_school_physics                    |    19 |  0.9474 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | middle_school_chemistry                  |    20 |  0.9    | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | veterinary_medicine                      |    23 |  0.7826 | STEM           |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | college_economics                        |    55 |  0.7455 | Social Science |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | business_administration                  |    33 |  0.7576 | Social Science |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | marxism                                  |    19 |  0.8947 | Social Science |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | mao_zedong_thought                       |    24 |  0.9167 | Social Science |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | education_science                        |    29 |  0.8966 | Social Science |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | teacher_qualification                    |    44 |  0.8636 | Social Science |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | high_school_politics                     |    19 |  0.9474 | Social Science |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | high_school_geography                    |    19 |  0.8421 | Social Science |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | middle_school_politics                   |    21 |  1      | Social Science |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | middle_school_geography                  |    12 |  0.8333 | Social Science |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ceval     | mean_acc                 | OVERALL                                  |  1346 |  0.7823 | -              |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | humaneval | mean_acc                 | openai_humaneval                         |   164 |  0.8415 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | humaneval | mean_acc_pass@1          | openai_humaneval                         |   164 |  0.8415 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ifeval    | mean_prompt_level_strict | default                                  |   541 |  0.7283 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ifeval    | mean_inst_level_strict   | default                                  |   541 |  0.8152 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ifeval    | mean_prompt_level_loose  | default                                  |   541 |  0.7486 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | ifeval    | mean_inst_level_loose    | default                                  |   541 |  0.8299 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | math_500  | mean_acc                 | Level 1                                  |    43 |  1      | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | math_500  | mean_acc                 | Level 2                                  |    90 |  0.8889 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | math_500  | mean_acc                 | Level 3                                  |   105 |  0.8667 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | math_500  | mean_acc                 | Level 4                                  |   128 |  0.8047 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | math_500  | mean_acc                 | Level 5                                  |   134 |  0.4851 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | math_500  | mean_acc                 | OVERALL                                  |   500 |  0.764  | -              |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | computer science                         |   410 |  0.6    | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | math                                     |  1351 |  0.7061 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | chemistry                                |  1132 |  0.5504 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | engineering                              |   969 |  0.3973 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | law                                      |  1101 |  0.327  | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | biology                                  |   717 |  0.7127 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | health                                   |   818 |  0.5721 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | physics                                  |  1299 |  0.5866 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | business                                 |   789 |  0.6527 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | philosophy                               |   499 |  0.4709 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | economics                                |   844 |  0.6836 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | other                                    |   924 |  0.5227 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | psychology                               |   798 |  0.6454 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | history                                  |   381 |  0.4751 | default        |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+
+| Qwen25-7B-RL | mmlu_pro  | mean_acc                 | OVERALL                                  | 12032 |  0.5664 | -              |
++--------------+-----------+--------------------------+------------------------------------------+-------+---------+----------------+ 
+
+2026-01-13 14:26:31 - evalscope - INFO: Finished evaluation for Qwen25-7B-RL on ['mmlu_pro', 'math_500', 'ifeval', 'ceval', 'humaneval', 'aime24', 'aime25']
+2026-01-13 14:26:31 - evalscope - INFO: Output directory: outputs/Qwen25_7B_RL_20260113_105107/20260113_105107

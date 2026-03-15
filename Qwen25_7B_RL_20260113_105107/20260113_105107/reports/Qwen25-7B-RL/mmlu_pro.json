@@ -1,0 +1,99 @@
+{
+    "name": "Qwen25-7B-RL@mmlu_pro",
+    "dataset_name": "mmlu_pro",
+    "dataset_pretty_name": "MMLU-Pro",
+    "dataset_description": "MMLU-Pro is a benchmark for evaluating language models on multiple-choice questions across various subjects. It includes questions from different domains, where the model must select the correct answer from given options.",
+    "model_name": "Qwen25-7B-RL",
+    "score": 0.5664,
+    "metrics": [
+        {
+            "name": "mean_acc",
+            "num": 12032,
+            "score": 0.5664,
+            "macro_score": 0.5664,
+            "categories": [
+                {
+                    "name": [
+                        "default"
+                    ],
+                    "num": 12032,
+                    "score": 0.5664,
+                    "macro_score": 0.5645,
+                    "subsets": [
+                        {
+                            "name": "computer science",
+                            "score": 0.6,
+                            "num": 410
+                        },
+                        {
+                            "name": "math",
+                            "score": 0.7061,
+                            "num": 1351
+                        },
+                        {
+                            "name": "chemistry",
+                            "score": 0.5504,
+                            "num": 1132
+                        },
+                        {
+                            "name": "engineering",
+                            "score": 0.3973,
+                            "num": 969
+                        },
+                        {
+                            "name": "law",
+                            "score": 0.327,
+                            "num": 1101
+                        },
+                        {
+                            "name": "biology",
+                            "score": 0.7127,
+                            "num": 717
+                        },
+                        {
+                            "name": "health",
+                            "score": 0.5721,
+                            "num": 818
+                        },
+                        {
+                            "name": "physics",
+                            "score": 0.5866,
+                            "num": 1299
+                        },
+                        {
+                            "name": "business",
+                            "score": 0.6527,
+                            "num": 789
+                        },
+                        {
+                            "name": "philosophy",
+                            "score": 0.4709,
+                            "num": 499
+                        },
+                        {
+                            "name": "economics",
+                            "score": 0.6836,
+                            "num": 844
+                        },
+                        {
+                            "name": "other",
+                            "score": 0.5227,
+                            "num": 924
+                        },
+                        {
+                            "name": "psychology",
+                            "score": 0.6454,
+                            "num": 798
+                        },
+                        {
+                            "name": "history",
+                            "score": 0.4751,
+                            "num": 381
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "analysis": "N/A"
+}

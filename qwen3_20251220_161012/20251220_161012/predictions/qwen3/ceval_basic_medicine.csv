@@ -1,0 +1,108 @@
+index,model,model_output.model,model_output.choices[0].message.id,model_output.choices[0].message.content,model_output.choices[0].message.source,model_output.choices[0].message.metadata,model_output.choices[0].message.internal,model_output.choices[0].message.role,model_output.choices[0].message.tool_calls,model_output.choices[0].message.model,model_output.choices[0].stop_reason,model_output.choices[0].logprobs,model_output.usage.input_tokens,model_output.usage.output_tokens,model_output.usage.total_tokens,model_output.usage.input_tokens_cache_write,model_output.usage.input_tokens_cache_read,model_output.usage.reasoning_tokens,model_output.time,model_output.metadata,model_output.error,messages[0].id,messages[0].content,messages[0].source,messages[0].metadata,messages[0].internal,messages[0].role,messages[0].tool_calls,messages[0].model,metadata.id,metadata.explanation,metadata.subject
+11,qwen3,qwen3,cf12a3b3,"解析：1. 肝脏在脂类代谢中具有多种功能，其中由胆固醇转变为胆汁酸是肝脏特有的作用，选项B正确。  
+2. 将糖转变为脂肪、生成酮体和合成磷脂虽然也是肝脏的功能，但并非其特有的作用。  
+答案：B",generate,,,assistant,,qwen3,stop,,684,65,749,,,,,,,cf12a3b3,"解析：1. 肝脏在脂类代谢中具有多种功能，其中由胆固醇转变为胆汁酸是肝脏特有的作用，选项B正确。  
+2. 将糖转变为脂肪、生成酮体和合成磷脂虽然也是肝脏的功能，但并非其特有的作用。  
+答案：B",generate,,,assistant,,qwen3,11,,basic_medicine
+14,qwen3,qwen3,0d81a387,"血清是血浆中去除纤维蛋白原后的液体，因此血清内无纤维蛋白原。  
+答案：D",generate,,,assistant,,qwen3,stop,,680,27,707,,,,,,,0d81a387,"血清是血浆中去除纤维蛋白原后的液体，因此血清内无纤维蛋白原。  
+答案：D",generate,,,assistant,,qwen3,14,,basic_medicine
+2,qwen3,qwen3,4ea9fe32,"湿性坏疽是由于细菌感染引起的坏死，常伴有腐败菌感染，具有恶臭味，常有全身中毒症状。而湿性坏疽的坏死组织与健康组织之间界限不清，因此选项D描述不正确。
+
+答案：D",generate,,,assistant,,qwen3,stop,,694,56,750,,,,,,,4ea9fe32,"湿性坏疽是由于细菌感染引起的坏死，常伴有腐败菌感染，具有恶臭味，常有全身中毒症状。而湿性坏疽的坏死组织与健康组织之间界限不清，因此选项D描述不正确。
+
+答案：D",generate,,,assistant,,qwen3,2,,basic_medicine
+7,qwen3,qwen3,c4031068,"解析：1. 完全再生是指组织损伤后由同一类型的细胞进行修复，恢复原有结构和功能。神经修复属于完全再生，选项A正确。  
+2. 皮肤瘢痕、心梗后心肌修复和骨折愈合均属于不完全再生或修复，选项B、C、D错误。  
+答案：A",generate,,,assistant,,qwen3,stop,,682,74,756,,,,,,,c4031068,"解析：1. 完全再生是指组织损伤后由同一类型的细胞进行修复，恢复原有结构和功能。神经修复属于完全再生，选项A正确。  
+2. 皮肤瘢痕、心梗后心肌修复和骨折愈合均属于不完全再生或修复，选项B、C、D错误。  
+答案：A",generate,,,assistant,,qwen3,7,,basic_medicine
+4,qwen3,qwen3,c5860314,"解析：1. 维生素A缺乏会导致夜盲症，选项A正确。  
+2. 维生素D缺乏会导致佝偻病或软骨病，选项B错误。  
+3. 维生素B1缺乏会导致脚气病，选项C正确。  
+4. 维生素B6缺乏可能导致口角炎，选项D正确。  
+
+答案：B",generate,,,assistant,,qwen3,stop,,709,80,789,,,,,,,c5860314,"解析：1. 维生素A缺乏会导致夜盲症，选项A正确。  
+2. 维生素D缺乏会导致佝偻病或软骨病，选项B错误。  
+3. 维生素B1缺乏会导致脚气病，选项C正确。  
+4. 维生素B6缺乏可能导致口角炎，选项D正确。  
+
+答案：B",generate,,,assistant,,qwen3,4,,basic_medicine
+10,qwen3,qwen3,2275d476,"解析：1. 病毒性肝炎最常见的肝细胞坏死类型是碎片坏死，即肝细胞膜受损，细胞质崩解，形成碎片，选项D正确。  
+2. 溶解性坏死多见于严重肝炎，嗜酸性坏死和点状坏死虽也有出现，但不如碎片坏死常见。  
+答案：D",generate,,,assistant,,qwen3,stop,,695,82,777,,,,,,,2275d476,"解析：1. 病毒性肝炎最常见的肝细胞坏死类型是碎片坏死，即肝细胞膜受损，细胞质崩解，形成碎片，选项D正确。  
+2. 溶解性坏死多见于严重肝炎，嗜酸性坏死和点状坏死虽也有出现，但不如碎片坏死常见。  
+答案：D",generate,,,assistant,,qwen3,10,,basic_medicine
+18,qwen3,qwen3,525834ab,"乙型脑炎的特征性病变是血管淋巴套形成。血管淋巴套形成是指血管周围有淋巴细胞浸润形成的环状结构，是乙型脑炎的典型病理改变。
+
+答案：A",generate,,,assistant,,qwen3,stop,,685,45,730,,,,,,,525834ab,"乙型脑炎的特征性病变是血管淋巴套形成。血管淋巴套形成是指血管周围有淋巴细胞浸润形成的环状结构，是乙型脑炎的典型病理改变。
+
+答案：A",generate,,,assistant,,qwen3,18,,basic_medicine
+9,qwen3,qwen3,d75a44cd,"转氨酶的辅酶是磷酸吡哆醛，它是由维生素B6转化而来的，参与氨基酸的转氨作用。选项C正确。其他选项中，生物素参与羧化反应，叶酸参与一碳单位转移，硫胺素（维生素B1）参与糖代谢中的丙酮酸脱氢酶复合体的组成。  
+
+答案：C",generate,,,assistant,,qwen3,stop,,677,79,756,,,,,,,d75a44cd,"转氨酶的辅酶是磷酸吡哆醛，它是由维生素B6转化而来的，参与氨基酸的转氨作用。选项C正确。其他选项中，生物素参与羧化反应，叶酸参与一碳单位转移，硫胺素（维生素B1）参与糖代谢中的丙酮酸脱氢酶复合体的组成。  
+
+答案：C",generate,,,assistant,,qwen3,9,,basic_medicine
+6,qwen3,qwen3,1951628c,"全身营养不良时，首先发生萎缩的组织或器官是脂肪组织。因为脂肪组织在能量供应不足时最先减少，以维持其他重要器官的功能。
+
+答案：B",generate,,,assistant,,qwen3,stop,,682,38,720,,,,,,,1951628c,"全身营养不良时，首先发生萎缩的组织或器官是脂肪组织。因为脂肪组织在能量供应不足时最先减少，以维持其他重要器官的功能。
+
+答案：B",generate,,,assistant,,qwen3,6,,basic_medicine
+1,qwen3,qwen3,ae3139fc,"脱羧酶的辅酶是磷酸吡哆醛，它是由维生素B6衍生成的辅酶，参与氨基酸的脱羧反应。选项C正确。  
+答案：C",generate,,,assistant,,qwen3,stop,,677,39,716,,,,,,,ae3139fc,"脱羧酶的辅酶是磷酸吡哆醛，它是由维生素B6衍生成的辅酶，参与氨基酸的脱羧反应。选项C正确。  
+答案：C",generate,,,assistant,,qwen3,1,,basic_medicine
+0,qwen3,qwen3,f38a6455,"解析：1. 第二信使是指细胞膜受体激活后，在细胞内起传递信号作用的分子，常见的第二信使包括cAMP、cGMP、IP₃等，选项A、B、C属于第二信使。  
+2. 胰岛素是一种激素，属于第一信使，而不是第二信使，选项D错误。  
+答案：D",generate,,,assistant,,qwen3,stop,,674,83,757,,,,,,,f38a6455,"解析：1. 第二信使是指细胞膜受体激活后，在细胞内起传递信号作用的分子，常见的第二信使包括cAMP、cGMP、IP₃等，选项A、B、C属于第二信使。  
+2. 胰岛素是一种激素，属于第一信使，而不是第二信使，选项D错误。  
+答案：D",generate,,,assistant,,qwen3,0,,basic_medicine
+8,qwen3,qwen3,79706a9e,"PCR反应中，所设计引物的长度一般为15～30个核苷酸，这是为了保证引物与模板DNA序列有足够的互补配对，同时避免引物过长导致的非特异性扩增。选项B正确。
+
+答案：B",generate,,,assistant,,qwen3,stop,,696,58,754,,,,,,,79706a9e,"PCR反应中，所设计引物的长度一般为15～30个核苷酸，这是为了保证引物与模板DNA序列有足够的互补配对，同时避免引物过长导致的非特异性扩增。选项B正确。
+
+答案：B",generate,,,assistant,,qwen3,8,,basic_medicine
+13,qwen3,qwen3,124acd8d,"解析：1. 肝是生成尿素的唯一器官，这是因为肝细胞中含有精氨酸酶，该酶催化尿素的生成。选项D正确。  
+2. 谷氨酸脱氢酶、谷丙转氨酶和谷草转氨酶均与尿素循环中的其他步骤有关，但不是直接参与尿素生成的酶。选项A、B、C错误。  
+答案：D",generate,,,assistant,,qwen3,stop,,693,90,783,,,,,,,124acd8d,"解析：1. 肝是生成尿素的唯一器官，这是因为肝细胞中含有精氨酸酶，该酶催化尿素的生成。选项D正确。  
+2. 谷氨酸脱氢酶、谷丙转氨酶和谷草转氨酶均与尿素循环中的其他步骤有关，但不是直接参与尿素生成的酶。选项A、B、C错误。  
+答案：D",generate,,,assistant,,qwen3,13,,basic_medicine
+3,qwen3,qwen3,5f8d91a8,"解析：1. 肺梗死形成的先决条件是侧支循环不充分，当肺动脉主干或其分支阻塞时，肺组织因缺乏侧支循环供血而发生坏死，选项D正确。  
+2. 组织疏松、严重淤血、蛋白含量高并非肺梗死形成的直接先决条件，选项A、B、C错误。  
+答案：D",generate,,,assistant,,qwen3,stop,,682,89,771,,,,,,,5f8d91a8,"解析：1. 肺梗死形成的先决条件是侧支循环不充分，当肺动脉主干或其分支阻塞时，肺组织因缺乏侧支循环供血而发生坏死，选项D正确。  
+2. 组织疏松、严重淤血、蛋白含量高并非肺梗死形成的直接先决条件，选项A、B、C错误。  
+答案：D",generate,,,assistant,,qwen3,3,,basic_medicine
+17,qwen3,qwen3,1095d8da,"解析：1. $IP_3$和DAG是细胞内第二信使，它们参与调控细胞内钙离子浓度和蛋白激酶C（PKC）的激活，因此与$Ca^{2+}$-磷脂依赖性蛋白激酶途径相关，选项B正确。  
+2. cAMP-蛋白激酶途径主要涉及cAMP作为第二信使，选项A错误。  
+3. cGMP-蛋白激酶途径主要涉及cGMP作为第二信使，选项C错误。  
+4. 酪氨酸蛋白激酶途径主要涉及生长因子受体激活，选项D错误。  
+
+答案：B",generate,,,assistant,,qwen3,stop,,709,138,847,,,,,,,1095d8da,"解析：1. $IP_3$和DAG是细胞内第二信使，它们参与调控细胞内钙离子浓度和蛋白激酶C（PKC）的激活，因此与$Ca^{2+}$-磷脂依赖性蛋白激酶途径相关，选项B正确。  
+2. cAMP-蛋白激酶途径主要涉及cAMP作为第二信使，选项A错误。  
+3. cGMP-蛋白激酶途径主要涉及cGMP作为第二信使，选项C错误。  
+4. 酪氨酸蛋白激酶途径主要涉及生长因子受体激活，选项D错误。  
+
+答案：B",generate,,,assistant,,qwen3,17,,basic_medicine
+15,qwen3,qwen3,5887a265,"解析：1. 蛋白激酶C（PKC）的激活与二酰甘油（DAG）和磷酸肌醇-3-磷酸（IP3）有关。DAG是PKC的激活剂，而IP3主要激活内质网释放钙离子。cAMP和cGMP主要激活蛋白激酶A（PKA）和蛋白激酶G（PKG）。
+答案：D",generate,,,assistant,,qwen3,stop,,671,90,761,,,,,,,5887a265,"解析：1. 蛋白激酶C（PKC）的激活与二酰甘油（DAG）和磷酸肌醇-3-磷酸（IP3）有关。DAG是PKC的激活剂，而IP3主要激活内质网释放钙离子。cAMP和cGMP主要激活蛋白激酶A（PKA）和蛋白激酶G（PKG）。
+答案：D",generate,,,assistant,,qwen3,15,,basic_medicine
+5,qwen3,qwen3,55026e6f,"cGMP（环鸟苷酸）是cGMP依赖性蛋白激酶（PKG）的第二信使，能够激活蛋白激酶G（PKG）。
+
+解析：1. cGMP主要通过激活蛋白激酶G（PKG）来发挥作用，因此选项C正确。
+2. 磷脂酶C（选项A）主要由IP3和DAG激活，与cGMP无关；蛋白激酶A（选项B）由cAMP激活；酪氨酸蛋白激酶（选项D）主要参与细胞内信号转导，与cGMP无关。
+
+答案：C",generate,,,assistant,,qwen3,stop,,685,128,813,,,,,,,55026e6f,"cGMP（环鸟苷酸）是cGMP依赖性蛋白激酶（PKG）的第二信使，能够激活蛋白激酶G（PKG）。
+
+解析：1. cGMP主要通过激活蛋白激酶G（PKG）来发挥作用，因此选项C正确。
+2. 磷脂酶C（选项A）主要由IP3和DAG激活，与cGMP无关；蛋白激酶A（选项B）由cAMP激活；酪氨酸蛋白激酶（选项D）主要参与细胞内信号转导，与cGMP无关。
+
+答案：C",generate,,,assistant,,qwen3,5,,basic_medicine
+12,qwen3,qwen3,90267520,"解析：1. 导致甲状腺肿大的常见原因包括碘缺乏，因为碘是合成甲状腺激素的必需元素，缺碘会导致甲状腺代偿性肿大，选项B正确。  
+2. 垂体肿瘤可能引起甲状腺功能异常，但不是最常见的原因；自身免疫反应可能导致桥本甲状腺炎，但不是最常见原因；先天性疾患也可能引起甲状腺问题，但不是最常见的原因。  
+答案：B",generate,,,assistant,,qwen3,stop,,677,93,770,,,,,,,90267520,"解析：1. 导致甲状腺肿大的常见原因包括碘缺乏，因为碘是合成甲状腺激素的必需元素，缺碘会导致甲状腺代偿性肿大，选项B正确。  
+2. 垂体肿瘤可能引起甲状腺功能异常，但不是最常见的原因；自身免疫反应可能导致桥本甲状腺炎，但不是最常见原因；先天性疾患也可能引起甲状腺问题，但不是最常见的原因。  
+答案：B",generate,,,assistant,,qwen3,12,,basic_medicine
+16,qwen3,qwen3,ec030631,"解析：1. 萎缩是指细胞、组织或器官的体积缩小，常因营养供应不足、功能减退或代偿性改变引起。肾盂积水、慢性肝淤血、垂体功能低下均可导致相应器官的萎缩，选项A、B、C均可能引起萎缩。  
+2. 四氯化碳中毒主要引起肝细胞坏死，属于变性坏死，而非萎缩。  
+答案：D",generate,,,assistant,,qwen3,stop,,684,95,779,,,,,,,ec030631,"解析：1. 萎缩是指细胞、组织或器官的体积缩小，常因营养供应不足、功能减退或代偿性改变引起。肾盂积水、慢性肝淤血、垂体功能低下均可导致相应器官的萎缩，选项A、B、C均可能引起萎缩。  
+2. 四氯化碳中毒主要引起肝细胞坏死，属于变性坏死，而非萎缩。  
+答案：D",generate,,,assistant,,qwen3,16,,basic_medicine

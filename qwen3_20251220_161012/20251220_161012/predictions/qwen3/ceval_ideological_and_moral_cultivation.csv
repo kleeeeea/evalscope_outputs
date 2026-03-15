@@ -1,0 +1,64 @@
+index,model,model_output.model,model_output.choices[0].message.id,model_output.choices[0].message.content,model_output.choices[0].message.source,model_output.choices[0].message.metadata,model_output.choices[0].message.internal,model_output.choices[0].message.role,model_output.choices[0].message.tool_calls,model_output.choices[0].message.model,model_output.choices[0].stop_reason,model_output.choices[0].logprobs,model_output.usage.input_tokens,model_output.usage.output_tokens,model_output.usage.total_tokens,model_output.usage.input_tokens_cache_write,model_output.usage.input_tokens_cache_read,model_output.usage.reasoning_tokens,model_output.time,model_output.metadata,model_output.error,messages[0].id,messages[0].content,messages[0].source,messages[0].metadata,messages[0].internal,messages[0].role,messages[0].tool_calls,messages[0].model,metadata.id,metadata.explanation,metadata.subject
+3,qwen3,qwen3,72f09ac3,"实现人生价值的根本途径是进行有意识、有目的的创造性实践活动。  
+答案：C",generate,,,assistant,,qwen3,stop,,521,21,542,,,,,,,72f09ac3,"实现人生价值的根本途径是进行有意识、有目的的创造性实践活动。  
+答案：C",generate,,,assistant,,qwen3,3,,ideological_and_moral_cultivation
+6,qwen3,qwen3,130f74dc,"解析：1. 人生观的核心是人生目的，它决定一个人的生活目标和行为方向。
+答案：B",generate,,,assistant,,qwen3,stop,,492,25,517,,,,,,,130f74dc,"解析：1. 人生观的核心是人生目的，它决定一个人的生活目标和行为方向。
+答案：B",generate,,,assistant,,qwen3,6,,ideological_and_moral_cultivation
+18,qwen3,qwen3,ab9821fe,"解析：1. 一个人社会价值的实质是贡献，因为社会价值主要体现在个人对社会、他人以及人类文明发展的贡献上。
+答案：A",generate,,,assistant,,qwen3,stop,,494,34,528,,,,,,,ab9821fe,"解析：1. 一个人社会价值的实质是贡献，因为社会价值主要体现在个人对社会、他人以及人类文明发展的贡献上。
+答案：A",generate,,,assistant,,qwen3,18,,ideological_and_moral_cultivation
+8,qwen3,qwen3,4fb169bf,"解析：1. 科学发展观的本质和核心是以人为本，这是科学发展观的根本立场和价值取向。
+答案：D",generate,,,assistant,,qwen3,stop,,496,29,525,,,,,,,4fb169bf,"解析：1. 科学发展观的本质和核心是以人为本，这是科学发展观的根本立场和价值取向。
+答案：D",generate,,,assistant,,qwen3,8,,ideological_and_moral_cultivation
+2,qwen3,qwen3,04cc0ac0,"解析：1. 爱国主义包含着情感、思想、行为三个方面，其中情感是灵魂，思想是基础，行为是表现。因此，选项A的“情感”是爱国主义的灵魂。
+答案：A",generate,,,assistant,,qwen3,stop,,503,47,550,,,,,,,04cc0ac0,"解析：1. 爱国主义包含着情感、思想、行为三个方面，其中情感是灵魂，思想是基础，行为是表现。因此，选项A的“情感”是爱国主义的灵魂。
+答案：A",generate,,,assistant,,qwen3,2,,ideological_and_moral_cultivation
+4,qwen3,qwen3,75d10337,"解析：1. 人生不仅仅是一个自然过程，还包含着极为丰富的社会关系。社会关系是人生中不可或缺的重要组成部分，它影响着人的发展和社会的互动。
+答案：D",generate,,,assistant,,qwen3,stop,,503,41,544,,,,,,,75d10337,"解析：1. 人生不仅仅是一个自然过程，还包含着极为丰富的社会关系。社会关系是人生中不可或缺的重要组成部分，它影响着人的发展和社会的互动。
+答案：D",generate,,,assistant,,qwen3,4,,ideological_and_moral_cultivation
+10,qwen3,qwen3,51a1c1f8,"解析：1. 人与自然的关系和人与人的社会关系是相互联系、相互影响的。自然关系是人与自然之间的关系，而社会关系是人与人之间的关系。人与人的社会关系会影响人与自然的关系，但自然关系并不是社会关系的基础，社会关系也不是自然关系的延伸。因此，选项C的表述是错误的。
+
+答案：C",generate,,,assistant,,qwen3,stop,,543,83,626,,,,,,,51a1c1f8,"解析：1. 人与自然的关系和人与人的社会关系是相互联系、相互影响的。自然关系是人与自然之间的关系，而社会关系是人与人之间的关系。人与人的社会关系会影响人与自然的关系，但自然关系并不是社会关系的基础，社会关系也不是自然关系的延伸。因此，选项C的表述是错误的。
+
+答案：C",generate,,,assistant,,qwen3,10,,ideological_and_moral_cultivation
+1,qwen3,qwen3,6b0ae79f,"解析：1. 我国森林法规定，每年3月12日为全国统一的“植树节”。这一日期是为了纪念孙中山先生逝世周年，同时倡导全民植树造林，保护生态环境。
+答案：C",generate,,,assistant,,qwen3,stop,,512,48,560,,,,,,,6b0ae79f,"解析：1. 我国森林法规定，每年3月12日为全国统一的“植树节”。这一日期是为了纪念孙中山先生逝世周年，同时倡导全民植树造林，保护生态环境。
+答案：C",generate,,,assistant,,qwen3,1,,ideological_and_moral_cultivation
+9,qwen3,qwen3,ceda38a6,"解析：1. 现代人才综合素质的灵魂是人才的思想道德素质，因为思想道德素质决定一个人的行为准则和价值取向，是其他素质的基础和核心。
+答案：A",generate,,,assistant,,qwen3,stop,,498,41,539,,,,,,,ceda38a6,"解析：1. 现代人才综合素质的灵魂是人才的思想道德素质，因为思想道德素质决定一个人的行为准则和价值取向，是其他素质的基础和核心。
+答案：A",generate,,,assistant,,qwen3,9,,ideological_and_moral_cultivation
+11,qwen3,qwen3,d5ac8b6e,"解析：1. 社会主义荣誉观是社会主义道德观的重要组成部分，它体现了社会主义核心价值观中的道德要求，是社会主义精神文明建设的重要内容。  
+答案：D",generate,,,assistant,,qwen3,stop,,505,38,543,,,,,,,d5ac8b6e,"解析：1. 社会主义荣誉观是社会主义道德观的重要组成部分，它体现了社会主义核心价值观中的道德要求，是社会主义精神文明建设的重要内容。  
+答案：D",generate,,,assistant,,qwen3,11,,ideological_and_moral_cultivation
+5,qwen3,qwen3,dbacc5f1,"解析：1. 人才素质的灵魂是德，德是人才素质的核心，是其他素质的基础和指导。
+答案：A",generate,,,assistant,,qwen3,stop,,490,28,518,,,,,,,dbacc5f1,"解析：1. 人才素质的灵魂是德，德是人才素质的核心，是其他素质的基础和指导。
+答案：A",generate,,,assistant,,qwen3,5,,ideological_and_moral_cultivation
+12,qwen3,qwen3,1722e3eb,"人生的自我价值，是指个体的人生活动对自己生存和发展所具有的价值。  
+答案：D",generate,,,assistant,,qwen3,stop,,523,22,545,,,,,,,1722e3eb,"人生的自我价值，是指个体的人生活动对自己生存和发展所具有的价值。  
+答案：D",generate,,,assistant,,qwen3,12,,ideological_and_moral_cultivation
+13,qwen3,qwen3,4f7794bd,"解析：1. 人生目的主要回答的是“人为什么活着”，即人生的目的和意义所在。  
+答案：A",generate,,,assistant,,qwen3,stop,,501,27,528,,,,,,,4f7794bd,"解析：1. 人生目的主要回答的是“人为什么活着”，即人生的目的和意义所在。  
+答案：A",generate,,,assistant,,qwen3,13,,ideological_and_moral_cultivation
+0,qwen3,qwen3,7b11f4cd,"一般来说，一个人对社会的贡献越大，他的个人价值就越高。因为个人价值的实现往往通过其对社会的贡献来体现，贡献越大，个人价值越高。
+
+答案：B",generate,,,assistant,,qwen3,stop,,508,41,549,,,,,,,7b11f4cd,"一般来说，一个人对社会的贡献越大，他的个人价值就越高。因为个人价值的实现往往通过其对社会的贡献来体现，贡献越大，个人价值越高。
+
+答案：B",generate,,,assistant,,qwen3,0,,ideological_and_moral_cultivation
+17,qwen3,qwen3,282bbaab,"解析：1. 我国社会主义法律的本质特征是体现社会主义制度的本质要求，是人民意志和国家意志的统一，是阶级性与人民性的统一。因此，选项A“阶级性和人民性”是正确的。
+
+答案：A",generate,,,assistant,,qwen3,stop,,509,53,562,,,,,,,282bbaab,"解析：1. 我国社会主义法律的本质特征是体现社会主义制度的本质要求，是人民意志和国家意志的统一，是阶级性与人民性的统一。因此，选项A“阶级性和人民性”是正确的。
+
+答案：A",generate,,,assistant,,qwen3,17,,ideological_and_moral_cultivation
+15,qwen3,qwen3,b3ec5f4f,"解析：1. 理想是人们在实践中形成的，具有实现可能性的对美好未来的追求和向往，是人们的政治立场和世界观在人生奋斗目标上的体现。因此，正确答案是“实现可能性”。
+答案：D",generate,,,assistant,,qwen3,stop,,521,51,572,,,,,,,b3ec5f4f,"解析：1. 理想是人们在实践中形成的，具有实现可能性的对美好未来的追求和向往，是人们的政治立场和世界观在人生奋斗目标上的体现。因此，正确答案是“实现可能性”。
+答案：D",generate,,,assistant,,qwen3,15,,ideological_and_moral_cultivation
+14,qwen3,qwen3,c1f28000,"解析：1. 马克思主义理想信念的基础是科学，因为马克思主义是科学的理论体系，其理想信念建立在科学的基础上。
+答案：B",generate,,,assistant,,qwen3,stop,,494,33,527,,,,,,,c1f28000,"解析：1. 马克思主义理想信念的基础是科学，因为马克思主义是科学的理论体系，其理想信念建立在科学的基础上。
+答案：B",generate,,,assistant,,qwen3,14,,ideological_and_moral_cultivation
+7,qwen3,qwen3,137a0e7b,"解析：1. 社会主义经过长期的发展，在高度发达的基础上最终会转变为共产主义社会。共产主义社会是社会主义的最终阶段，是人类社会发展的最高阶段。
+答案：B",generate,,,assistant,,qwen3,stop,,508,42,550,,,,,,,137a0e7b,"解析：1. 社会主义经过长期的发展，在高度发达的基础上最终会转变为共产主义社会。共产主义社会是社会主义的最终阶段，是人类社会发展的最高阶段。
+答案：B",generate,,,assistant,,qwen3,7,,ideological_and_moral_cultivation
+16,qwen3,qwen3,b2b420b9,"解析：1. 在当今时代，任何一个具有爱国情怀的人，都应大力弘扬以改革创新为核心的时代精神。改革创新是推动社会进步和国家发展的重要动力，是时代精神的核心内容。
+答案：B",generate,,,assistant,,qwen3,stop,,509,45,554,,,,,,,b2b420b9,"解析：1. 在当今时代，任何一个具有爱国情怀的人，都应大力弘扬以改革创新为核心的时代精神。改革创新是推动社会进步和国家发展的重要动力，是时代精神的核心内容。
+答案：B",generate,,,assistant,,qwen3,16,,ideological_and_moral_cultivation

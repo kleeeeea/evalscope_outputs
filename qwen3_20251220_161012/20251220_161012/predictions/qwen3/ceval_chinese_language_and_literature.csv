@@ -1,0 +1,182 @@
+index,model,model_output.model,model_output.choices[0].message.id,model_output.choices[0].message.content,model_output.choices[0].message.source,model_output.choices[0].message.metadata,model_output.choices[0].message.internal,model_output.choices[0].message.role,model_output.choices[0].message.tool_calls,model_output.choices[0].message.model,model_output.choices[0].stop_reason,model_output.choices[0].logprobs,model_output.usage.input_tokens,model_output.usage.output_tokens,model_output.usage.total_tokens,model_output.usage.input_tokens_cache_write,model_output.usage.input_tokens_cache_read,model_output.usage.reasoning_tokens,model_output.time,model_output.metadata,model_output.error,messages[0].id,messages[0].content,messages[0].source,messages[0].metadata,messages[0].internal,messages[0].role,messages[0].tool_calls,messages[0].model,metadata.id,metadata.explanation,metadata.subject
+19,qwen3,qwen3,1e07e239,"解析：1. 词的本义是词的最初意义，而基本义是词的主要、常用意义。通常情况下，基本义比本义更常用。
+答案：D",generate,,,assistant,,qwen3,stop,,706,40,746,,,,,,,1e07e239,"解析：1. 词的本义是词的最初意义，而基本义是词的主要、常用意义。通常情况下，基本义比本义更常用。
+答案：D",generate,,,assistant,,qwen3,19,,chinese_language_and_literature
+10,qwen3,qwen3,dcddff3d,"解析：1. 卢舍那大佛是龙门石窟的代表性雕塑作品，位于洛阳龙门石窟的奉先寺内，是北魏时期开凿的，是龙门石窟的精华所在。
+答案：B",generate,,,assistant,,qwen3,stop,,700,50,750,,,,,,,dcddff3d,"解析：1. 卢舍那大佛是龙门石窟的代表性雕塑作品，位于洛阳龙门石窟的奉先寺内，是北魏时期开凿的，是龙门石窟的精华所在。
+答案：B",generate,,,assistant,,qwen3,10,,chinese_language_and_literature
+15,qwen3,qwen3,ed9619ba,"解析：1. 关汉卿、白朴、汤显祖、马致远都是元代著名的剧作家。其中，汤显祖是明代人，他的代表作是《牡丹亭》，被誉为“中国十六世纪的莎士比亚”。
+答案：C",generate,,,assistant,,qwen3,stop,,692,57,749,,,,,,,ed9619ba,"解析：1. 关汉卿、白朴、汤显祖、马致远都是元代著名的剧作家。其中，汤显祖是明代人，他的代表作是《牡丹亭》，被誉为“中国十六世纪的莎士比亚”。
+答案：C",generate,,,assistant,,qwen3,15,,chinese_language_and_literature
+11,qwen3,qwen3,c5a01f9c,"解析：1. 楷书是一种汉字字体，而“目前最通用的楷书印刷体”指的是在印刷中广泛使用的楷书样式。宋体是一种基于楷书的印刷体，常用于正式场合，是目前最通用的楷书印刷体。
+答案：A",generate,,,assistant,,qwen3,stop,,686,62,748,,,,,,,c5a01f9c,"解析：1. 楷书是一种汉字字体，而“目前最通用的楷书印刷体”指的是在印刷中广泛使用的楷书样式。宋体是一种基于楷书的印刷体，常用于正式场合，是目前最通用的楷书印刷体。
+答案：A",generate,,,assistant,,qwen3,11,,chinese_language_and_literature
+0,qwen3,qwen3,aacef684,"解析：1. “lab”是“laboratory”的缩写形式，属于通过缩略方式形成的词，属于变形成词。
+答案：B",generate,,,assistant,,qwen3,stop,,707,34,741,,,,,,,aacef684,"解析：1. “lab”是“laboratory”的缩写形式，属于通过缩略方式形成的词，属于变形成词。
+答案：B",generate,,,assistant,,qwen3,0,,chinese_language_and_literature
+16,qwen3,qwen3,109f6fac,"“于”在句中引出比较的对象，即“每自比于管仲、乐毅”，意思是“每次把自己比作管仲和乐毅”，这里的“于”表示比较的对象。因此，“于”的用法是表比较。
+
+答案：B",generate,,,assistant,,qwen3,stop,,713,57,770,,,,,,,109f6fac,"“于”在句中引出比较的对象，即“每自比于管仲、乐毅”，意思是“每次把自己比作管仲和乐毅”，这里的“于”表示比较的对象。因此，“于”的用法是表比较。
+
+答案：B",generate,,,assistant,,qwen3,16,,chinese_language_and_literature
+18,qwen3,qwen3,a66f734a,"“我、你、他”是表示人称的代词，用于指代说话人、听话人和第三人称。因此，它们属于人称代词。
+
+答案：C",generate,,,assistant,,qwen3,stop,,690,40,730,,,,,,,a66f734a,"“我、你、他”是表示人称的代词，用于指代说话人、听话人和第三人称。因此，它们属于人称代词。
+
+答案：C",generate,,,assistant,,qwen3,18,,chinese_language_and_literature
+2,qwen3,qwen3,88684cb1,"解析：1. 印欧语系包括多个语族，其中拉丁语族包括拉丁语、法语、意大利语、西班牙语等。法语属于拉丁语族。
+答案：D",generate,,,assistant,,qwen3,stop,,690,43,733,,,,,,,88684cb1,"解析：1. 印欧语系包括多个语族，其中拉丁语族包括拉丁语、法语、意大利语、西班牙语等。法语属于拉丁语族。
+答案：D",generate,,,assistant,,qwen3,2,,chinese_language_and_literature
+5,qwen3,qwen3,f8013817,"“塑”这个字的拼音是“sù”，其中“s”是声母。因此，“塑”这个字的音节的声母是“s”。
+
+答案：C",generate,,,assistant,,qwen3,stop,,683,40,723,,,,,,,f8013817,"“塑”这个字的拼音是“sù”，其中“s”是声母。因此，“塑”这个字的音节的声母是“s”。
+
+答案：C",generate,,,assistant,,qwen3,5,,chinese_language_and_literature
+9,qwen3,qwen3,6cba2e8c,"解析：1. 《千字文》是中国古代蒙学教育所采用的一种识字课本，由南朝梁代的周兴嗣编撰而成。
+答案：D",generate,,,assistant,,qwen3,stop,,705,39,744,,,,,,,6cba2e8c,"解析：1. 《千字文》是中国古代蒙学教育所采用的一种识字课本，由南朝梁代的周兴嗣编撰而成。
+答案：D",generate,,,assistant,,qwen3,9,,chinese_language_and_literature
+20,qwen3,qwen3,0826361e,"“现在轮到你说了”这个句子中，“轮到你”是主语部分，“说了”是谓语部分，其中“你”是“轮到”的宾语，整个句子结构是“主语+谓语+宾语”，属于兼语句的结构。
+
+答案：B",generate,,,assistant,,qwen3,stop,,689,64,753,,,,,,,0826361e,"“现在轮到你说了”这个句子中，“轮到你”是主语部分，“说了”是谓语部分，其中“你”是“轮到”的宾语，整个句子结构是“主语+谓语+宾语”，属于兼语句的结构。
+
+答案：B",generate,,,assistant,,qwen3,20,,chinese_language_and_literature
+4,qwen3,qwen3,9a065a76,"解析：1. 《四世同堂》是老舍创作的一部长篇小说，主要描写北平（北京）在抗日战争期间的生活。冠晓荷是一个反面人物，代表了那些在民族危难时刻不抵抗、甚至背叛国家的“民族败类”。
+答案：D",generate,,,assistant,,qwen3,stop,,700,66,766,,,,,,,9a065a76,"解析：1. 《四世同堂》是老舍创作的一部长篇小说，主要描写北平（北京）在抗日战争期间的生活。冠晓荷是一个反面人物，代表了那些在民族危难时刻不抵抗、甚至背叛国家的“民族败类”。
+答案：D",generate,,,assistant,,qwen3,4,,chinese_language_and_literature
+17,qwen3,qwen3,fec2b4f7,"解析：1. 《本草纲目》是明代李时珍所著，李时珍是明朝人。
+答案：B",generate,,,assistant,,qwen3,stop,,692,30,722,,,,,,,fec2b4f7,"解析：1. 《本草纲目》是明代李时珍所著，李时珍是明朝人。
+答案：B",generate,,,assistant,,qwen3,17,,chinese_language_and_literature
+6,qwen3,qwen3,2472e2ca,"“抑”在句中用作连词，表示让步，相当于“虽然”，用于转折前，引出让步的情况，后面用“但”或“却”来承接。句中“若圣与仁，则吾岂敢?抑为之不厌，诲人不倦，则可谓云尔已矣。”意思是：如果圣贤的品德，我哪里敢呢？不过是为了做事情不厌烦，教导人不疲倦，才可以说是这样罢了。这里的“抑”表示转折，引出让步的情况。
+
+答案：B",generate,,,assistant,,qwen3,stop,,721,118,839,,,,,,,2472e2ca,"“抑”在句中用作连词，表示让步，相当于“虽然”，用于转折前，引出让步的情况，后面用“但”或“却”来承接。句中“若圣与仁，则吾岂敢?抑为之不厌，诲人不倦，则可谓云尔已矣。”意思是：如果圣贤的品德，我哪里敢呢？不过是为了做事情不厌烦，教导人不疲倦，才可以说是这样罢了。这里的“抑”表示转折，引出让步的情况。
+
+答案：B",generate,,,assistant,,qwen3,6,,chinese_language_and_literature
+14,qwen3,qwen3,5625962f,"《杜十娘怒沉百宝箱》是明代凌濛初编著的《喻世明言》中的故事，属于“三言”之一。  
+“三言”指的是《喻世明言》、《警世通言》、《醒世恒言》三部短篇小说集。  
+《杜十娘怒沉百宝箱》出自《警世通言》。  
+因此，正确答案是 C。
+
+答案：C",generate,,,assistant,,qwen3,stop,,692,99,791,,,,,,,5625962f,"《杜十娘怒沉百宝箱》是明代凌濛初编著的《喻世明言》中的故事，属于“三言”之一。  
+“三言”指的是《喻世明言》、《警世通言》、《醒世恒言》三部短篇小说集。  
+《杜十娘怒沉百宝箱》出自《警世通言》。  
+因此，正确答案是 C。
+
+答案：C",generate,,,assistant,,qwen3,14,,chinese_language_and_literature
+7,qwen3,qwen3,79aac1da,"解析：1. “进口汽车”指从国外进口的汽车，没有歧义。
+2. “路边种着树”指在路边种树，也没有歧义。
+3. “洗得干净”指洗得干净，没有歧义。
+4. “咬死了猎人的鸡”存在歧义，可以理解为“鸡咬死了猎人”，也可以理解为“鸡被猎人咬死”，因此有歧义。
+答案：D",generate,,,assistant,,qwen3,stop,,693,96,789,,,,,,,79aac1da,"解析：1. “进口汽车”指从国外进口的汽车，没有歧义。
+2. “路边种着树”指在路边种树，也没有歧义。
+3. “洗得干净”指洗得干净，没有歧义。
+4. “咬死了猎人的鸡”存在歧义，可以理解为“鸡咬死了猎人”，也可以理解为“鸡被猎人咬死”，因此有歧义。
+答案：D",generate,,,assistant,,qwen3,7,,chinese_language_and_literature
+21,qwen3,qwen3,70a215f4,"“队”与“坠”是____。  
+选项：  
+A. 古今字  
+B. 异体字  
+C. 通假字  
+D. 繁简字  
+
+解析：1. “队”与“坠”在形体上没有直接的关联，但它们在某些情况下可以互换使用，属于通假字。  
+2. 通假字是指本义不同，但音同或音近而互相替代的字。  
+3. “队”本义是队伍，而“坠”本义是掉下，但两者在某些语境中可以通假使用。  
+4. 因此，“队”与“坠”是通假字。  
+
+答案：C",generate,,,assistant,,qwen3,stop,,688,158,846,,,,,,,70a215f4,"“队”与“坠”是____。  
+选项：  
+A. 古今字  
+B. 异体字  
+C. 通假字  
+D. 繁简字  
+
+解析：1. “队”与“坠”在形体上没有直接的关联，但它们在某些情况下可以互换使用，属于通假字。  
+2. 通假字是指本义不同，但音同或音近而互相替代的字。  
+3. “队”本义是队伍，而“坠”本义是掉下，但两者在某些语境中可以通假使用。  
+4. 因此，“队”与“坠”是通假字。  
+
+答案：C",generate,,,assistant,,qwen3,21,,chinese_language_and_literature
+22,qwen3,qwen3,995f8723,"问题：d、t、n、l四个辅声的发音部位是____。
+选项：
+A. 舌尖前
+B. 舌面
+C. 舌尖中
+D. 舌尖后
+解析：1. d、t、n、l四个辅声属于舌尖前音，发音时舌尖接触或接近上齿龈，因此发音部位是舌尖前。
+答案：A",generate,,,assistant,,qwen3,stop,,697,91,788,,,,,,,995f8723,"问题：d、t、n、l四个辅声的发音部位是____。
+选项：
+A. 舌尖前
+B. 舌面
+C. 舌尖中
+D. 舌尖后
+解析：1. d、t、n、l四个辅声属于舌尖前音，发音时舌尖接触或接近上齿龈，因此发音部位是舌尖前。
+答案：A",generate,,,assistant,,qwen3,22,,chinese_language_and_literature
+1,qwen3,qwen3,d05eeaa6,"解析：1. 音位是语言中能区别意义的最小语音单位，是语音系统中能区别意义的最小单位。
+2. 选项B和C都涉及“能区别意义的最小语音单位”，但B更准确地描述了音位的定义。
+3. 选项D中的“区别性特征”更偏向于音素或音位特征，而非音位本身。
+4. 选项A中的“最小的语音语义结合体”更接近语素，而非音位。
+答案：B",generate,,,assistant,,qwen3,stop,,709,113,822,,,,,,,d05eeaa6,"解析：1. 音位是语言中能区别意义的最小语音单位，是语音系统中能区别意义的最小单位。
+2. 选项B和C都涉及“能区别意义的最小语音单位”，但B更准确地描述了音位的定义。
+3. 选项D中的“区别性特征”更偏向于音素或音位特征，而非音位本身。
+4. 选项A中的“最小的语音语义结合体”更接近语素，而非音位。
+答案：B",generate,,,assistant,,qwen3,1,,chinese_language_and_literature
+3,qwen3,qwen3,b9ae410c,"“则”在古汉语中常用于表示承接或判断，此处“今则来”中的“则”表示一种判断或结论，即“现在就来”，表示一种承接或判断的语气。
+
+解析：1. “则”在句中表示一种判断或承接的语气，用于连接前后句，表示“就”“便”等意思。
+2. 选项A“表示承接”符合句意。
+答案：A",generate,,,assistant,,qwen3,stop,,709,94,803,,,,,,,b9ae410c,"“则”在古汉语中常用于表示承接或判断，此处“今则来”中的“则”表示一种判断或结论，即“现在就来”，表示一种承接或判断的语气。
+
+解析：1. “则”在句中表示一种判断或承接的语气，用于连接前后句，表示“就”“便”等意思。
+2. 选项A“表示承接”符合句意。
+答案：A",generate,,,assistant,,qwen3,3,,chinese_language_and_literature
+8,qwen3,qwen3,ac256912,"问题：[p][p‘][b][m]四个音素的区别主要是____。
+选项：
+A. 清浊
+B. 发音方法
+C. 发音部位
+D. 送气与否
+解析：1. [p]和[p‘]是送气和不送气的清塞音，[b]是不送气的浊塞音，[m]是鼻音。这四个音素的主要区别在于发音部位和发音方法的不同，但其中[p]和[p‘]的区别主要在于送气与否，而[b]和[m]的区别在于发音部位（双唇和鼻腔）。不过，整体来看，这四个音素的主要区别在于发音部位和发音方法，但题目问的是“主要区别”，而[p]和[p‘]的区别是送气与否，因此最准确的答案是B或C。但根据常规语言学分类，这四个音素的主要区别是发音部位和发音方法，但更准确的是发音部位。因此，正确答案是C。
+答案：C",generate,,,assistant,,qwen3,stop,,692,220,912,,,,,,,ac256912,"问题：[p][p‘][b][m]四个音素的区别主要是____。
+选项：
+A. 清浊
+B. 发音方法
+C. 发音部位
+D. 送气与否
+解析：1. [p]和[p‘]是送气和不送气的清塞音，[b]是不送气的浊塞音，[m]是鼻音。这四个音素的主要区别在于发音部位和发音方法的不同，但其中[p]和[p‘]的区别主要在于送气与否，而[b]和[m]的区别在于发音部位（双唇和鼻腔）。不过，整体来看，这四个音素的主要区别在于发音部位和发音方法，但题目问的是“主要区别”，而[p]和[p‘]的区别是送气与否，因此最准确的答案是B或C。但根据常规语言学分类，这四个音素的主要区别是发音部位和发音方法，但更准确的是发音部位。因此，正确答案是C。
+答案：C",generate,,,assistant,,qwen3,8,,chinese_language_and_literature
+12,qwen3,qwen3,59014bf2,"解析：1. 宾语前置是文言文中的一种语法现象，主语在动词之后，宾语在主语之前。  
+2. 分析各选项：  
+   - A. “姜氏何厌之有？”中“之”是宾语前置的标志，宾语“厌”前置。  
+   - B. “斥鷃笑之曰：‘彼且奚适也？’”中“奚适”是宾语前置，宾语“适”前置。  
+   - C. “居则曰：‘不吾知也！’”中“吾”是宾语前置，宾语“吾”前置。  
+   - D. “胡不见我于王？”中“见我”是正常语序，宾语“我”没有前置。  
+3. 因此，D选项不属于宾语前置。  
+
+答案：D",generate,,,assistant,,qwen3,stop,,713,192,905,,,,,,,59014bf2,"解析：1. 宾语前置是文言文中的一种语法现象，主语在动词之后，宾语在主语之前。  
+2. 分析各选项：  
+   - A. “姜氏何厌之有？”中“之”是宾语前置的标志，宾语“厌”前置。  
+   - B. “斥鷃笑之曰：‘彼且奚适也？’”中“奚适”是宾语前置，宾语“适”前置。  
+   - C. “居则曰：‘不吾知也！’”中“吾”是宾语前置，宾语“吾”前置。  
+   - D. “胡不见我于王？”中“见我”是正常语序，宾语“我”没有前置。  
+3. 因此，D选项不属于宾语前置。  
+
+答案：D",generate,,,assistant,,qwen3,12,,chinese_language_and_literature
+13,qwen3,qwen3,2a836d6e,"解析：1. 自由语素是指能够独立成词的语素，不依赖其他语素即可构成词语。  
+2. 分析各字：  
+   - “员”可以单独成词（如“员工”），是自由语素。  
+   - “可”可以单独成词（如“可以”），是自由语素。  
+   - “乡”可以单独成词（如“乡村”），是自由语素。  
+   - “分”可以单独成词（如“分寸”），是自由语素。  
+   - “展”可以单独成词（如“展开”），是自由语素。  
+   - “从”可以单独成词（如“从者”），是自由语素。  
+3. 所有字都是自由语素，但选项中只有D选项包含“员、可、乡”，这三个字都是自由语素。  
+答案：D",generate,,,assistant,,qwen3,stop,,709,200,909,,,,,,,2a836d6e,"解析：1. 自由语素是指能够独立成词的语素，不依赖其他语素即可构成词语。  
+2. 分析各字：  
+   - “员”可以单独成词（如“员工”），是自由语素。  
+   - “可”可以单独成词（如“可以”），是自由语素。  
+   - “乡”可以单独成词（如“乡村”），是自由语素。  
+   - “分”可以单独成词（如“分寸”），是自由语素。  
+   - “展”可以单独成词（如“展开”），是自由语素。  
+   - “从”可以单独成词（如“从者”），是自由语素。  
+3. 所有字都是自由语素，但选项中只有D选项包含“员、可、乡”，这三个字都是自由语素。  
+答案：D",generate,,,assistant,,qwen3,13,,chinese_language_and_literature

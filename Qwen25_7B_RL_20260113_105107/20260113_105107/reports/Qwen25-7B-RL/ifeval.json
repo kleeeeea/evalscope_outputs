@@ -1,0 +1,103 @@
+{
+    "name": "Qwen25-7B-RL@ifeval",
+    "dataset_name": "ifeval",
+    "dataset_pretty_name": "IFEval",
+    "dataset_description": "IFEval is a benchmark for evaluating instruction-following language models, focusing on their ability to understand and respond to various prompts. It includes a diverse set of tasks and metrics to assess model performance comprehensively.",
+    "model_name": "Qwen25-7B-RL",
+    "score": 0.7283,
+    "metrics": [
+        {
+            "name": "mean_prompt_level_strict",
+            "num": 541,
+            "score": 0.7283,
+            "macro_score": 0.7283,
+            "categories": [
+                {
+                    "name": [
+                        "default"
+                    ],
+                    "num": 541,
+                    "score": 0.7283,
+                    "macro_score": 0.7283,
+                    "subsets": [
+                        {
+                            "name": "default",
+                            "score": 0.7283,
+                            "num": 541
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "mean_inst_level_strict",
+            "num": 541,
+            "score": 0.8152,
+            "macro_score": 0.8152,
+            "categories": [
+                {
+                    "name": [
+                        "default"
+                    ],
+                    "num": 541,
+                    "score": 0.8152,
+                    "macro_score": 0.8152,
+                    "subsets": [
+                        {
+                            "name": "default",
+                            "score": 0.8152,
+                            "num": 541
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "mean_prompt_level_loose",
+            "num": 541,
+            "score": 0.7486,
+            "macro_score": 0.7486,
+            "categories": [
+                {
+                    "name": [
+                        "default"
+                    ],
+                    "num": 541,
+                    "score": 0.7486,
+                    "macro_score": 0.7486,
+                    "subsets": [
+                        {
+                            "name": "default",
+                            "score": 0.7486,
+                            "num": 541
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "mean_inst_level_loose",
+            "num": 541,
+            "score": 0.8299,
+            "macro_score": 0.8299,
+            "categories": [
+                {
+                    "name": [
+                        "default"
+                    ],
+                    "num": 541,
+                    "score": 0.8299,
+                    "macro_score": 0.8299,
+                    "subsets": [
+                        {
+                            "name": "default",
+                            "score": 0.8299,
+                            "num": 541
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "analysis": "N/A"
+}

@@ -1,0 +1,174 @@
+index,model,model_output.model,model_output.choices[0].message.id,model_output.choices[0].message.content,model_output.choices[0].message.source,model_output.choices[0].message.metadata,model_output.choices[0].message.internal,model_output.choices[0].message.role,model_output.choices[0].message.tool_calls,model_output.choices[0].message.model,model_output.choices[0].stop_reason,model_output.choices[0].logprobs,model_output.usage.input_tokens,model_output.usage.output_tokens,model_output.usage.total_tokens,model_output.usage.input_tokens_cache_write,model_output.usage.input_tokens_cache_read,model_output.usage.reasoning_tokens,model_output.time,model_output.metadata,model_output.error,messages[0].id,messages[0].content,messages[0].source,messages[0].metadata,messages[0].internal,messages[0].role,messages[0].tool_calls,messages[0].model,metadata.id,metadata.explanation,metadata.subject
+11,qwen3,qwen3,b30e86de,"一个16位无符号二进制数的表示范围是从0到2^16 - 1，即0到65535。因此，正确答案是选项B。
+
+答案：B",generate,,,assistant,,qwen3,stop,,1269,45,1314,,,,,,,b30e86de,"一个16位无符号二进制数的表示范围是从0到2^16 - 1，即0到65535。因此，正确答案是选项B。
+
+答案：B",generate,,,assistant,,qwen3,11,,computer_architecture
+8,qwen3,qwen3,dec7040b,"根据计算机组成原理中的知识，通道按工作方式可分为三种类型：选择通道、字节多路通道和数组多路通道。因此，选项D“以上答案均正确”是正确的。
+
+答案：D",generate,,,assistant,,qwen3,stop,,1241,46,1287,,,,,,,dec7040b,"根据计算机组成原理中的知识，通道按工作方式可分为三种类型：选择通道、字节多路通道和数组多路通道。因此，选项D“以上答案均正确”是正确的。
+
+答案：D",generate,,,assistant,,qwen3,8,,computer_architecture
+16,qwen3,qwen3,fc9b4a8a,"执行for循环时，需要传送循环次数值给某专用寄存器，一般使用的寻址方式是立即寻址，因为循环次数是一个常量，可以直接在指令中给出，无需从内存中读取。
+
+答案：A",generate,,,assistant,,qwen3,stop,,1260,51,1311,,,,,,,fc9b4a8a,"执行for循环时，需要传送循环次数值给某专用寄存器，一般使用的寻址方式是立即寻址，因为循环次数是一个常量，可以直接在指令中给出，无需从内存中读取。
+
+答案：A",generate,,,assistant,,qwen3,16,,computer_architecture
+10,qwen3,qwen3,8f1104fd,"问题：微型计算机的发展以____技术为标志。
+选项：
+A. 操作系统
+B. 微处理器
+C. 磁盘
+D. 软件
+解析：1. 微型计算机的发展主要以微处理器技术为标志，微处理器是计算机的核心部件，决定了计算机的性能和功能。
+答案：B",generate,,,assistant,,qwen3,stop,,1236,74,1310,,,,,,,8f1104fd,"问题：微型计算机的发展以____技术为标志。
+选项：
+A. 操作系统
+B. 微处理器
+C. 磁盘
+D. 软件
+解析：1. 微型计算机的发展主要以微处理器技术为标志，微处理器是计算机的核心部件，决定了计算机的性能和功能。
+答案：B",generate,,,assistant,,qwen3,10,,computer_architecture
+20,qwen3,qwen3,eb1c9f3a,"微程序是控制计算机指令执行的程序，它通常存储在专门的控制存储器中，而控制存储器是主存储器的一部分。因此，微程序存放的位置是主存储器。
+
+答案：C",generate,,,assistant,,qwen3,stop,,1236,46,1282,,,,,,,eb1c9f3a,"微程序是控制计算机指令执行的程序，它通常存储在专门的控制存储器中，而控制存储器是主存储器的一部分。因此，微程序存放的位置是主存储器。
+
+答案：C",generate,,,assistant,,qwen3,20,,computer_architecture
+2,qwen3,qwen3,2ac5d484,"解析：1. 计算机系统的层次结构通常包括硬件、操作系统、语言处理系统、应用软件等层次。每一层都依赖于下一层提供的功能和服务，同时为上一层提供接口和抽象。
+2. 上层实现对下层的功能扩展，而下层是实现上层的基础，这种关系是层次结构的基本特征。
+答案：B",generate,,,assistant,,qwen3,stop,,1287,78,1365,,,,,,,2ac5d484,"解析：1. 计算机系统的层次结构通常包括硬件、操作系统、语言处理系统、应用软件等层次。每一层都依赖于下一层提供的功能和服务，同时为上一层提供接口和抽象。
+2. 上层实现对下层的功能扩展，而下层是实现上层的基础，这种关系是层次结构的基本特征。
+答案：B",generate,,,assistant,,qwen3,2,,computer_architecture
+1,qwen3,qwen3,37d439b4,"开中断和关中断两种操作都用于对中断允许触发器进行设置。中断允许触发器控制是否允许中断发生，开中断操作将其置1，关中断操作将其置0。
+
+答案：A",generate,,,assistant,,qwen3,stop,,1251,45,1296,,,,,,,37d439b4,"开中断和关中断两种操作都用于对中断允许触发器进行设置。中断允许触发器控制是否允许中断发生，开中断操作将其置1，关中断操作将其置0。
+
+答案：A",generate,,,assistant,,qwen3,1,,computer_architecture
+3,qwen3,qwen3,c9b99bd8,"程序控制方式主要包括直接程序控制、程序中断和通道控制。而直接存储器存储（DMA）是一种直接数据传输方式，它不通过CPU进行数据传输，而是由专门的DMA控制器来控制数据传输，因此DMA不属于程序控制方式。
+
+答案：C",generate,,,assistant,,qwen3,stop,,1250,58,1308,,,,,,,c9b99bd8,"程序控制方式主要包括直接程序控制、程序中断和通道控制。而直接存储器存储（DMA）是一种直接数据传输方式，它不通过CPU进行数据传输，而是由专门的DMA控制器来控制数据传输，因此DMA不属于程序控制方式。
+
+答案：C",generate,,,assistant,,qwen3,3,,computer_architecture
+7,qwen3,qwen3,a11ca150,"计算机的指令系统是计算机**软件和硬件**的接口。
+答案：D",generate,,,assistant,,qwen3,stop,,1243,18,1261,,,,,,,a11ca150,"计算机的指令系统是计算机**软件和硬件**的接口。
+答案：D",generate,,,assistant,,qwen3,7,,computer_architecture
+12,qwen3,qwen3,396002ff,"子程序调用指令执行时，要把当前程序计数器(PC)的内容存到堆栈，以便在子程序返回时能够正确恢复PC的值，继续执行被中断的程序。  
+答案：B",generate,,,assistant,,qwen3,stop,,1253,47,1300,,,,,,,396002ff,"子程序调用指令执行时，要把当前程序计数器(PC)的内容存到堆栈，以便在子程序返回时能够正确恢复PC的值，继续执行被中断的程序。  
+答案：B",generate,,,assistant,,qwen3,12,,computer_architecture
+17,qwen3,qwen3,93badcb8,"解析：1. 真值0在原码中可以表示为0或±0，因此不唯一。
+2. 在补码中，真值0只能表示为0，因此是唯一的。
+3. 在移码中，真值0也可以表示为0，因此也是唯一的。
+4. 因此，补码和移码都能唯一表示真值0。
+答案：B",generate,,,assistant,,qwen3,stop,,1242,85,1327,,,,,,,93badcb8,"解析：1. 真值0在原码中可以表示为0或±0，因此不唯一。
+2. 在补码中，真值0只能表示为0，因此是唯一的。
+3. 在移码中，真值0也可以表示为0，因此也是唯一的。
+4. 因此，补码和移码都能唯一表示真值0。
+答案：B",generate,,,assistant,,qwen3,17,,computer_architecture
+6,qwen3,qwen3,42015d3b,"总线宽度通常指的是总线上数据线的根数，它决定了总线一次可以传输的数据量。因此，总线宽度与数据线根数有关。
+
+答案：B",generate,,,assistant,,qwen3,stop,,1240,39,1279,,,,,,,42015d3b,"总线宽度通常指的是总线上数据线的根数，它决定了总线一次可以传输的数据量。因此，总线宽度与数据线根数有关。
+
+答案：B",generate,,,assistant,,qwen3,6,,computer_architecture
+14,qwen3,qwen3,340bee3a,"单地址双目运算类指令中，除地址码指明的一个操作数以外，另一个操作数通常采用隐含指定方式。因为这类指令只有一个地址码，另一个操作数通常是隐含的，比如累加器或某个固定的寄存器。
+
+答案：D",generate,,,assistant,,qwen3,stop,,1264,59,1323,,,,,,,340bee3a,"单地址双目运算类指令中，除地址码指明的一个操作数以外，另一个操作数通常采用隐含指定方式。因为这类指令只有一个地址码，另一个操作数通常是隐含的，比如累加器或某个固定的寄存器。
+
+答案：D",generate,,,assistant,,qwen3,14,,computer_architecture
+0,qwen3,qwen3,b5859042,"指令中地址码的长度不仅与主存容量有关，而且还与指令格式有关。因为指令格式决定了地址码的位数，从而影响地址码的长度。
+答案：C",generate,,,assistant,,qwen3,stop,,1250,40,1290,,,,,,,b5859042,"指令中地址码的长度不仅与主存容量有关，而且还与指令格式有关。因为指令格式决定了地址码的位数，从而影响地址码的长度。
+答案：C",generate,,,assistant,,qwen3,0,,computer_architecture
+4,qwen3,qwen3,3519b3da,"LRU（Least Recently Used）算法是一种用于页面置换或缓存替换的策略，其核心思想是替换掉最近最少被使用的块。在Cache中，LRU算法会替换掉那个在Cache中驻留时间最长且最近未被引用的块，因为这样的块是最不常用的。
+
+解析：1. LRU算法根据最近的使用情况来决定替换哪个块。如果一个块在Cache中驻留时间最长且最近未被引用，说明它是最不常用的，应该被替换出去。
+答案：A",generate,,,assistant,,qwen3,stop,,1300,113,1413,,,,,,,3519b3da,"LRU（Least Recently Used）算法是一种用于页面置换或缓存替换的策略，其核心思想是替换掉最近最少被使用的块。在Cache中，LRU算法会替换掉那个在Cache中驻留时间最长且最近未被引用的块，因为这样的块是最不常用的。
+
+解析：1. LRU算法根据最近的使用情况来决定替换哪个块。如果一个块在Cache中驻留时间最长且最近未被引用，说明它是最不常用的，应该被替换出去。
+答案：A",generate,,,assistant,,qwen3,4,,computer_architecture
+19,qwen3,qwen3,474b345f,"问题：关于通用寄存器，下列说法正确的是____。
+选项：
+A. 可存放指令的寄存器  
+B. 可存放程序状态字的寄存器  
+C. 本身具有计数逻辑与移位逻辑的寄存器  
+D. 可存放运算结果的寄存器  
+解析：1. 通用寄存器主要用于存放运算中的中间结果或操作数，因此可以存放运算结果。  
+答案：D",generate,,,assistant,,qwen3,stop,,1266,99,1365,,,,,,,474b345f,"问题：关于通用寄存器，下列说法正确的是____。
+选项：
+A. 可存放指令的寄存器  
+B. 可存放程序状态字的寄存器  
+C. 本身具有计数逻辑与移位逻辑的寄存器  
+D. 可存放运算结果的寄存器  
+解析：1. 通用寄存器主要用于存放运算中的中间结果或操作数，因此可以存放运算结果。  
+答案：D",generate,,,assistant,,qwen3,19,,computer_architecture
+9,qwen3,qwen3,5ba097af,"海明码的校验位数需要满足 $2^r \geq r + m + 1$，其中 $r$ 是校验位数，$m$ 是数据位数。题目中数据位数为8位，因此：
+
+$$
+2^r \geq r + 8 + 1 = r + 9
+$$
+
+尝试不同的 $r$ 值：
+
+- 当 $r = 3$ 时，$2^3 = 8$，$3 + 9 = 12$，不满足。
+- 当 $r = 4$ 时，$2^4 = 16$，$4 + 9 = 13$，满足。
+
+因此，校验位数至少为4。
+
+答案：C",generate,,,assistant,,qwen3,stop,,1251,168,1419,,,,,,,5ba097af,"海明码的校验位数需要满足 $2^r \geq r + m + 1$，其中 $r$ 是校验位数，$m$ 是数据位数。题目中数据位数为8位，因此：
+
+$$
+2^r \geq r + 8 + 1 = r + 9
+$$
+
+尝试不同的 $r$ 值：
+
+- 当 $r = 3$ 时，$2^3 = 8$，$3 + 9 = 12$，不满足。
+- 当 $r = 4$ 时，$2^4 = 16$，$4 + 9 = 13$，满足。
+
+因此，校验位数至少为4。
+
+答案：C",generate,,,assistant,,qwen3,9,,computer_architecture
+18,qwen3,qwen3,e4664138,"解析：1. 采用直接映像时，Cache需要考虑替换问题，因为当Cache中已满时，必须选择一个块进行替换，因此A错误。  
+2. 即使选用最优替换算法，Cache的命中率也无法达到100%，因为存在无法命中的情况，因此B错误。  
+3. Cache本身的速度越快，确实可以提高等效访问速度，但等效访问速度还取决于Cache的命中率和主存的访问速度，因此C正确。  
+4. Cache的容量与主存的容量差别越大，不一定越好，因为Cache容量过大会增加成本，而过小则可能影响性能，因此D错误。  
+
+答案：C",generate,,,assistant,,qwen3,stop,,1277,148,1425,,,,,,,e4664138,"解析：1. 采用直接映像时，Cache需要考虑替换问题，因为当Cache中已满时，必须选择一个块进行替换，因此A错误。  
+2. 即使选用最优替换算法，Cache的命中率也无法达到100%，因为存在无法命中的情况，因此B错误。  
+3. Cache本身的速度越快，确实可以提高等效访问速度，但等效访问速度还取决于Cache的命中率和主存的访问速度，因此C正确。  
+4. Cache的容量与主存的容量差别越大，不一定越好，因为Cache容量过大会增加成本，而过小则可能影响性能，因此D错误。  
+
+答案：C",generate,,,assistant,,qwen3,18,,computer_architecture
+15,qwen3,qwen3,8778aef7,"中断发生时，程序计数器内容的保护和更新是由硬件自动完成的。在中断发生时，CPU会自动保存当前程序计数器（PC）的值到堆栈中，然后将中断服务程序的入口地址加载到程序计数器中，从而实现中断的处理。这个过程是由硬件自动完成的，不需要由软件指令显式实现。
+
+答案：A",generate,,,assistant,,qwen3,stop,,1251,85,1336,,,,,,,8778aef7,"中断发生时，程序计数器内容的保护和更新是由硬件自动完成的。在中断发生时，CPU会自动保存当前程序计数器（PC）的值到堆栈中，然后将中断服务程序的入口地址加载到程序计数器中，从而实现中断的处理。这个过程是由硬件自动完成的，不需要由软件指令显式实现。
+
+答案：A",generate,,,assistant,,qwen3,15,,computer_architecture
+13,qwen3,qwen3,c201b80d,"问题：某计算机字长32位，其存储容量是1MB。若按字编址，它的寻址范围是____。
+选项：
+A. 0～1M
+B. 0～512K
+C. 0～256K
+D. 0～256KB
+解析：1. 1MB等于1024KB，即1024×1024字节。
+2. 每个字是32位，即4字节。
+3. 所以总共有1024×1024 / 4 = 262144个字。
+4. 因此寻址范围是0～262143，即0～256K（因为256K=262144）。
+答案：C",generate,,,assistant,,qwen3,stop,,1267,188,1455,,,,,,,c201b80d,"问题：某计算机字长32位，其存储容量是1MB。若按字编址，它的寻址范围是____。
+选项：
+A. 0～1M
+B. 0～512K
+C. 0～256K
+D. 0～256KB
+解析：1. 1MB等于1024KB，即1024×1024字节。
+2. 每个字是32位，即4字节。
+3. 所以总共有1024×1024 / 4 = 262144个字。
+4. 因此寻址范围是0～262143，即0～256K（因为256K=262144）。
+答案：C",generate,,,assistant,,qwen3,13,,computer_architecture
+5,qwen3,qwen3,ddc42086,"解析：1. 首先计算程序P的总指令数为$4 \times 10^9$条。
+2. 每条指令的CPI为1.2，因此总时钟周期数为$4 \times 10^9 \times 1.2 = 4.8 \times 10^9$个时钟周期。
+3. 时钟频率为2GHz，即每秒有$2 \times 10^9$个时钟周期，因此总CPU时间（即程序P的执行时间）为$\frac{4.8 \times 10^9}{2 \times 10^9} = 2.4$秒。
+4. 题目中给出程序P的总执行时间为4秒，因此运行P所用CPU时间占整个CPU时间的百分比为$\frac{2.4}{4} \times 100\% = 60\%$。
+答案：B",generate,,,assistant,,qwen3,stop,,1303,217,1520,,,,,,,ddc42086,"解析：1. 首先计算程序P的总指令数为$4 \times 10^9$条。
+2. 每条指令的CPI为1.2，因此总时钟周期数为$4 \times 10^9 \times 1.2 = 4.8 \times 10^9$个时钟周期。
+3. 时钟频率为2GHz，即每秒有$2 \times 10^9$个时钟周期，因此总CPU时间（即程序P的执行时间）为$\frac{4.8 \times 10^9}{2 \times 10^9} = 2.4$秒。
+4. 题目中给出程序P的总执行时间为4秒，因此运行P所用CPU时间占整个CPU时间的百分比为$\frac{2.4}{4} \times 100\% = 60\%$。
+答案：B",generate,,,assistant,,qwen3,5,,computer_architecture
